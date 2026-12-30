@@ -113,4 +113,6 @@ This uses a paid Anthropic account.
 
 This is a demo. Before real fans, I would add proper accounts for each member of staff, a permanent database, a check that each data company had permission to share the data, a way to delete a fan on request, a real email service, and a set of test questions to measure Claude's answers.
 
-StandSense was built in December 2026. Every club, fan and message in it is invented.
+## Where it comes from
+
+StandSense is based on a ticketing product I built earlier, which clubs tried out. This version is new code, written in December 2026. Every club, fan and message in it is invented, and no client data is used.
