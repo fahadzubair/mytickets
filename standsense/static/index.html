@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StandSense</title>
+  <link rel="icon" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <strong class="brand">StandSense</strong>
+    <span id="club"></span>
+    <button id="logout" class="plain" hidden>Sign out</button>
+  </header>
+
+  <main id="login" hidden>
+    <form id="login-form" class="panel">
+      <h1>Find the right fan for every seat</h1>
+      <label>Club
+        <select name="club">
+          <option value="harbour">Harbour City FC</option>
+          <option value="kestrel">Kestrel Park Stadium</option>
+        </select>
+      </label>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+      <button>Sign in</button>
+      <p class="error" role="alert"></p>
+      <p class="quiet">Demo password: demo-only. Every club and fan here is made up.</p>
+    </form>
+  </main>
+
+  <main id="app" hidden>
+    <section class="side" aria-label="Your fans">
+      <div id="numbers" class="numbers"></div>
+      <h2>Who buys what</h2>
+      <div id="profiles"></div>
+      <details id="files"><summary></summary><ul></ul></details>
+    </section>
+    <section class="chat panel" aria-label="Assistant">
+      <div id="talk" aria-live="polite"></div>
+      <div id="ideas"></div>
+      <form id="ask">
+        <input name="message" aria-label="Your question" placeholder="Ask about your fans" maxlength="500" autocomplete="off" required>
+        <button>Ask</button>
+      </form>
+      <p id="brain" class="quiet"></p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
