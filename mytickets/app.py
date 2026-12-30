@@ -19,7 +19,7 @@ STATIC = Path(__file__).parent / "static"
 DEMO_PASSWORD = "demo-only"  # Made-up data only. See "What a real launch would still need" in the README.
 REMEMBER = 10  # Messages kept per chat
 MAX_CHATS = 500
-log = logging.getLogger("standsense")
+log = logging.getLogger("mytickets")
 
 
 class Login(BaseModel):
@@ -38,7 +38,7 @@ class Decision(BaseModel):
 def create_app(store=None, brain=None):
     store, brain = store or Store(), brain or brains.choose()
     chats: OrderedDict[str, list[dict]] = OrderedDict()
-    app = FastAPI(title="StandSense", docs_url=None, redoc_url=None, openapi_url=None)
+    app = FastAPI(title="MyTickets", docs_url=None, redoc_url=None, openapi_url=None)
 
     @app.middleware("http")
     async def protect(request: Request, call_next):

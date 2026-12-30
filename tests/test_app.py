@@ -1,9 +1,9 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from standsense.agents import BrainError
-from standsense.app import create_app
-from standsense.brains import ScriptedBrain
+from mytickets.agents import BrainError
+from mytickets.app import create_app
+from mytickets.brains import ScriptedBrain
 
 
 def ask(client, message):

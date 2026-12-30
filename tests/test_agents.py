@@ -2,10 +2,10 @@ import anthropic
 import pytest
 from anthropic.types.beta import BetaMessage
 
-from standsense import agents
-from standsense.agents import BrainError, Call, Step
-from standsense.brains import ClaudeBrain, ScriptedBrain
-from standsense.tools import Toolbox
+from mytickets import agents
+from mytickets.agents import BrainError, Call, Step
+from mytickets.brains import ClaudeBrain, ScriptedBrain
+from mytickets.tools import Toolbox
 
 
 class Plays:

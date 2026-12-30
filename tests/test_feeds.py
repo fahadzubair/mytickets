@@ -1,6 +1,6 @@
 import pytest
 
-from standsense import feeds
+from mytickets import feeds
 
 ATTENDANCE = "email,full_name,games_last_season,usual_party,distance_miles\n"
 SALES = "order_id,buyer_email,ticket_type,order_total,days_before_game\n"

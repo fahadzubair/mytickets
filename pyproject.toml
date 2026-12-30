@@ -1,5 +1,5 @@
 [project]
-name = "standsense"
+name = "mytickets"
 version = "0.1.0"
 description = "Helps stadiums and clubs find the right fans for each kind of ticket"
 readme = "README.md"
