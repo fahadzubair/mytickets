@@ -1,8 +1,8 @@
-# StandSense
+# MyTickets
 
 **Helps stadiums and clubs find the right fan for every seat, and gives them a chatbot to do it with.**
 
-[![Tests](https://github.com/fahadzubair/standsense/actions/workflows/tests.yml/badge.svg)](https://github.com/fahadzubair/standsense/actions/workflows/tests.yml)
+[![Tests](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml/badge.svg)](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml)
 
 ![One question passing through three agents](docs/screenshot.png)
 
@@ -15,7 +15,7 @@ The answer is usually in the data. But it comes from different companies, in dif
 ## The solution
 
 1. **Bring the data together.** Ticket files from different companies become one record per fan.
-2. **Learn who buys.** StandSense builds an Ideal Customer Profile (ICP) for season tickets and for premium tickets.
+2. **Learn who buys.** MyTickets builds an Ideal Customer Profile (ICP) for season tickets and for premium tickets.
 3. **Find more fans like them.** It picks the best matches and says why it picked each one.
 4. **Just ask.** Staff type a question in plain English, and a team of agents does the work.
 
@@ -54,7 +54,7 @@ Each agent has one job and only the tools for that job. The Scout can't write me
 
 **Does the profile really work?** I test it on fans it has never seen. In the sample data, its top picks hold about 4 times more buyers than a random pick. I also tested it on buyers chosen by coin flip, where it correctly finds nothing. The sample fans are invented, so this shows the method works, not what a real club would earn.
 
-**A small club has too few buyers.** With only 17 premium buyers, any profile would be luck. StandSense says so and refuses to guess.
+**A small club has too few buyers.** With only 17 premium buyers, any profile would be luck. MyTickets says so and refuses to guess.
 
 **AI can make up numbers.** Lists, names and counts on the cards come straight from the database, not from the AI's words.
 
@@ -76,7 +76,7 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
 ```bash
 uv sync
-uv run uvicorn --factory standsense.app:create_app
+uv run uvicorn --factory mytickets.app:create_app
 ```
 
 Open <http://localhost:8000>, choose **Harbour City FC**, and use the password `demo-only`. Then:
@@ -93,7 +93,7 @@ By default the app runs offline and free, with a scripted assistant that follows
 
 ```bash
 ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
-STANDSENSE_AI=claude uv run uvicorn --factory standsense.app:create_app
+MYTICKETS_AI=claude uv run uvicorn --factory mytickets.app:create_app
 ```
 
 This uses a paid Anthropic account.
@@ -115,4 +115,4 @@ This is a demo. Before real fans, I would add proper accounts for each member of
 
 ## Where it comes from
 
-StandSense is based on a ticketing product I built earlier, which clubs tried out. This version is new code, written in December 2026. Every club, fan and message in it is invented, and no client data is used.
+MyTickets is based on a ticketing product I built earlier, which clubs tried out. This version is new code, written in December 2026. Every club, fan and message in it is invented, and no client data is used.

@@ -1,9 +1,9 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from standsense.app import create_app
-from standsense.brains import ScriptedBrain
-from standsense.store import Store
+from mytickets.app import create_app
+from mytickets.brains import ScriptedBrain
+from mytickets.store import Store
 
 
 @pytest.fixture

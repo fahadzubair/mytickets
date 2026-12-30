@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from standsense.tools import Toolbox, ToolError, reply_kind
+from mytickets.tools import Toolbox, ToolError, reply_kind
 
 
 @pytest.fixture

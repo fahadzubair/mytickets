@@ -2,8 +2,8 @@ import random
 
 import pytest
 
-from standsense import feeds, profiles
-from standsense.feeds import Fan
+from mytickets import feeds, profiles
+from mytickets.feeds import Fan
 
 
 @pytest.fixture(scope="module")

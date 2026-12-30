@@ -110,4 +110,4 @@ class ScriptedBrain:
 
 def choose():
     """Claude is opt-in, because it costs money."""
-    return ClaudeBrain() if os.environ.get("STANDSENSE_AI") == "claude" else ScriptedBrain()
+    return ClaudeBrain() if os.environ.get("MYTICKETS_AI") == "claude" else ScriptedBrain()
