@@ -1,0 +1,53 @@
+:root { --ink: #17211b; --quiet: #5b6a61; --line: #dbe3dd; --green: #14532d; --pale: #edf5ef; --gold: #fdf3c7; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: #f5f7f5; }
+header { display: flex; align-items: center; gap: 16px; padding: 12px 24px; background: var(--green); color: #fff; }
+.brand { font-size: 20px; }
+header button { margin-left: auto; }
+h1 { font-size: 24px; line-height: 1.25; margin: 0 0 16px; }
+h2 { font-size: 18px; margin: 24px 0 8px; }
+h3 { font-size: 16px; margin: 0; }
+p { margin: 0; }
+button { font: inherit; font-weight: 600; padding: 9px 16px; border: 1px solid var(--green); border-radius: 8px; background: var(--green); color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.second { background: #fff; color: var(--green); }
+button.plain { background: none; border-color: #ffffff80; padding: 5px 12px; }
+input, select { font: inherit; width: 100%; padding: 9px 12px; border: 1px solid #9aa9a0; border-radius: 8px; background: #fff; color: inherit; }
+:focus-visible { outline: 3px solid #d9a406; outline-offset: 2px; }
+.panel, .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.quiet { color: var(--quiet); font-size: 14px; }
+.error { color: #a11; }
+#login { display: grid; place-items: center; padding: 48px 16px; }
+#login-form { display: grid; gap: 14px; padding: 28px; width: min(400px, 100%); }
+#login-form h1 { margin: 0; }
+#app { display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); gap: 24px; padding: 24px; max-width: 1320px; margin: auto; }
+.numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.numbers div { padding: 10px 14px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.numbers b { display: block; font-size: 22px; }
+.card { padding: 14px 16px; margin-bottom: 12px; }
+.card table { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 15px; }
+.card td, .card th { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.card th { font-weight: 600; color: var(--quiet); font-size: 14px; border: 0; }
+.card td.right { text-align: right; white-space: nowrap; font-weight: 600; }
+.note { margin-top: 10px; padding: 7px 10px; border-radius: 8px; background: var(--pale); font-size: 14px; }
+.note.warn { background: var(--gold); }
+details summary { cursor: pointer; }
+details ul { padding-left: 20px; font-size: 14px; }
+.chat { display: flex; flex-direction: column; height: calc(100vh - 105px); min-height: 460px; padding: 16px; }
+#talk { flex: 1; overflow-y: auto; }
+.you { margin: 14px 0 10px auto; width: fit-content; max-width: 80%; padding: 8px 14px; border-radius: 12px; background: var(--green); color: #fff; overflow-wrap: anywhere; }
+.reply { margin: 6px 0 12px; max-width: 70ch; white-space: pre-wrap; overflow-wrap: anywhere; }
+.trail { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0; list-style: none; font-size: 14px; }
+.trail li { padding: 2px 10px; border-radius: 99px; background: var(--pale); }
+.scroll { max-height: 250px; overflow: auto; }
+.letter { margin-top: 8px; padding: 10px 14px; border-left: 3px solid var(--green); white-space: pre-wrap; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+#ideas { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }
+#ideas button { font-weight: 400; font-size: 14px; padding: 5px 12px; }
+#ask { display: flex; gap: 8px; }
+#brain { margin-top: 8px; }
+@media (max-width: 860px) {
+  #app { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+  .chat { order: -1; height: 82vh; }
+}
