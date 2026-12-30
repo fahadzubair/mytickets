@@ -5,14 +5,16 @@ from mytickets import feeds
 ATTENDANCE = "email,full_name,games_last_season,usual_party,distance_miles\n"
 SALES = "order_id,buyer_email,ticket_type,order_total,days_before_game\n"
 PROFILES = "First,Last,Email Address,food_spend_per_game,company_invoice,marketing_ok\n"
+SIGNALS = "email,phone,household_income,home,children_at_home,age_band,job_level,employer_size,employer_industry,top_interest\n"
 
 
 @pytest.fixture
 def load(tmp_path):
-    def run(attendance="", sales="", profiles=""):
+    def run(attendance="", sales="", profiles="", signals=""):
         (tmp_path / "attendance.csv").write_text(ATTENDANCE + attendance)
         (tmp_path / "sales.csv").write_text(SALES + sales)
         (tmp_path / "profiles.csv").write_text(PROFILES + profiles)
+        (tmp_path / "signals.csv").write_text(SIGNALS + signals)
         return feeds.load(tmp_path)
     return run
 
@@ -46,6 +48,16 @@ def test_bad_rows_are_reported_and_leave_no_trace(load, row, problem):
     fans, reports = load(attendance=row)
     assert fans == []
     assert problem in reports[0].problems[0]
+
+
+def test_bought_signals_are_sorted_into_groups(load):
+    row = "ada@example.com,(312) 555-0101,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Finance,Travel\n"
+    fans, reports = load(signals=row * 2 + "ben@example.com,,Lots,Own,Y,35 to 54,Manager,,,Travel\n")
+    assert len(fans) == 1 and fans[0].phone == "(312) 555-0101" and not fans[0].may_contact
+    assert fans[0].signals == {
+        "Household": ["Owns home", "Children at home"], "Financial": ["Income over $150k"],
+        "Demographic": ["Age 35 to 54", "Likes travel"], "Work": ["Manager", "Employer 50 to 500 people", "Works in finance"]}
+    assert reports[3].repeats == 1 and "unknown income 'Lots'" in reports[3].problems[0]
 
 
 @pytest.mark.parametrize("answers, allowed", [

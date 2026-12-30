@@ -32,19 +32,27 @@ function table(head, rows) {
   return t;
 }
 
+function signals(groups) {
+  const cell = el('td', null, 'signals');
+  for (const [group, found] of Object.entries(groups)) cell.append(el('div', null, '', el('b', group), found.join(', ')));
+  return cell.childElementCount ? cell : el('td', 'Not known', 'quiet');
+}
+
 const CARDS = {
   profile(p) {
     const card = el('div', null, 'card', el('h3', p.ticket));
     if (!p.ready) return card.append(el('p', p.why, 'note warn')), card;
-    card.append(el('p', `How much more common each habit is among the ${p.buyers} buyers than other fans`, 'quiet'));
-    card.append(table(null, p.traits.map((t) => [t.habit, el('td', `${t.times_more_common}x`, 'right')])));
+    card.append(el('p', `How much more common each signal is among the ${p.buyers} buyers than other fans`, 'quiet'));
+    card.append(table(null, p.traits.map((t) => [t.signal, el('td', `${t.times_more_common}x`, 'right')])));
     card.append(el('p', `Finds ${p.better_than_random}x more buyers than picking at random`, 'note'));
     return card;
   },
   leads(l) {
-    const rows = l.fans.map((f) => [el('td', null, '', el('div', f.name), el('div', f.email, 'quiet')), f.why.join(', ') || 'Close to the average buyer']);
+    const rows = l.fans.map((f) => [
+      el('td', null, '', el('div', f.name), el('div', f.email, 'quiet'), el('div', f.phone, 'quiet'), el('span', f.kind, 'tag')),
+      signals(f.signals), f.why.join(', ') || 'Close to the average buyer']);
     return el('div', null, 'card', el('h3', `List ${l.list}: ${l.fans.length} fans for a ${l.ticket.toLowerCase()}`),
-      el('div', null, 'scroll', table(['Fan', 'Why this fan'], rows)));
+      el('div', null, 'scroll', table(['Fan', 'Signals', 'Why this fan'], rows)));
   },
   replies(r) {
     return el('div', null, 'card', el('h3', 'What fans wrote back'),

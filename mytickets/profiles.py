@@ -1,10 +1,10 @@
 """Builds the Ideal Customer Profile (ICP) for each kind of ticket.
 
 It compares fans who bought a ticket with fans who did not, and learns which
-habits the buyers share. The maths is simple on purpose, so every suggestion
+signals the buyers share. The maths is simple on purpose, so every suggestion
 can be explained to the person selling the ticket.
 
-Only buying and visiting habits are used. Age, gender and background are not.
+Gender, race, religion, health and credit scores are never used.
 """
 import math
 from dataclasses import dataclass
@@ -12,6 +12,12 @@ from dataclasses import dataclass
 PRODUCTS = {"season": "Season ticket", "premium": "Premium ticket"}
 MIN_BUYERS = 30
 FOLDS = 5
+SEGMENTS = {  # The first one that fits is used
+    "business": "Business host",
+    "family": "Family",
+    "regular": "Regular",
+    "casual": "Casual visitor",
+}
 
 
 def _band(value, *bands):
@@ -22,9 +28,19 @@ def _band(value, *bands):
             return label
 
 
-def traits(fan) -> list[str]:
+def segment(fan) -> str:
+    """Which kind of fan this is, so each kind can get its own message."""
+    if fan.company:
+        return "business"
+    if (fan.party or 0) >= 3 or ("Children at home" in fan.signals.get("Household", []) and (fan.party or 0) >= 2):
+        return "family"
+    return "regular" if (fan.games or 0) >= 8 else "casual"
+
+
+def signals(fan) -> dict[str, list[str]]:
+    """Everything known about a fan that a profile may use, sorted into groups."""
     ahead = sum(fan.booked_ahead) / len(fan.booked_ahead) if fan.booked_ahead else None
-    found = [
+    habits = [
         _band(fan.km, (15, "Lives within 15 km"), (60, "Lives 15 to 60 km away"), (math.inf, "Lives over 60 km away")),
         _band(fan.games, (3, "Came to 0 to 2 games"), (8, "Came to 3 to 7 games"), (math.inf, "Came to 8 or more games")),
         _band(fan.party, (2, "Comes alone"), (3, "Comes as a pair"), (math.inf, "Comes in a group of 3 or more")),
@@ -32,7 +48,11 @@ def traits(fan) -> list[str]:
         _band(ahead, (7, "Books in the last week"), (21, "Books 1 to 3 weeks ahead"), (math.inf, "Books over 3 weeks ahead")),
         None if fan.company is None else "Buys through a company" if fan.company else "Buys personally",
     ]
-    return [t for t in found if t]
+    return {"Habits": [h for h in habits if h], **fan.signals}
+
+
+def traits(fan) -> list[str]:
+    return [t for group in signals(fan).values() for t in group]
 
 
 @dataclass
