@@ -135,8 +135,8 @@ def load(folder: Path):
         f.signals = {
             "Household": [HOMES[row["home"].strip().lower()], "Children at home" if row["children_at_home"] == "Y" else "No children at home"],
             "Financial": [f"Income {income[0].lower() + income[1:]}"],
-            "Demographic": [f"Age {row['age_band'].strip()}", f"Likes {row['top_interest'].strip().lower()}"],
-            "Work": [work, *([f"Employer {size[0].lower() + size[1:]}", f"Works in {industry.lower()}"] if size and industry else [])],
+            "Demographics": [f"Age {row['age_band'].strip()}", f"Likes {row['top_interest'].strip().lower()}"],
+            "Firmographics": [work, *([f"Employer {size[0].lower() + size[1:]}", f"Works in {industry.lower()}"] if size and industry else [])],
         }
 
     reports = [

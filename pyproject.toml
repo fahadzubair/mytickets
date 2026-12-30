@@ -1,7 +1,7 @@
 [project]
 name = "mytickets"
 version = "0.1.0"
-description = "Helps stadiums and clubs find the right fans for each kind of ticket"
+description = "A team of agents that finds the right buyer for every seat and writes to them"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

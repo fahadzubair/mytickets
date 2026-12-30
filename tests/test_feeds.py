@@ -56,7 +56,7 @@ def test_bought_signals_are_sorted_into_groups(load):
     assert len(fans) == 1 and fans[0].phone == "(312) 555-0101" and not fans[0].may_contact
     assert fans[0].signals == {
         "Household": ["Owns home", "Children at home"], "Financial": ["Income over $150k"],
-        "Demographic": ["Age 35 to 54", "Likes travel"], "Work": ["Manager", "Employer 50 to 500 people", "Works in finance"]}
+        "Demographics": ["Age 35 to 54", "Likes travel"], "Firmographics": ["Manager", "Employer 50 to 500 people", "Works in finance"]}
     assert reports[3].repeats == 1 and "unknown income 'Lots'" in reports[3].problems[0]
 
 
