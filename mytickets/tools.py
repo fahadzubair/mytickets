@@ -3,16 +3,19 @@
 The club is fixed when the toolbox is made, from the signed-in user. It is not
 something an agent can choose, so no wording in a chat can reach another club.
 
-Agents see fan numbers such as F12, never names or email addresses.
+Agents see fans as numbers such as F12, never as names. For companies they see the
+name and job title of people the company names on its own website. They never see an
+email address or a phone number of anyone.
 """
 import re
 from collections import Counter
 
-from . import profiles
+from . import business, profiles
 from .checker import CheckerDown
 from .store import Store
 
 MAX_LEADS = 50
+MAX_COMPANIES = 10
 CONTACT = re.compile(r"[^@\s]+@[^@\s]+\.[^@\s]+|\+?\d[\d\s().-]{7,}\d")
 OFFER = re.compile(r"%|\$|£|€|\b(free|discount|half price|guarantee[ds]?)\b", re.I)
 KINDS = [
@@ -41,18 +44,28 @@ LIST = {"type": "string", "description": "The list number, such as L3"}
 SCHEMAS = {s["name"]: s for s in [
     _schema("club_overview", "Counts of fans, buyers, and fans who may be contacted."),
     _schema("buyer_profile", "The Ideal Customer Profile for a ticket: the signals its buyers share, and how well picks based "
-            "on it did on fans it had not seen.", product=PRODUCT),
+            "on it did on fans it had not seen.", product={**PRODUCT, "enum": list(profiles.NAMES)}),
     _schema("find_leads", "Finds the fans who best match the buyers of a ticket, have not bought it, may be contacted, "
             "and have a working email address. Saves them as a list and returns its number, such as L3.",
             product=PRODUCT, count={"type": "integer", "description": f"How many fans, from 1 to {MAX_LEADS}"}),
     _schema("read_replies", "What fans wrote back to earlier messages, sorted into kinds."),
-    _schema("do_not_contact", "Stops all messages to a fan. Use it when a reply asks for that in any wording.",
-            fan={"type": "string", "description": "The fan number, such as F12"}),
+    _schema("do_not_contact", "Stops all messages to a person. Use it when a reply asks for that in any wording.",
+            person={"type": "string", "description": "The number of the fan or decision maker, such as F12 or P12"}),
     _schema("read_list", "The kinds of fans on a list, how many of each, and the signals each kind shares most.", list=LIST),
     _schema("draft_message", "Saves a message to one kind of fan on a list, for club staff to approve. It is not sent.",
             list=LIST, kind={"type": "string", "enum": [*profiles.SEGMENTS, "everyone"], "description": "Who on the list it is for"},
             subject={"type": "string", "description": "At most 80 characters"},
             body={"type": "string", "description": "At most 900 characters. Write {first_name} where the fan's name goes."}),
+    _schema("find_companies", "Finds the companies that best match the ones who rented a hospitality box before. Saves them as a list.",
+            count={"type": "integer", "description": f"How many companies, from 1 to {MAX_COMPANIES}"}),
+    _schema("research_companies", "Searches the web for every company on a list, and finds which of its decision makers still work there "
+            "and can be written to.", list=LIST),
+    _schema("read_research", "What the web search found about the companies on a list, and who can be written to.", list=LIST),
+    _schema("draft_company_email", "Saves a personal email to one decision maker, for club staff to approve. It is not sent.",
+            person={"type": "string", "description": "The person's number, such as P12"},
+            quote={"type": "string", "description": "The exact words from the company's page that the email is built on"},
+            subject={"type": "string", "description": "At most 80 characters"},
+            body={"type": "string", "description": "At most 900 characters. Write {first_name} where their name goes."}),
     _schema("list_drafts", "Every draft, and whether it is waiting, approved, rejected or sent."),
     _schema("send_draft", "Sends a draft that club staff have approved. Any other draft is refused.",
             draft={"type": "string", "description": "The draft number, such as D3"}),
@@ -63,6 +76,15 @@ def _ref(value, letter):
     if not re.fullmatch(rf"{letter}\d{{1,9}}", str(value)):
         raise ToolError(f"'{value}' is not a valid number. It should look like {letter}12.")
     return int(value[1:])
+
+
+def _check_words(subject, body):
+    if not 1 <= len(subject.strip()) <= 80 or "\n" in subject:
+        raise ToolError("The subject must be one line of 1 to 80 characters.")
+    if not 1 <= len(body.strip()) <= 900:
+        raise ToolError("The body must be 1 to 900 characters.")
+    if re.search(r"[{}]", subject + body.replace("{first_name}", "")):
+        raise ToolError("Only {first_name} can be filled in, and only in the body.")
 
 
 class Toolbox:
@@ -78,11 +100,18 @@ class Toolbox:
         return getattr(self, name)(**given)
 
     def _profile(self, product):
-        if product not in profiles.PRODUCTS:
-            raise ToolError(f"Unknown ticket '{product}'. Choose from: {', '.join(profiles.PRODUCTS)}")
-        fans = self.store.fans(self.club)
+        if product not in profiles.NAMES:
+            raise ToolError(f"Unknown ticket '{product}'. Choose from: {', '.join(profiles.NAMES)}")
+        fans = self.store.companies(self.club) if product == profiles.COMPANY_PRODUCT else self.store.fans(self.club)
         profile = profiles.build(fans.values(), product)
         return fans, profile
+
+    def _ready_profile(self, product):
+        profile = self._profile(product)[1]
+        if not profile.ready:
+            raise ToolError(f"Only {profile.buyers} bought this before. At least {profiles.MIN_BUYERS} are needed, "
+                            "so any list would be a guess. Tell the user that.")
+        return profile
 
     def club_overview(self):
         return self.store.overview(self.club)
@@ -90,9 +119,9 @@ class Toolbox:
     def buyer_profile(self, product):
         fans, profile = self._profile(product)
         if not profile.ready:
-            return {"ticket": profiles.PRODUCTS[product], "buyers": profile.buyers, "ready": False,
+            return {"ticket": profiles.NAMES[product], "buyers": profile.buyers, "ready": False,
                     "why": f"Only {profile.buyers} buyers. At least {profiles.MIN_BUYERS} are needed for a fair profile."}
-        result = {"ticket": profiles.PRODUCTS[product], "buyers": profile.buyers, "ready": True,
+        result = {"ticket": profiles.NAMES[product], "buyers": profile.buyers, "ready": True,
                   "better_than_random": round(profiles.check(fans.values(), product), 1),
                   "traits": [{"signal": t.label, "buyers_percent": round(t.buyers * 100), "others_percent": round(t.others * 100),
                               "times_more_common": round(t.times, 1)} for t in profile.top_traits()]}
@@ -116,10 +145,9 @@ class Toolbox:
     def find_leads(self, product, count):
         if type(count) is not int or not 1 <= count <= MAX_LEADS:
             raise ToolError(f"count must be a whole number from 1 to {MAX_LEADS}")
-        _, profile = self._profile(product)
-        if not profile.ready:
-            raise ToolError(f"Only {profile.buyers} people bought this ticket. At least {profiles.MIN_BUYERS} are needed, "
-                            "so any list would be a guess. Tell the user that.")
+        if product not in profiles.PRODUCTS:
+            raise ToolError("find_leads is for fans. Use season or premium.")
+        profile = self._ready_profile(product)
         open_to = {i: f for i, f in self.store.contactable(self.club).items() if product not in f.bought}
         ranked = sorted(open_to, key=lambda i: (-profile.score(open_to[i]), i))
         best, bad = self._with_good_emails(ranked, open_to, count)
@@ -143,16 +171,20 @@ class Toolbox:
             self.cards.append({"type": "replies", "counts": counts, "replies": rows})
         return {"counts": counts, "replies": rows}
 
-    def do_not_contact(self, fan):
-        if not self.store.stop(self.club, _ref(fan, "F")):
-            raise ToolError(f"There is no fan {fan}")
-        return {"fan": fan, "contact": "stopped"}
+    def do_not_contact(self, person):
+        company = str(person).startswith("P")
+        stop = self.store.stop_contact if company else self.store.stop
+        if not stop(self.club, _ref(person, "P" if company else "F")):
+            raise ToolError(f"There is no {person}")
+        return {"person": person, "contact": "stopped"}
 
-    def _list(self, ref):
+    def _list(self, ref, companies=False):
         list_id = _ref(ref, "L")
         found = self.store.get_list(self.club, list_id)
         if not found:
-            raise ToolError(f"There is no list {ref}. Use find_leads first.")
+            raise ToolError(f"There is no list {ref}. Make one first.")
+        if (found[0] == profiles.COMPANY_PRODUCT) != companies:
+            raise ToolError(f"{ref} is a list of {'fans' if companies else 'companies'}. Use the tools for that kind of list.")
         return list_id, *found
 
     def read_list(self, list):
@@ -169,20 +201,17 @@ class Toolbox:
         fans = self.store.fans(self.club)
         if kind != "everyone" and not any(profiles.segment(fans[i]) == kind for i in chosen):
             raise ToolError(f"Nobody on list {list} is of the kind '{kind}'. Use read_list to see who is.")
-        if not 1 <= len(subject.strip()) <= 80 or "\n" in subject:
-            raise ToolError("The subject must be one line of 1 to 80 characters.")
-        if not 1 <= len(body.strip()) <= 900:
-            raise ToolError("The body must be 1 to 900 characters.")
-        if re.search(r"[{}]", subject + body.replace("{first_name}", "")):
-            raise ToolError("Only {first_name} can be filled in, and only in the body.")
-        draft_id = self.store.save_draft(self.club, list_id, kind, subject.strip(), body.strip())
+        _check_words(subject, body)
+        return self._drafted(self.store.save_draft(self.club, list_id, kind, subject.strip(), body.strip()))
+
+    def _drafted(self, draft_id):
         draft = self.store.draft(self.club, draft_id)
-        warning = "It mentions a price or an offer. Check it is real." if OFFER.search(subject + body) else ""
+        warning = "It mentions a price or an offer. Check it is real." if OFFER.search(draft["subject"] + draft["body"]) else ""
         self.cards.append({"type": "draft", **draft, "warning": warning})
         return {"draft": f"D{draft_id}", "status": "waiting for staff to approve", "recipients": draft["recipients"], "warning": warning}
 
     def list_drafts(self):
-        return {"drafts": [{"draft": f"D{d['id']}", "status": d["status"], "for": d["kind"], "recipients": d["recipients"]}
+        return {"drafts": [{"draft": f"D{d['id']}", "status": d["status"], "to": d["to"], "recipients": d["recipients"]}
                            for d in self.store.drafts(self.club)]}
 
     def send_draft(self, draft):
@@ -195,3 +224,70 @@ class Toolbox:
             raise ToolError(f"Draft {draft} is {now['status']}. Only a draft approved on the screen can be sent, and only once.")
         self.cards.append({"type": "sent", "draft": f"D{draft_id}", "subject": now["subject"], "sent": sent, "left_out": now["left_out"]})
         return {"draft": draft, "sent": sent, "left_out": now["left_out"]}
+
+    def find_companies(self, count):
+        if type(count) is not int or not 1 <= count <= MAX_COMPANIES:
+            raise ToolError(f"count must be a whole number from 1 to {MAX_COMPANIES}")
+        profile = self._ready_profile(profiles.COMPANY_PRODUCT)
+        open_to = {i: c for i, c in self.store.companies(self.club).items() if not c.bought}
+        best = sorted(open_to, key=lambda i: (-profile.score(open_to[i]), i))[:count]
+        list_id = self.store.save_list(self.club, profiles.COMPANY_PRODUCT, best)
+        self.cards.append({"type": "companies", "list": f"L{list_id}", "companies": [
+            {"name": open_to[i].name, "site": open_to[i].email, "signals": open_to[i].signals, "why": profile.reasons(open_to[i])} for i in best]})
+        return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to),
+                "companies": [{"name": open_to[i].name, "why": profile.reasons(open_to[i])} for i in best]}
+
+    def _reachable(self, company_id, pages):
+        """Splits a company's contacts into those worth writing to and those who are not, with the reason."""
+        yes, no = {}, []
+        for i, person in self.store.contacts(self.club, company_id).items():
+            reason = ("asked us to stop" if person["stopped"] else
+                      "no longer on the company's website" if not business.still_there(person, pages) else
+                      "email address failed the check" if not self.store.already_good([person["email"]]) else None)
+            if reason:
+                no.append({"name": person["name"], "title": person["title"], "why": reason})
+            else:
+                yes[i] = person
+        return yes, no
+
+    def research_companies(self, list):
+        _, _, chosen = self._list(list, companies=True)
+        companies, card = self.store.companies(self.club), []
+        for i in chosen:
+            pages = self.store.web.search(companies[i])
+            present = [p["email"] for p in self.store.contacts(self.club, i).values() if business.still_there(p, pages)]
+            try:
+                self.store.good_emails(present)  # Nobody who has left is paid for.
+            except CheckerDown:
+                raise ToolError("The email check is not answering, so the research was stopped. Please try again later.") from None
+            self.store.save_research(self.club, i, pages)
+            yes, no = self._reachable(i, pages)
+            card.append({"name": companies[i].name, "pages": [{"title": p["title"], "url": p["url"]} for p in pages],
+                         "people": [{k: p[k] for k in ("name", "title", "email", "phone")} for p in yes.values()], "left_out": no})
+        self.cards.append({"type": "research", "companies": card})
+        return {"list": list, "researched": len(card), "decision_makers": sum(len(c["people"]) for c in card),
+                "left_out": sum(len(c["left_out"]) for c in card)}
+
+    def read_research(self, list):
+        _, _, chosen = self._list(list, companies=True)
+        companies, found = self.store.companies(self.club), []
+        for i in chosen:
+            pages = self.store.research(self.club, i)
+            if pages is None:
+                raise ToolError(f"The companies on {list} have not been researched yet.")
+            found.append({"company": companies[i].name, "signals": companies[i].signals,
+                          "pages": [{**p, "text": CONTACT.sub("[hidden]", p["text"])} for p in pages],
+                          "people": [{"person": f"P{n}", "title": p["title"]} for n, p in self._reachable(i, pages)[0].items()]})
+        return {"companies": found}
+
+    def draft_company_email(self, person, quote, subject, body):
+        contact_id = _ref(person, "P")
+        found = self.store.contact(self.club, contact_id)
+        pages = self.store.research(self.club, found[0]) if found else None
+        if not pages or contact_id not in self._reachable(found[0], pages)[0]:
+            raise ToolError(f"{person} can't be written to. Use read_research to see who can.")
+        url = business.quoted(quote, pages)
+        if not url:
+            raise ToolError("Those words are not on the company's pages. Copy a sentence exactly as it is written there.")
+        _check_words(subject, body)
+        return self._drafted(self.store.save_company_draft(self.club, contact_id, quote.strip(), url, subject.strip(), body.strip()))

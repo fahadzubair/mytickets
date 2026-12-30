@@ -77,7 +77,7 @@ def create_app(store=None, brain=None):
     @app.get("/api/dashboard")
     def dashboard(club: Club):
         box = Toolbox(store, club)
-        return {"overview": store.overview(club), "profiles": [box.buyer_profile(p) for p in profiles.PRODUCTS],
+        return {"overview": store.overview(club), "profiles": [box.buyer_profile(p) for p in profiles.NAMES],
                 "files": [vars(r) for r in store.reports[club]],
                 "brain": "Claude" if isinstance(brain, brains.ClaudeBrain) else "scripted"}
 

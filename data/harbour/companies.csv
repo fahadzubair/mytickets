@@ -1,0 +1,234 @@
+company,website,industry,employees,revenue,hiring_sales,distance_miles,bought_hospitality
+Hallowmere Freight,hallowmere-freight.example,Logistics,201 to 500,$50m to $100m,N,39.0,N
+Eskerholt Software,eskerholt-software.example,Technology,201 to 500,$50m to $100m,Y,22.7,N
+Juniperfold Builders,juniperfold-builders.example,Construction,51 to 200,under $10m,N,29.7,N
+Orrinstead Freight,orrinstead-freight.example,Logistics,Over 500,over $100m,Y,6.6,Y
+Cawthwaite Wealth,cawthwaite-wealth.example,Finance,1 to 50,under $10m,N,10.3,N
+Cawthwaite Legal,cawthwaite-legal.example,Law,1 to 50,under $10m,N,35.2,N
+Saltersgill Legal,saltersgill-legal.example,Law,1 to 50,under $10m,N,25.7,N
+Mossingham Builders,mossingham-builders.example,Construction,1 to 50,$10m to $50m,Y,6.4,N
+Dunlarrow Wealth,dunlarrow-wealth.example,Finance,Over 500,over $100m,N,8.2,N
+Inverloch Foods,inverloch-foods.example,Retail,1 to 50,under $10m,N,3.8,N
+Netherquay Builders,netherquay-builders.example,Construction,51 to 200,$10m to $50m,Y,3.5,N
+Cawthwaite Software,cawthwaite-software.example,Technology,1 to 50,under $10m,N,43.6,N
+Larkenfell Foods,larkenfell-foods.example,Retail,201 to 500,$50m to $100m,N,11.8,N
+Fennimarsh Legal,fennimarsh-legal.example,Law,1 to 50,under $10m,N,3.4,N
+Brindlemoor Foods,brindlemoor-foods.example,Retail,1 to 50,under $10m,Y,9.1,N
+Cawthwaite Freight,cawthwaite-freight.example,Logistics,1 to 50,under $10m,N,32.5,N
+Kettlebrae Systems,kettlebrae-systems.example,Technology,51 to 200,under $10m,N,26.7,N
+Juniperfold Couriers,juniperfold-couriers.example,Logistics,51 to 200,under $10m,N,23.1,N
+Cawthwaite Builders,cawthwaite-builders.example,Construction,51 to 200,under $10m,N,29.3,N
+Gorsewick Insurance,gorsewick-insurance.example,Finance,201 to 500,$50m to $100m,N,21.5,Y
+Cawthwaite Couriers,cawthwaite-couriers.example,Logistics,201 to 500,$50m to $100m,N,6.8,N
+Mossingham Foods,mossingham-foods.example,Retail,1 to 50,under $10m,Y,34.0,N
+Kettlebrae Wealth,kettlebrae-wealth.example,Finance,201 to 500,$50m to $100m,N,7.6,N
+Cawthwaite Systems,cawthwaite-systems.example,Technology,1 to 50,under $10m,N,41.1,N
+Saltersgill Law,saltersgill-law.example,Law,1 to 50,under $10m,N,36.7,N
+Netherquay Wealth,netherquay-wealth.example,Finance,51 to 200,$50m to $100m,N,10.2,N
+Dunlarrow Law,dunlarrow-law.example,Law,201 to 500,$10m to $50m,Y,19.7,N
+Fennimarsh Foods,fennimarsh-foods.example,Retail,1 to 50,$10m to $50m,Y,35.2,Y
+Orrinstead Builders,orrinstead-builders.example,Construction,51 to 200,$50m to $100m,Y,35.8,Y
+Orrinstead Homes,orrinstead-homes.example,Construction,51 to 200,under $10m,Y,30.4,N
+Umberfield Insurance,umberfield-insurance.example,Finance,201 to 500,$50m to $100m,N,12.7,N
+Tarnbeck Wealth,tarnbeck-wealth.example,Finance,1 to 50,$10m to $50m,N,32.3,N
+Netherquay Systems,netherquay-systems.example,Technology,1 to 50,under $10m,Y,19.5,N
+Saltersgill Builders,saltersgill-builders.example,Construction,1 to 50,$10m to $50m,Y,2.5,Y
+Umberfield Foods,umberfield-foods.example,Retail,201 to 500,$10m to $50m,Y,11.3,N
+Umberfield Law,umberfield-law.example,Law,201 to 500,$10m to $50m,N,18.2,Y
+Fennimarsh Stores,fennimarsh-stores.example,Retail,Over 500,over $100m,Y,19.3,N
+Brindlemoor Couriers,brindlemoor-couriers.example,Logistics,1 to 50,under $10m,Y,18.4,N
+Mossingham Freight,mossingham-freight.example,Logistics,201 to 500,$50m to $100m,N,17.4,N
+Dunlarrow Freight,dunlarrow-freight.example,Logistics,51 to 200,$10m to $50m,N,37.0,N
+Hallowmere Software,hallowmere-software.example,Technology,51 to 200,$50m to $100m,N,19.0,N
+Tarnbeck Legal,tarnbeck-legal.example,Law,51 to 200,under $10m,N,39.8,N
+Eskerholt Wealth,eskerholt-wealth.example,Finance,1 to 50,under $10m,Y,22.6,N
+Mossingham Legal,mossingham-legal.example,Law,201 to 500,over $100m,Y,10.6,Y
+Dunlarrow Legal,dunlarrow-legal.example,Law,51 to 200,$10m to $50m,N,14.6,N
+Netherquay Software,netherquay-software.example,Technology,51 to 200,under $10m,Y,19.9,Y
+Hallowmere Legal,hallowmere-legal.example,Law,1 to 50,under $10m,N,33.2,N
+Mossingham Couriers,mossingham-couriers.example,Logistics,51 to 200,$50m to $100m,Y,12.6,N
+Pellworth Legal,pellworth-legal.example,Law,Over 500,over $100m,N,26.5,N
+Eskerholt Freight,eskerholt-freight.example,Logistics,Over 500,over $100m,N,12.2,N
+Dunlarrow Software,dunlarrow-software.example,Technology,1 to 50,under $10m,N,14.4,N
+Netherquay Homes,netherquay-homes.example,Construction,51 to 200,$10m to $50m,N,12.6,Y
+Rushenby Software,rushenby-software.example,Technology,201 to 500,$10m to $50m,Y,25.2,N
+Orrinstead Law,orrinstead-law.example,Law,1 to 50,$10m to $50m,N,21.5,N
+Fennimarsh Wealth,fennimarsh-wealth.example,Finance,51 to 200,$10m to $50m,Y,41.9,N
+Inverloch Couriers,inverloch-couriers.example,Logistics,51 to 200,$50m to $100m,N,24.3,Y
+Umberfield Systems,umberfield-systems.example,Technology,1 to 50,under $10m,N,2.4,N
+Mossingham Stores,mossingham-stores.example,Retail,1 to 50,under $10m,Y,38.3,N
+Cawthwaite Homes,cawthwaite-homes.example,Construction,1 to 50,under $10m,N,34.8,N
+Saltersgill Freight,saltersgill-freight.example,Logistics,1 to 50,under $10m,N,13.7,N
+Saltersgill Homes,saltersgill-homes.example,Construction,1 to 50,under $10m,Y,29.0,Y
+Orrinstead Software,orrinstead-software.example,Technology,51 to 200,$50m to $100m,N,28.8,N
+Fennimarsh Homes,fennimarsh-homes.example,Construction,1 to 50,under $10m,Y,21.3,N
+Larkenfell Law,larkenfell-law.example,Law,Over 500,over $100m,N,33.1,Y
+Quillhaven Couriers,quillhaven-couriers.example,Logistics,201 to 500,over $100m,N,23.0,N
+Mossingham Homes,mossingham-homes.example,Construction,201 to 500,$50m to $100m,N,29.2,N
+Kettlebrae Insurance,kettlebrae-insurance.example,Finance,51 to 200,$10m to $50m,N,15.4,Y
+Hallowmere Stores,hallowmere-stores.example,Retail,1 to 50,under $10m,N,19.1,N
+Kettlebrae Couriers,kettlebrae-couriers.example,Logistics,201 to 500,$50m to $100m,N,5.8,N
+Saltersgill Software,saltersgill-software.example,Technology,201 to 500,over $100m,N,14.0,N
+Kettlebrae Stores,kettlebrae-stores.example,Retail,1 to 50,$10m to $50m,N,28.4,N
+Inverloch Stores,inverloch-stores.example,Retail,1 to 50,under $10m,N,38.6,N
+Hallowmere Homes,hallowmere-homes.example,Construction,51 to 200,$50m to $100m,N,6.1,N
+Gorsewick Systems,gorsewick-systems.example,Technology,51 to 200,$50m to $100m,N,38.0,N
+Quillhaven Freight,quillhaven-freight.example,Logistics,201 to 500,$50m to $100m,Y,32.6,N
+Gorsewick Software,gorsewick-software.example,Technology,51 to 200,$10m to $50m,N,13.0,N
+Cawthwaite Stores,cawthwaite-stores.example,Retail,51 to 200,under $10m,Y,9.4,N
+Saltersgill Systems,saltersgill-systems.example,Technology,1 to 50,under $10m,N,19.5,N
+Orrinstead Couriers,orrinstead-couriers.example,Logistics,1 to 50,under $10m,N,19.5,N
+Mossingham Software,mossingham-software.example,Technology,51 to 200,$50m to $100m,Y,31.1,Y
+Larkenfell Legal,larkenfell-legal.example,Law,1 to 50,$10m to $50m,N,42.0,N
+Inverloch Systems,inverloch-systems.example,Technology,1 to 50,$10m to $50m,N,8.3,N
+Kettlebrae Legal,kettlebrae-legal.example,Law,1 to 50,under $10m,N,14.6,N
+Hallowmere Insurance,hallowmere-insurance.example,Finance,201 to 500,$10m to $50m,Y,7.2,N
+Netherquay Couriers,netherquay-couriers.example,Logistics,51 to 200,$10m to $50m,N,26.8,Y
+Umberfield Legal,umberfield-legal.example,Law,1 to 50,under $10m,N,25.8,N
+Rushenby Systems,rushenby-systems.example,Technology,Over 500,over $100m,N,10.4,N
+Larkenfell Couriers,larkenfell-couriers.example,Logistics,201 to 500,over $100m,N,41.0,Y
+Rushenby Legal,rushenby-legal.example,Law,1 to 50,under $10m,N,3.6,N
+Eskerholt Legal,eskerholt-legal.example,Law,201 to 500,$10m to $50m,N,17.4,N
+Pellworth Freight,pellworth-freight.example,Logistics,201 to 500,$50m to $100m,N,43.1,N
+Umberfield Freight,umberfield-freight.example,Logistics,201 to 500,over $100m,N,12.7,N
+Larkenfell Builders,larkenfell-builders.example,Construction,51 to 200,$10m to $50m,N,37.8,N
+Netherquay Law,netherquay-law.example,Law,1 to 50,under $10m,N,42.5,N
+Brindlemoor Freight,brindlemoor-freight.example,Logistics,201 to 500,$50m to $100m,Y,27.9,N
+Cawthwaite Law,cawthwaite-law.example,Law,201 to 500,over $100m,Y,30.3,Y
+Rushenby Foods,rushenby-foods.example,Retail,51 to 200,under $10m,Y,5.7,N
+Pellworth Homes,pellworth-homes.example,Construction,201 to 500,$50m to $100m,Y,37.8,N
+Pellworth Software,pellworth-software.example,Technology,51 to 200,$10m to $50m,N,11.0,N
+Inverloch Builders,inverloch-builders.example,Construction,201 to 500,over $100m,N,25.8,N
+Pellworth Stores,pellworth-stores.example,Retail,1 to 50,under $10m,Y,19.5,N
+Pellworth Insurance,pellworth-insurance.example,Finance,1 to 50,under $10m,N,13.7,N
+Tarnbeck Builders,tarnbeck-builders.example,Construction,1 to 50,under $10m,N,13.6,N
+Tarnbeck Systems,tarnbeck-systems.example,Technology,51 to 200,$50m to $100m,Y,16.5,N
+Gorsewick Foods,gorsewick-foods.example,Retail,51 to 200,$50m to $100m,N,34.6,N
+Larkenfell Insurance,larkenfell-insurance.example,Finance,201 to 500,$50m to $100m,N,5.5,N
+Quillhaven Insurance,quillhaven-insurance.example,Finance,1 to 50,$10m to $50m,N,1.3,N
+Pellworth Couriers,pellworth-couriers.example,Logistics,Over 500,over $100m,N,40.2,N
+Hallowmere Law,hallowmere-law.example,Law,1 to 50,under $10m,N,1.5,Y
+Orrinstead Insurance,orrinstead-insurance.example,Finance,201 to 500,$50m to $100m,N,17.1,Y
+Hallowmere Wealth,hallowmere-wealth.example,Finance,51 to 200,under $10m,N,27.5,N
+Juniperfold Software,juniperfold-software.example,Technology,51 to 200,$10m to $50m,N,19.1,N
+Inverloch Homes,inverloch-homes.example,Construction,1 to 50,under $10m,N,8.5,N
+Brindlemoor Software,brindlemoor-software.example,Technology,1 to 50,under $10m,Y,40.6,N
+Larkenfell Wealth,larkenfell-wealth.example,Finance,1 to 50,under $10m,Y,17.7,Y
+Fennimarsh Couriers,fennimarsh-couriers.example,Logistics,1 to 50,under $10m,N,13.3,Y
+Eskerholt Foods,eskerholt-foods.example,Retail,201 to 500,over $100m,N,26.6,N
+Cawthwaite Foods,cawthwaite-foods.example,Retail,1 to 50,under $10m,N,5.0,N
+Rushenby Insurance,rushenby-insurance.example,Finance,1 to 50,under $10m,Y,32.6,Y
+Umberfield Wealth,umberfield-wealth.example,Finance,51 to 200,$50m to $100m,Y,32.0,N
+Umberfield Stores,umberfield-stores.example,Retail,1 to 50,$10m to $50m,N,25.3,N
+Brindlemoor Law,brindlemoor-law.example,Law,51 to 200,under $10m,N,31.0,Y
+Dunlarrow Systems,dunlarrow-systems.example,Technology,51 to 200,$50m to $100m,N,30.8,N
+Larkenfell Stores,larkenfell-stores.example,Retail,1 to 50,under $10m,Y,14.7,Y
+Rushenby Builders,rushenby-builders.example,Construction,1 to 50,under $10m,N,34.5,N
+Mossingham Insurance,mossingham-insurance.example,Finance,Over 500,over $100m,Y,21.6,N
+Inverloch Freight,inverloch-freight.example,Logistics,51 to 200,$10m to $50m,N,15.2,N
+Saltersgill Foods,saltersgill-foods.example,Retail,Over 500,over $100m,Y,32.6,N
+Fennimarsh Software,fennimarsh-software.example,Technology,51 to 200,$50m to $100m,N,44.8,N
+Tarnbeck Law,tarnbeck-law.example,Law,201 to 500,over $100m,Y,4.2,Y
+Pellworth Systems,pellworth-systems.example,Technology,1 to 50,under $10m,N,19.8,N
+Netherquay Insurance,netherquay-insurance.example,Finance,51 to 200,under $10m,N,10.8,N
+Larkenfell Software,larkenfell-software.example,Technology,1 to 50,under $10m,N,9.3,N
+Saltersgill Stores,saltersgill-stores.example,Retail,51 to 200,under $10m,N,43.3,N
+Fennimarsh Systems,fennimarsh-systems.example,Technology,Over 500,over $100m,Y,32.1,N
+Gorsewick Freight,gorsewick-freight.example,Logistics,51 to 200,$10m to $50m,N,2.9,N
+Dunlarrow Couriers,dunlarrow-couriers.example,Logistics,51 to 200,under $10m,N,9.2,N
+Umberfield Homes,umberfield-homes.example,Construction,1 to 50,under $10m,Y,28.3,N
+Fennimarsh Law,fennimarsh-law.example,Law,1 to 50,under $10m,N,15.6,N
+Juniperfold Stores,juniperfold-stores.example,Retail,51 to 200,$10m to $50m,N,26.2,N
+Juniperfold Law,juniperfold-law.example,Law,Over 500,over $100m,N,23.4,N
+Inverloch Legal,inverloch-legal.example,Law,201 to 500,over $100m,N,18.4,N
+Fennimarsh Builders,fennimarsh-builders.example,Construction,51 to 200,$50m to $100m,N,35.1,N
+Larkenfell Systems,larkenfell-systems.example,Technology,1 to 50,under $10m,Y,33.3,N
+Tarnbeck Software,tarnbeck-software.example,Technology,1 to 50,$10m to $50m,N,30.9,N
+Quillhaven Builders,quillhaven-builders.example,Construction,1 to 50,$10m to $50m,N,32.9,N
+Dunlarrow Builders,dunlarrow-builders.example,Construction,51 to 200,$10m to $50m,N,12.3,N
+Quillhaven Wealth,quillhaven-wealth.example,Finance,Over 500,over $100m,N,11.0,N
+Tarnbeck Insurance,tarnbeck-insurance.example,Finance,201 to 500,$10m to $50m,N,32.2,N
+Tarnbeck Stores,tarnbeck-stores.example,Retail,1 to 50,$10m to $50m,N,41.4,N
+Pellworth Wealth,pellworth-wealth.example,Finance,201 to 500,over $100m,N,39.2,Y
+Umberfield Software,umberfield-software.example,Technology,201 to 500,$10m to $50m,N,39.0,N
+Inverloch Wealth,inverloch-wealth.example,Finance,51 to 200,$50m to $100m,N,44.1,Y
+Mossingham Law,mossingham-law.example,Law,1 to 50,$10m to $50m,N,24.1,Y
+Brindlemoor Insurance,brindlemoor-insurance.example,Finance,201 to 500,$10m to $50m,Y,4.0,Y
+Orrinstead Stores,orrinstead-stores.example,Retail,51 to 200,$50m to $100m,N,18.0,N
+Hallowmere Systems,hallowmere-systems.example,Technology,201 to 500,$10m to $50m,N,25.6,N
+Pellworth Law,pellworth-law.example,Law,51 to 200,$10m to $50m,N,30.8,N
+Dunlarrow Foods,dunlarrow-foods.example,Retail,1 to 50,under $10m,Y,8.6,N
+Kettlebrae Law,kettlebrae-law.example,Law,51 to 200,$10m to $50m,N,4.9,N
+Brindlemoor Wealth,brindlemoor-wealth.example,Finance,1 to 50,$10m to $50m,Y,25.5,Y
+Netherquay Freight,netherquay-freight.example,Logistics,Over 500,over $100m,N,17.4,N
+Juniperfold Insurance,juniperfold-insurance.example,Finance,Over 500,over $100m,Y,9.9,N
+Gorsewick Stores,gorsewick-stores.example,Retail,1 to 50,under $10m,N,22.6,N
+Eskerholt Couriers,eskerholt-couriers.example,Logistics,51 to 200,under $10m,Y,4.9,N
+Tarnbeck Couriers,tarnbeck-couriers.example,Logistics,1 to 50,under $10m,Y,24.7,N
+Eskerholt Homes,eskerholt-homes.example,Construction,1 to 50,under $10m,Y,29.7,N
+Larkenfell Freight,larkenfell-freight.example,Logistics,1 to 50,under $10m,N,13.8,N
+Gorsewick Builders,gorsewick-builders.example,Construction,201 to 500,$50m to $100m,N,30.6,N
+Brindlemoor Legal,brindlemoor-legal.example,Law,1 to 50,$10m to $50m,N,7.8,Y
+Fennimarsh Freight,fennimarsh-freight.example,Logistics,1 to 50,under $10m,N,2.4,N
+Kettlebrae Software,kettlebrae-software.example,Technology,1 to 50,under $10m,Y,16.3,N
+Saltersgill Couriers,saltersgill-couriers.example,Logistics,1 to 50,under $10m,N,16.1,N
+Juniperfold Foods,juniperfold-foods.example,Retail,1 to 50,under $10m,N,21.3,N
+Gorsewick Law,gorsewick-law.example,Law,51 to 200,$50m to $100m,Y,12.5,Y
+Cawthwaite Insurance,cawthwaite-insurance.example,Finance,1 to 50,under $10m,N,33.0,N
+Tarnbeck Homes,tarnbeck-homes.example,Construction,51 to 200,under $10m,Y,40.2,Y
+Orrinstead Wealth,orrinstead-wealth.example,Finance,201 to 500,over $100m,N,9.0,Y
+Dunlarrow Insurance,dunlarrow-insurance.example,Finance,Over 500,over $100m,Y,24.1,N
+Brindlemoor Systems,brindlemoor-systems.example,Technology,51 to 200,$10m to $50m,N,42.2,N
+Saltersgill Wealth,saltersgill-wealth.example,Finance,201 to 500,$50m to $100m,N,38.3,Y
+Brindlemoor Homes,brindlemoor-homes.example,Construction,1 to 50,under $10m,N,40.8,N
+Gorsewick Homes,gorsewick-homes.example,Construction,201 to 500,$10m to $50m,Y,4.9,Y
+Dunlarrow Homes,dunlarrow-homes.example,Construction,201 to 500,over $100m,Y,15.0,N
+Inverloch Law,inverloch-law.example,Law,201 to 500,over $100m,Y,34.1,Y
+Kettlebrae Freight,kettlebrae-freight.example,Logistics,1 to 50,under $10m,Y,37.7,N
+Quillhaven Law,quillhaven-law.example,Law,51 to 200,under $10m,N,8.6,N
+Quillhaven Stores,quillhaven-stores.example,Retail,1 to 50,$10m to $50m,N,35.9,N
+Gorsewick Wealth,gorsewick-wealth.example,Finance,1 to 50,$10m to $50m,Y,15.1,N
+Juniperfold Homes,juniperfold-homes.example,Construction,1 to 50,$10m to $50m,N,38.3,N
+Netherquay Stores,netherquay-stores.example,Retail,1 to 50,under $10m,N,39.5,N
+Rushenby Wealth,rushenby-wealth.example,Finance,201 to 500,$50m to $100m,N,32.3,Y
+Tarnbeck Foods,tarnbeck-foods.example,Retail,1 to 50,under $10m,Y,30.5,N
+Rushenby Stores,rushenby-stores.example,Retail,1 to 50,under $10m,N,26.0,N
+Gorsewick Couriers,gorsewick-couriers.example,Logistics,51 to 200,under $10m,Y,37.4,Y
+Umberfield Couriers,umberfield-couriers.example,Logistics,1 to 50,under $10m,Y,28.7,N
+Eskerholt Systems,eskerholt-systems.example,Technology,51 to 200,$50m to $100m,Y,28.1,Y
+Inverloch Insurance,inverloch-insurance.example,Finance,1 to 50,under $10m,Y,10.0,Y
+Mossingham Systems,mossingham-systems.example,Technology,1 to 50,under $10m,N,17.0,N
+Juniperfold Freight,juniperfold-freight.example,Logistics,201 to 500,over $100m,N,32.9,Y
+Eskerholt Law,eskerholt-law.example,Law,51 to 200,$50m to $100m,N,29.1,N
+Quillhaven Systems,quillhaven-systems.example,Technology,201 to 500,$10m to $50m,N,8.4,N
+Hallowmere Couriers,hallowmere-couriers.example,Logistics,201 to 500,$50m to $100m,N,33.6,Y
+Rushenby Law,rushenby-law.example,Law,1 to 50,under $10m,N,39.8,Y
+Rushenby Homes,rushenby-homes.example,Construction,51 to 200,$10m to $50m,N,30.5,N
+Eskerholt Stores,eskerholt-stores.example,Retail,201 to 500,$10m to $50m,Y,13.1,Y
+Netherquay Foods,netherquay-foods.example,Retail,Over 500,over $100m,N,33.2,N
+Tarnbeck Freight,tarnbeck-freight.example,Logistics,201 to 500,$10m to $50m,Y,5.2,N
+Dunlarrow Stores,dunlarrow-stores.example,Retail,51 to 200,under $10m,Y,38.5,N
+Kettlebrae Foods,kettlebrae-foods.example,Retail,1 to 50,under $10m,N,20.0,N
+Mossingham Wealth,mossingham-wealth.example,Finance,Over 500,over $100m,N,27.3,N
+Orrinstead Legal,orrinstead-legal.example,Law,1 to 50,under $10m,N,31.7,N
+Inverloch Software,inverloch-software.example,Technology,1 to 50,under $10m,N,8.9,N
+Hallowmere Foods,hallowmere-foods.example,Retail,1 to 50,under $10m,N,12.1,N
+Eskerholt Insurance,eskerholt-insurance.example,Finance,1 to 50,under $10m,Y,2.3,N
+Orrinstead Systems,orrinstead-systems.example,Technology,51 to 200,$10m to $50m,N,4.1,N
+Eskerholt Builders,eskerholt-builders.example,Construction,Over 500,over $100m,N,6.8,N
+Gorsewick Legal,gorsewick-legal.example,Law,201 to 500,$50m to $100m,N,30.2,Y
+Saltersgill Insurance,saltersgill-insurance.example,Finance,1 to 50,$10m to $50m,N,37.9,N
+Brindlemoor Stores,brindlemoor-stores.example,Retail,51 to 200,$10m to $50m,Y,21.7,N
+Quillhaven Foods,quillhaven-foods.example,Retail,1 to 50,$10m to $50m,N,25.1,N
+Brindlemoor Builders,brindlemoor-builders.example,Construction,51 to 200,$50m to $100m,N,12.1,N
+Kettlebrae Builders,kettlebrae-builders.example,Construction,1 to 50,under $10m,N,29.8,N
+Fennimarsh Insurance,fennimarsh-insurance.example,Finance,Over 500,over $100m,N,43.1,N
+Juniperfold Wealth,juniperfold-wealth.example,Finance,201 to 500,$50m to $100m,N,4.9,N
+Quillhaven Legal,quillhaven-legal.example,Law,1 to 50,$10m to $50m,N,29.4,N
+Umberfield Builders,umberfield-builders.example,Construction,51 to 200,$10m to $50m,N,29.3,N
+Pellworth Foods,pellworth-foods.example,Retail,1 to 50,under $10m,N,4.8,N
+Rushenby Freight,rushenby-freight.example,Logistics,51 to 200,$10m to $50m,Y,41.8,N
+Rushenby Couriers,rushenby-couriers.example,Logistics,201 to 500,over $100m,Y,1.7,Y
+Hallowmere Freight,hallowmere-freight.example,Logistics,201 to 500,$50m to $100m,N,39.0,N
+Eskerholt Software,eskerholt-software.example,Technology,201 to 500,$50m to $100m,Y,22.7,N
+Juniperfold Builders,juniperfold-builders.example,Construction,51 to 200,under $10m,N,29.7,N

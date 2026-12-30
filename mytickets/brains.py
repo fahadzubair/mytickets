@@ -41,6 +41,15 @@ WORDS = {  # What the scripted writer says to each kind of fan
 }
 
 
+ROLES = {  # What the scripted writer says to each kind of decision maker
+    "Chief Executive": "A box is a quiet place to talk with the people who matter most to your business.",
+    "Head of Sales": "A box gives your team a relaxed way to spend time with clients.",
+    "Head of Marketing": "A box is an easy way to host partners and make them feel welcome.",
+    "People Director": "A box is a good way to say thank you to your team.",
+}
+COMPANIES = ("compan", "business", "corporate", "b2b", "decision maker", "hospitality")
+
+
 def _wants(text, *words):
     return re.search(rf"\b({'|'.join(words)})", text, re.I)
 
@@ -60,6 +69,9 @@ class ScriptedBrain:
         leads = _wants(asked, "find", "lead", "who should", "list of", "top", "best fans")
         earlier = [m["content"] for m in messages[:start] if isinstance(m["content"], str)]
         lists = re.findall(r"\bL\d+\b", question) or ([] if leads else re.findall(r"\bL\d+\b", " ".join(earlier)))
+        about_them = message and not leads and lists and earlier and _wants(earlier[-1], *COMPANIES)  # "Now write to them"
+        if _wants(question, *COMPANIES) or about_them:
+            product = "hospitality"
         return getattr(self, agent)(asked, results, product, message, leads, lists[-1] if lists else None)
 
     def _call(self, name, **given):
@@ -73,7 +85,7 @@ class ScriptedBrain:
         if results and "traits" in results[0]:
             r = results[0]
             shared = "; ".join(f"{t['signal']} ({t['times_more_common']}x more common)" for t in r["traits"][:3])
-            return Step(f"{r['ticket']} buyers stand out in these ways: {shared}. Tested on fans it had not seen, this profile "
+            return Step(f"{r['ticket']} buyers stand out in these ways: {shared}. Tested on records it had not seen, this profile "
                         f"found {r['better_than_random']} times more buyers than picking at random.")
         if results and "why" in results[0]:
             return Step(f"I can't give a fair profile for this ticket yet. {results[0]['why']}")
@@ -85,12 +97,14 @@ class ScriptedBrain:
         if _wants(asked, "send") and not leads and not _wants(asked, "write", "draft"):
             return self._call("hand_off", to="messenger", note="Send the approved drafts.")
         if message and found and not leads:
-            return self._call("hand_off", to="writer", note=f"Write a message for list {found}.")
+            return self._call("hand_off", to="writer", note=f"Write a message for {'company ' if product == 'hospitality' else ''}list {found}.")
+        if (leads or message) and product == "hospitality":
+            return self._call("hand_off", to="researcher", note="Find companies and their decision makers." + (" Then get emails written." if message else ""))
         if leads or message:
             return self._call("hand_off", to="scout", note=f"Find fans for {product} tickets." + (" Then get a message written." if message else ""))
         if _wants(asked, "repl", "write back", "wrote", "said", "saying", "feedback", "respon"):
             return self._call("hand_off", to="writer", note="Sum up what fans wrote back.")
-        if _wants(asked, "premium", "season", "profile", "ideal", "icp"):
+        if _wants(asked, "premium", "season", "profile", "ideal", "icp", *COMPANIES):
             return self._call("buyer_profile", product=product)
         return self._call("club_overview")
 
@@ -105,7 +119,39 @@ class ScriptedBrain:
         return Step(f"I picked the {r['found']} best matches from {r['chosen_from']:,} fans who may be contacted and don't have "
                     f"this ticket yet.{removed} They are saved as list {r['list']}, with the signals behind each pick. Ask me to write a message for them.")
 
+    def researcher(self, asked, results, product, message, leads, found):
+        if not results:
+            number = re.search(r"\b\d+\b", asked)
+            return self._call("find_companies", count=int(number[0]) if number else 5)
+        if len(results) == 1:
+            return self._call("research_companies", list=results[0]["list"])
+        r = results[1]
+        if message:
+            return self._call("hand_off", to="writer", note=f"Write to the decision makers on company list {r['list']}.")
+        return Step(f"I found {r['researched']} companies and searched the web for each. {r['decision_makers']} decision makers can be "
+                    f"written to, and I left out {r['left_out']}. The companies are saved as list {r['list']}. Ask me to write to them.")
+
+    def write_to_companies(self, results, found):
+        if not results:
+            return self._call("read_research", list=found)
+        if len(results) == 1:
+            emails = []
+            for c in results[0]["companies"]:
+                news = next((p["text"] for p in c["pages"] if p["url"].endswith("/news")), None)
+                if not news:
+                    continue
+                quote = news.split(". ")[0] + "."
+                emails += [("draft_company_email", {
+                    "person": p["person"], "quote": quote, "subject": f"An idea for {c['company']}", "body": (
+                        f"Hi {{first_name}},\n\nI read on your website that {quote} Congratulations.\n\n{ROLES[p['title']]} "
+                        "Would you like to see one at our next game?\n\nIf you would rather not hear from us, reply STOP.")}) for p in c["people"]]
+            return self._calls(*emails) if emails else Step("I found nobody at these companies who can be written to.")
+        return Step(f"I wrote {len(results) - 1} personal emails, one for each decision maker. Each is built on a sentence from their "
+                    "company's own website. They are waiting for you to approve. Nothing has been sent.")
+
     def writer(self, asked, results, product, message, leads, found):
+        if product == "hospitality" and found and message:
+            return self.write_to_companies(results, found)
         if not results:
             return self._call("read_replies")
         counts = results[0]["counts"]
@@ -131,9 +177,9 @@ class ScriptedBrain:
             return self._call("list_drafts")
         drafts = results[0]["drafts"]
         waiting = sum(d["status"] == "waiting" for d in drafts)
-        still = f" {waiting} still wait for you to approve or reject." if waiting else ""
+        still = f" Drafts still waiting for you: {waiting}." if waiting else ""
         if len(results) > 1:
-            return Step(f"I sent {len(results) - 1} approved messages to {sum(r['sent'] for r in results[1:])} people.{still}")
+            return Step(f"Done. Approved drafts sent: {len(results) - 1}. People reached: {sum(r['sent'] for r in results[1:])}.{still}")
         ready = [("send_draft", {"draft": d["draft"]}) for d in drafts if d["status"] == "approved"]
         return self._calls(*ready) if ready else Step(f"There is no approved message to send.{still}")
 

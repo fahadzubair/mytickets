@@ -9,7 +9,11 @@ Gender, race, religion, health and credit scores are never used.
 import math
 from dataclasses import dataclass
 
+from .business import Company
+
 PRODUCTS = {"season": "Season ticket", "premium": "Premium ticket"}
+COMPANY_PRODUCT = "hospitality"
+NAMES = {**PRODUCTS, COMPANY_PRODUCT: "Hospitality box"}  # The first two are for fans, the last for companies
 MIN_BUYERS = 30
 FOLDS = 5
 SEGMENTS = {  # The first one that fits is used
@@ -38,7 +42,9 @@ def segment(fan) -> str:
 
 
 def signals(fan) -> dict[str, list[str]]:
-    """Everything known about a fan that a profile may use, sorted into groups."""
+    """Everything known about a fan or a company that a profile may use, sorted into groups."""
+    if isinstance(fan, Company):
+        return fan.signals
     ahead = sum(fan.booked_ahead) / len(fan.booked_ahead) if fan.booked_ahead else None
     habits = [
         _band(fan.km, (15, "Lives within 15 km"), (60, "Lives 15 to 60 km away"), (math.inf, "Lives over 60 km away")),

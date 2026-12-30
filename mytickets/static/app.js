@@ -1,11 +1,13 @@
 const $ = (s) => document.querySelector(s);
-const AGENT = { analyst: 'Analyst', scout: 'Scout', writer: 'Writer', messenger: 'Messenger' };
+const AGENT = { analyst: 'Analyst', scout: 'Scout', researcher: 'Researcher', writer: 'Writer', messenger: 'Messenger' };
 const DID = {
   club_overview: 'counted your fans', buyer_profile: 'checked who buys', find_leads: 'found matching fans',
-  read_replies: 'read the replies', do_not_contact: 'stopped messages to a fan', draft_message: 'wrote a draft',
-  read_list: 'read the list', list_drafts: 'checked the drafts', send_draft: 'sent a message',
+  read_replies: 'read the replies', do_not_contact: 'stopped messages to someone', draft_message: 'wrote a draft',
+  find_companies: 'found matching companies', research_companies: 'searched the web', read_research: 'read the research',
+  draft_company_email: 'wrote a personal email', read_list: 'read the list', list_drafts: 'checked the drafts', send_draft: 'sent a message',
 };
-const IDEAS = ['Who buys premium tickets?', 'Find 15 fans for premium tickets and write them a message', 'What did fans write back?', 'Send the approved messages'];
+const IDEAS = ['Who buys premium tickets?', 'Find 15 fans for premium tickets and write them a message',
+  'Find 5 companies and write to their decision makers', 'What did fans write back?', 'Send the approved messages'];
 
 // Text is always added as text, never as HTML, so nothing a fan or an agent writes can run in the page.
 function el(tag, text, cls, ...children) {
@@ -35,7 +37,7 @@ function table(head, rows) {
 
 function signals(groups) {
   const cell = el('td', null, 'signals');
-  for (const [group, found] of Object.entries(groups)) cell.append(el('div', null, '', el('b', group), found.join(', ')));
+  for (const [group, found] of Object.entries(groups)) cell.append(el('div', null, '', el('b', group), el('span', found.join(', '))));
   return cell.childElementCount ? cell : el('td', 'Not known', 'quiet');
 }
 
@@ -43,7 +45,7 @@ const CARDS = {
   profile(p) {
     const card = el('div', null, 'card', el('h3', p.ticket));
     if (!p.ready) return card.append(el('p', p.why, 'note warn')), card;
-    card.append(el('p', `How much more common each signal is among the ${p.buyers} buyers than other fans`, 'quiet'));
+    card.append(el('p', `How much more common each signal is among the ${p.buyers} buyers than everyone else`, 'quiet'));
     card.append(table(null, p.traits.map((t) => [t.signal, el('td', `${t.times_more_common}x`, 'right')])));
     card.append(el('p', `Finds ${p.better_than_random}x more buyers than picking at random`, 'note'));
     return card;
@@ -56,12 +58,25 @@ const CARDS = {
       el('p', `Every address was checked. ${l.bad_emails} failed and were replaced by the next best fan.`, 'quiet'),
       el('div', null, 'scroll', table(['Fan', 'Signals', 'Why this fan'], rows)));
   },
+  companies(l) {
+    const rows = l.companies.map((c) => [el('td', null, '', el('div', c.name), el('div', c.site, 'quiet')), signals(c.signals), c.why.join(', ') || 'Close to the average buyer']);
+    return el('div', null, 'card', el('h3', `List ${l.list}: ${l.companies.length} companies for a hospitality box`),
+      el('div', null, 'scroll', table(['Company', 'Signals', 'Why this company'], rows)));
+  },
+  research(r) {
+    const person = (p) => el('div', null, '', el('div', `${p.name}, ${p.title}`), el('div', `${p.email} ${p.phone}`, 'quiet'));
+    const rows = r.companies.map((c) => [c.name,
+      el('td', null, '', ...c.people.map(person), ...c.left_out.map((p) => el('div', `Left out ${p.name}: ${p.why}`, 'quiet'))),
+      el('td', null, 'quiet', ...c.pages.map((p) => el('div', p.url)))]);
+    return el('div', null, 'card', el('h3', 'Decision makers found'), el('div', null, 'scroll', table(['Company', 'Who to write to', 'Pages read'], rows)));
+  },
   replies(r) {
     return el('div', null, 'card', el('h3', 'What fans wrote back'),
       el('div', null, 'scroll', table(['Kind', 'Message'], r.replies.map((x) => [x.kind, x.message]))));
   },
   draft(d) {
-    const card = el('div', null, 'card', el('h3', d.subject), el('p', `Draft D${d.id}. For ${d.recipients} fans on list ${d.list}: ${d.kind.toLowerCase()}. Shown as the first fan will see it.`, 'quiet'), el('div', d.body, 'letter'));
+    const card = el('div', null, 'card', el('h3', d.subject), el('p', `Draft D${d.id}. To ${d.to}.`, 'quiet'), el('div', d.body, 'letter'));
+    if (d.quote) card.append(el('p', `Built on: "${d.quote}" (${d.url})`, 'note'));
     if (d.warning) card.append(el('p', d.warning, 'note warn'));
     const actions = el('div', null, 'actions');
     const decide = (label, decision, cls) => {
@@ -123,7 +138,8 @@ async function load() {
   try { d = await api('dashboard'); } catch { return show(false); }
   const o = d.overview;
   $('#club').textContent = o.club;
-  $('#numbers').replaceChildren(...[[o.fans, 'fans'], [o.can_be_contacted, 'can be contacted'], [o.season_ticket_buyers, 'season buyers'], [o.premium_buyers, 'premium buyers']]
+  $('#numbers').replaceChildren(...[[o.fans, 'fans'], [o.can_be_contacted, 'can be contacted'], [o.season_ticket_buyers, 'season buyers'], [o.premium_buyers, 'premium buyers'],
+    [o.companies, 'companies'], [o.hospitality_buyers, 'hospitality buyers']]
     .map(([n, label]) => el('div', null, '', el('b', n.toLocaleString('en-US')), label)));
   $('#profiles').replaceChildren(...d.profiles.map(CARDS.profile));
   const rows = d.files.reduce((n, f) => n + f.rows, 0);

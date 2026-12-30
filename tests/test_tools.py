@@ -68,8 +68,11 @@ def test_one_club_cannot_use_another_clubs_list_fan_or_draft(store, box):
     ("find_leads", {"product": "premium", "count": True}),
     ("find_leads", {"product": "parking", "count": 5}),
     ("find_leads", {"product": "premium", "count": 5, "club": "kestrel"}),
-    ("do_not_contact", {"fan": "F1 OR 1=1"}),
+    ("do_not_contact", {"person": "F1 OR 1=1"}),
     ("draft_message", {"list": "L999", "kind": "everyone", "subject": "Hi", "body": "Hi"}),
+    ("find_leads", {"product": "hospitality", "count": 5}),
+    ("find_companies", {"count": 11}),
+    ("research_companies", {"list": "L999"}),
     ("run", {}),
     ("__init__", {}),
 ])

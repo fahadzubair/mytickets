@@ -23,7 +23,7 @@ class CheckerDown(Exception):
 class SavedResults:
     def __init__(self, folder):
         self.known = {}
-        for path in sorted(folder.glob("*/email_checks.csv")):
+        for path in sorted(folder.glob("*/*email_checks.csv")):
             with path.open(newline="", encoding="utf-8") as f:
                 self.known.update({r["email"]: r["status"] for r in csv.DictReader(f)})
 
