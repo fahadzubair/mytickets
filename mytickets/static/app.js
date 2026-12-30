@@ -1,10 +1,11 @@
 const $ = (s) => document.querySelector(s);
-const AGENT = { analyst: 'Analyst', scout: 'Scout', writer: 'Writer' };
+const AGENT = { analyst: 'Analyst', scout: 'Scout', writer: 'Writer', messenger: 'Messenger' };
 const DID = {
   club_overview: 'counted your fans', buyer_profile: 'checked who buys', find_leads: 'found matching fans',
   read_replies: 'read the replies', do_not_contact: 'stopped messages to a fan', draft_message: 'wrote a draft',
+  read_list: 'read the list', list_drafts: 'checked the drafts', send_draft: 'sent a message',
 };
-const IDEAS = ['Who buys premium tickets?', 'Find 15 fans for premium tickets and write them a message', 'What did fans write back?'];
+const IDEAS = ['Who buys premium tickets?', 'Find 15 fans for premium tickets and write them a message', 'What did fans write back?', 'Send the approved messages'];
 
 // Text is always added as text, never as HTML, so nothing a fan or an agent writes can run in the page.
 function el(tag, text, cls, ...children) {
@@ -60,7 +61,7 @@ const CARDS = {
       el('div', null, 'scroll', table(['Kind', 'Message'], r.replies.map((x) => [x.kind, x.message]))));
   },
   draft(d) {
-    const card = el('div', null, 'card', el('h3', d.subject), el('p', `For list ${d.list}, ${d.recipients} fans. Shown as the first fan will see it.`, 'quiet'), el('div', d.body, 'letter'));
+    const card = el('div', null, 'card', el('h3', d.subject), el('p', `Draft D${d.id}. For ${d.recipients} fans on list ${d.list}: ${d.kind.toLowerCase()}. Shown as the first fan will see it.`, 'quiet'), el('div', d.body, 'letter'));
     if (d.warning) card.append(el('p', d.warning, 'note warn'));
     const actions = el('div', null, 'actions');
     const decide = (label, decision, cls) => {
@@ -70,19 +71,30 @@ const CARDS = {
         try {
           const now = await api('drafts/' + d.id, { decision });
           const left = now.left_out ? ` ${now.left_out} asked us to stop since, so they were left out.` : '';
-          actions.replaceChildren(el('strong', decision === 'approved' ? `Approved for ${now.recipients} fans.${left}` : 'Rejected.'));
+          actions.replaceChildren(el('strong', decision === 'approved' ? `Approved for ${now.recipients}.${left} Ask me to send the approved messages when you are ready.` : 'Rejected.'));
         } catch (e) { actions.replaceChildren(el('span', e.message, 'error')); }
       };
       return b;
     };
-    actions.append(decide('Approve', 'approved'), decide('Reject', 'rejected', 'second'), el('span', 'Nothing is sent in this demo.', 'quiet'));
+    actions.append(decide('Approve', 'approved'), decide('Reject', 'rejected', 'second'), el('span', 'Nothing is sent until you approve it.', 'quiet'));
     card.append(actions);
     return card;
+  },
+  sent(s) {
+    return el('div', null, 'card', el('h3', `${s.draft} sent to ${s.sent}: ${s.subject}`),
+      el('p', `${s.left_out ? s.left_out + ' left out because they asked us to stop. ' : ''}In this demo messages stop at an outbox. Nothing leaves this computer.`, 'quiet'));
   },
 };
 
 function trail(steps) {
-  return el('ul', null, 'trail', ...steps.map((s) => el('li', s.did === 'hand_off' ? `${AGENT[s.agent]} → ${AGENT[s.to]}` : `${AGENT[s.agent]} ${DID[s.did]}`)));
+  // The same step many times in a row is shown once, with a count.
+  const shown = [];
+  for (const s of steps) {
+    const last = shown.at(-1);
+    if (last && last.agent === s.agent && last.did === s.did && s.did !== 'hand_off') last.times += 1;
+    else shown.push({ ...s, times: 1 });
+  }
+  return el('ul', null, 'trail', ...shown.map((s) => el('li', s.did === 'hand_off' ? `${AGENT[s.agent]} → ${AGENT[s.to]}` : `${AGENT[s.agent]} ${DID[s.did]}${s.times > 1 ? ` ×${s.times}` : ''}`)));
 }
 
 async function ask(message) {
