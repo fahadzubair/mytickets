@@ -4,7 +4,7 @@
 
 [![Tests](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml/badge.svg)](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml)
 
-![A list of leads, with the reasons each one was picked](docs/screenshot.png)
+![The assistant showing 15 likely buyers, with the reasons each one was picked](docs/screenshot.png)
 
 ## In 30 seconds
 
@@ -53,6 +53,18 @@ flowchart LR
 **4. Sell to companies too.** Companies rent hospitality boxes for clients and staff. MyTickets reads up on each company, finds who decides there, and writes each of them a personal email:
 
 ![A personal email to a chief executive, built on news from the company's website](docs/email.png)
+
+## What the sales team sees
+
+| Screen | What it's for |
+|---|---|
+| **Assistant** | Ask for buyers or messages in plain English. It opens with whoever needs an answer first |
+| **Approvals** | Read, edit, approve or reject every message, then send it |
+| **Leads** | Search everyone the assistant picked, and open a person to see their signals |
+| **Replies** | What fans wrote back, with the interested ones first |
+| **Insights** | Who buys each kind of ticket, and why |
+
+It works on a phone too.
 
 ## What we learned along the way
 
@@ -113,7 +125,7 @@ Each agent has only the tools for its own job. The Writer can't send, and the Me
 
 **People change jobs.** A decision maker is only written to if the company's website still names them.
 
-There are 104 automated tests. I also broke 18 rules on purpose to see if the tests would notice. They missed two, so I made those tests stronger.
+There are 115 automated tests. I also broke 18 rules on purpose to see if the tests would notice. They missed two, so I made those tests stronger.
 
 ## Tools, and why
 
@@ -124,7 +136,7 @@ There are 104 automated tests. I also broke 18 rules on purpose to see if the te
 | **ZeroBounce** (optional) | Checking that an email address is real |
 | **FastAPI** | The web service |
 | **SQL database** (SQLite here, Postgres for real use) | People, companies, lists, drafts and the outbox |
-| **HTML and JavaScript** | The dashboard and chat |
+| **HTML and JavaScript** | The screens, with no framework to install or build |
 | **GitHub Actions** | Running the tests on every change |
 
 ## Try it in two minutes
@@ -141,9 +153,9 @@ uv run uvicorn --factory mytickets.app:create_app
 
 Open <http://localhost:8000>, choose **Harbour City FC**, and use the password `demo-only`. Then:
 
-1. Click **Find 15 fans for premium tickets and write them a message**.
-2. Approve a draft, then click **Send the approved messages**.
-3. Click **Find 5 companies and write to their decision makers**.
+1. Click **Write to 15 fans**, then open a fan to see why they were picked.
+2. Open **Approvals**. Edit a message, approve it and send it.
+3. Go back to the **Assistant** and click **Write to 5 companies**.
 4. Sign out, sign in as **Kestrel Park Stadium**, and ask for premium fans. It has too few premium buyers, and the app says so.
 
 Run the tests with `uv run pytest`.
