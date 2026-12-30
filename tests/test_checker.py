@@ -84,3 +84,11 @@ def test_zerobounce_is_used_only_when_asked_for(monkeypatch, tmp_path):
     assert isinstance(checker.choose(tmp_path), checker.SavedResults)
     monkeypatch.setenv("ZEROBOUNCE_API_KEY", "k")
     assert isinstance(checker.choose(tmp_path), ZeroBounce)
+
+
+def test_an_unknown_answer_is_held_back_and_asked_again():
+    counts = Counts()
+    store = Store(checker=counts)
+    counts.check = lambda emails: counts.asked.extend(emails) or {e: "unknown" for e in emails}
+    assert store.good_emails(["ada@example.com"]) == set() == store.good_emails(["ada@example.com"])
+    assert len(counts.asked) == 2

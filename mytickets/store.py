@@ -4,18 +4,24 @@ import re
 import sqlite3
 import threading
 from collections import Counter
+from types import SimpleNamespace
 
+from . import business, feeds, profiles
 from . import checker as checkers
-from . import feeds, profiles
 
 CLUBS = {"harbour": "Harbour City FC", "kestrel": "Kestrel Park Stadium"}
 STOP = re.compile(r"\b(stop|unsubscribe|remove me|opt out|do not contact|don't contact)\b", re.I)
 SCHEMA = """
 CREATE TABLE fans (id INTEGER PRIMARY KEY, club TEXT, email TEXT, record TEXT, stopped INTEGER DEFAULT 0, UNIQUE (club, email));
+CREATE TABLE companies (id INTEGER PRIMARY KEY, club TEXT, site TEXT, record TEXT, UNIQUE (club, site));
+CREATE TABLE contacts (id INTEGER PRIMARY KEY, club TEXT, company INTEGER REFERENCES companies, name TEXT, title TEXT, email TEXT,
+                       phone TEXT, stopped INTEGER DEFAULT 0);
+CREATE TABLE research (club TEXT, company INTEGER REFERENCES companies, pages TEXT, PRIMARY KEY (club, company));
 CREATE TABLE email_checks (email TEXT PRIMARY KEY, status TEXT);
 CREATE TABLE replies (id INTEGER PRIMARY KEY, club TEXT, fan INTEGER REFERENCES fans, message TEXT);
 CREATE TABLE lists (id INTEGER PRIMARY KEY, club TEXT, product TEXT, fans TEXT);
-CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, kind TEXT, subject TEXT, body TEXT,
+CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, kind TEXT, contact INTEGER REFERENCES contacts,
+                     quote TEXT, url TEXT, subject TEXT, body TEXT,
                      status TEXT DEFAULT 'waiting');
 CREATE TABLE outbox (id INTEGER PRIMARY KEY, club TEXT, draft INTEGER REFERENCES drafts, email TEXT, subject TEXT, body TEXT,
                      UNIQUE (draft, email));
@@ -32,7 +38,8 @@ def _unpack(record):
 
 
 class Store:
-    def __init__(self, folder=feeds.DATA, clubs=CLUBS, checker=None):
+    def __init__(self, folder=feeds.DATA, clubs=CLUBS, checker=None, web=None):
+        self.web = web or business.SavedPages(folder)
         self.checker = checker or checkers.choose(folder)
         self.clubs = clubs
         self.lock = threading.RLock()
@@ -43,6 +50,12 @@ class Store:
             fans, self.reports[club] = feeds.load(folder / club)
             self.db.executemany("INSERT INTO fans (club, email, record) VALUES (?, ?, ?)",
                                 [(club, f.email, _pack(f)) for f in fans])
+            companies, contacts, reports = business.load(folder / club)
+            self.reports[club] += reports
+            ids = {c.email: self._write("INSERT INTO companies (club, site, record) VALUES (?, ?, ?)", club, c.email, _pack(c)).lastrowid
+                   for c in companies}
+            self.db.executemany("INSERT INTO contacts (club, company, name, title, email, phone) VALUES (?, ?, ?, ?, ?, ?)",
+                                [(club, ids[c["company"]], c["name"], c["title"], c["email"], c["phone"]) for c in contacts])
             for email, message in feeds.load_replies(folder / club):
                 self.add_reply(club, email, message)
 
@@ -55,6 +68,8 @@ class Store:
             return self.db.execute(sql, args)
 
     def add_reply(self, club, email, message):
+        if STOP.search(message):
+            self._write("UPDATE contacts SET stopped = 1 WHERE club = ? AND email = ?", club, email)
         row = self._all("SELECT id FROM fans WHERE club = ? AND email = ?", club, email)
         if not row:
             return
@@ -64,6 +79,28 @@ class Store:
 
     def stop(self, club, fan_id) -> bool:
         return self._write("UPDATE fans SET stopped = 1 WHERE club = ? AND id = ?", club, fan_id).rowcount == 1
+
+    def stop_contact(self, club, contact_id) -> bool:
+        return self._write("UPDATE contacts SET stopped = 1 WHERE club = ? AND id = ?", club, contact_id).rowcount == 1
+
+    def companies(self, club) -> dict[int, business.Company]:
+        found = {i: json.loads(r) for i, r in self._all("SELECT id, record FROM companies WHERE club = ?", club)}
+        return {i: business.Company(**{**c, "bought": set(c["bought"])}) for i, c in found.items()}
+
+    def contacts(self, club, company_id) -> dict[int, dict]:
+        rows = self._all("SELECT id, name, title, email, phone, stopped FROM contacts WHERE club = ? AND company = ? ORDER BY id", club, company_id)
+        return {i: {"name": n, "title": t, "email": e, "phone": p, "stopped": bool(s)} for i, n, t, e, p, s in rows}
+
+    def contact(self, club, contact_id):
+        rows = self._all("SELECT company FROM contacts WHERE club = ? AND id = ?", club, contact_id)
+        return (rows[0][0], self.contacts(club, rows[0][0])[contact_id]) if rows else None
+
+    def research(self, club, company_id) -> list[dict] | None:
+        rows = self._all("SELECT pages FROM research WHERE club = ? AND company = ?", club, company_id)
+        return json.loads(rows[0][0]) if rows else None
+
+    def save_research(self, club, company_id, pages):
+        self._write("INSERT OR REPLACE INTO research VALUES (?, ?, ?)", club, company_id, json.dumps(pages))
 
     def fans(self, club) -> dict[int, feeds.Fan]:
         return {i: _unpack(r) for i, r in self._all("SELECT id, record FROM fans WHERE club = ?", club)}
@@ -92,7 +129,9 @@ class Store:
     def overview(self, club):
         fans = self.fans(club).values()
         bought = Counter(p for f in fans for p in f.bought)
-        return {"club": self.clubs[club], "fans": len(fans), "can_be_contacted": len(self.contactable(club)),
+        companies = self.companies(club).values()
+        return {"club": self.clubs[club], "companies": len(companies), "hospitality_buyers": sum(bool(c.bought) for c in companies),
+                "fans": len(fans), "can_be_contacted": len(self.contactable(club)),
                 "season_ticket_buyers": bought["season"], "premium_buyers": bought["premium"]}
 
     def save_list(self, club, product, fan_ids) -> int:
@@ -106,8 +145,17 @@ class Store:
         return self._write("INSERT INTO drafts (club, list, kind, subject, body) VALUES (?, ?, ?, ?, ?)",
                            club, list_id, kind, subject, body).lastrowid
 
-    def _recipients(self, club, list_id, kind):
+    def save_company_draft(self, club, contact_id, quote, url, subject, body) -> int:
+        return self._write("INSERT INTO drafts (club, contact, quote, url, subject, body) VALUES (?, ?, ?, ?, ?, ?)",
+                           club, contact_id, quote, url, subject, body).lastrowid
+
+    def _recipients(self, club, list_id, kind, contact_id):
         """Who a draft would reach right now, and how many it can no longer reach."""
+        if contact_id:
+            person = self.contact(club, contact_id)[1]
+            if person["stopped"] or not self.already_good([person["email"]]):
+                return [], 1
+            return [SimpleNamespace(email=person["email"], first_name=person["name"].split()[0])], 0
         everyone = self.fans(club)
         chosen = [i for i in self.get_list(club, list_id)[1] if kind == "everyone" or profiles.segment(everyone[i]) == kind]
         allowed = self.contactable(club)
@@ -117,14 +165,18 @@ class Store:
 
     def draft(self, club, draft_id):
         """A draft as staff see it, with today's recipients and a sample filled in."""
-        rows = self._all("SELECT list, kind, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
+        rows = self._all("SELECT list, kind, contact, quote, url, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
         if not rows:
             return None
-        list_id, kind, subject, body, status = rows[0]
-        people, left_out = self._recipients(club, list_id, kind)
+        list_id, kind, contact_id, quote, url, subject, body, status = rows[0]
+        people, left_out = self._recipients(club, list_id, kind, contact_id)
+        if contact_id:
+            company_id, person = self.contact(club, contact_id)
+            to = f"{person['name']}, {person['title']} at {self.companies(club)[company_id].name}"
+        else:
+            to = f"{len(people)} fans on list L{list_id}: {profiles.SEGMENTS.get(kind, 'Everyone').lower()}"
         name = people[0].first_name if people else "there"
-        return {"id": draft_id, "list": f"L{list_id}", "ticket": profiles.PRODUCTS[self.get_list(club, list_id)[0]],
-                "kind": profiles.SEGMENTS.get(kind, "Everyone"), "subject": subject, "body": body.replace("{first_name}", name),
+        return {"id": draft_id, "to": to, "quote": quote, "url": url, "subject": subject, "body": body.replace("{first_name}", name),
                 "status": status, "recipients": len(people), "left_out": left_out}
 
     def drafts(self, club):
@@ -139,8 +191,8 @@ class Store:
             if not self.db.execute("UPDATE drafts SET status = 'sent' WHERE club = ? AND id = ? AND status = 'approved'",
                                    (club, draft_id)).rowcount:
                 return None
-            list_id, kind, subject, body = self._all("SELECT list, kind, subject, body FROM drafts WHERE id = ?", draft_id)[0]
-            people, _ = self._recipients(club, list_id, kind)
+            list_id, kind, contact_id, subject, body = self._all("SELECT list, kind, contact, subject, body FROM drafts WHERE id = ?", draft_id)[0]
+            people, _ = self._recipients(club, list_id, kind, contact_id)
             self.db.executemany("INSERT INTO outbox (club, draft, email, subject, body) VALUES (?, ?, ?, ?, ?)",
                                 [(club, draft_id, f.email, subject, body.replace("{first_name}", f.first_name or "there")) for f in people])
             return len(people)
