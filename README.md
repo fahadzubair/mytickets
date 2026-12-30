@@ -28,11 +28,11 @@ So the sales team guesses. Fans get emails they don't care about, and real buyer
 
 ```mermaid
 flowchart LR
-    A[Collect<br>the data] --> B[Learn who<br>buys and why]
-    B --> C[Find more<br>people like them]
-    C --> D[Check their<br>email is real]
-    D --> E[Write the<br>message]
-    E --> F[A person<br>approves]
+    A[Collect data] --> B[Learn who buys]
+    B --> C[Find similar people]
+    C --> D[Check emails]
+    D --> E[Write messages]
+    E --> F[Person approves]
     F --> G[Send]
 ```
 
