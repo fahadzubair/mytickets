@@ -52,6 +52,7 @@ const CARDS = {
       el('td', null, '', el('div', f.name), el('div', f.email, 'quiet'), el('div', f.phone, 'quiet'), el('span', f.kind, 'tag')),
       signals(f.signals), f.why.join(', ') || 'Close to the average buyer']);
     return el('div', null, 'card', el('h3', `List ${l.list}: ${l.fans.length} fans for a ${l.ticket.toLowerCase()}`),
+      el('p', `Every address was checked. ${l.bad_emails} failed and were replaced by the next best fan.`, 'quiet'),
       el('div', null, 'scroll', table(['Fan', 'Signals', 'Why this fan'], rows)));
   },
   replies(r) {

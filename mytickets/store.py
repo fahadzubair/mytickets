@@ -5,12 +5,14 @@ import sqlite3
 import threading
 from collections import Counter
 
+from . import checker as checkers
 from . import feeds, profiles
 
 CLUBS = {"harbour": "Harbour City FC", "kestrel": "Kestrel Park Stadium"}
 STOP = re.compile(r"\b(stop|unsubscribe|remove me|opt out|do not contact|don't contact)\b", re.I)
 SCHEMA = """
 CREATE TABLE fans (id INTEGER PRIMARY KEY, club TEXT, email TEXT, record TEXT, stopped INTEGER DEFAULT 0, UNIQUE (club, email));
+CREATE TABLE email_checks (email TEXT PRIMARY KEY, status TEXT);
 CREATE TABLE replies (id INTEGER PRIMARY KEY, club TEXT, fan INTEGER REFERENCES fans, message TEXT);
 CREATE TABLE lists (id INTEGER PRIMARY KEY, club TEXT, product TEXT, fans TEXT);
 CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, subject TEXT, body TEXT,
@@ -28,7 +30,8 @@ def _unpack(record):
 
 
 class Store:
-    def __init__(self, folder=feeds.DATA, clubs=CLUBS):
+    def __init__(self, folder=feeds.DATA, clubs=CLUBS, checker=None):
+        self.checker = checker or checkers.choose(folder)
         self.clubs = clubs
         self.lock = threading.RLock()
         self.db = sqlite3.connect(":memory:", check_same_thread=False)
@@ -67,6 +70,20 @@ class Store:
         rows = self._all("SELECT id, record FROM fans WHERE club = ? AND stopped = 0", club)
         return {i: f for i, r in rows if (f := _unpack(r)).may_contact}
 
+    def good_emails(self, emails) -> set[str]:
+        """The addresses that passed the check. Each one is paid for once, so answers are kept."""
+        new = [e for e in emails if not self._all("SELECT 1 FROM email_checks WHERE email = ?", e)]
+        if new:
+            answers = self.checker.check(new)
+            with self.lock, self.db:  # "unknown" is not kept, so it is asked again next time.
+                self.db.executemany("INSERT OR REPLACE INTO email_checks VALUES (?, ?)", [a for a in answers.items() if a[1] != "unknown"])
+        return self.already_good(emails)
+
+    def already_good(self, emails) -> set[str]:
+        """Like good_emails, but never asks the service."""
+        status = dict(self._all("SELECT email, status FROM email_checks"))
+        return {e for e in emails if status.get(e) in checkers.GOOD}
+
     def replies(self, club):
         return self._all("SELECT fan, message FROM replies WHERE club = ? ORDER BY id", club)
 
@@ -94,7 +111,8 @@ class Store:
         list_id, subject, body, status = rows[0]
         product, chosen = self.get_list(club, list_id)
         allowed = self.contactable(club)
-        people = [allowed[i] for i in chosen if i in allowed]
+        good = self.already_good([allowed[i].email for i in chosen if i in allowed])
+        people = [allowed[i] for i in chosen if i in allowed and allowed[i].email in good]
         name = people[0].first_name if people else "there"
         return {"id": draft_id, "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "subject": subject,
                 "body": body.replace("{first_name}", name), "status": status,

@@ -87,8 +87,9 @@ class ScriptedBrain:
         r = results[0]
         if message:
             return self._call("hand_off", to="writer", note=f"Write a message for list {r['list']}.")
+        removed = f" I left out {r['bad_emails_removed']} whose email address failed the check." if r["bad_emails_removed"] else ""
         return Step(f"I picked the {r['found']} best matches from {r['chosen_from']:,} fans who may be contacted and don't have "
-                    f"this ticket yet. They are saved as list {r['list']}, with the signals behind each pick. Ask me to write a message for them.")
+                    f"this ticket yet.{removed} They are saved as list {r['list']}, with the signals behind each pick. Ask me to write a message for them.")
 
     def writer(self, asked, results, product, message, leads, found):
         if not results:

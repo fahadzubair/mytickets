@@ -9,6 +9,7 @@ import re
 from collections import Counter
 
 from . import profiles
+from .checker import CheckerDown
 from .store import Store
 
 MAX_LEADS = 50
@@ -40,8 +41,8 @@ SCHEMAS = {s["name"]: s for s in [
     _schema("club_overview", "Counts of fans, buyers, and fans who may be contacted."),
     _schema("buyer_profile", "The Ideal Customer Profile for a ticket: the signals its buyers share, and how well picks based "
             "on it did on fans it had not seen.", product=PRODUCT),
-    _schema("find_leads", "Finds the fans who best match the buyers of a ticket, have not bought it, and may be contacted. "
-            "Saves them as a list and returns its number, such as L3.",
+    _schema("find_leads", "Finds the fans who best match the buyers of a ticket, have not bought it, may be contacted, "
+            "and have a working email address. Saves them as a list and returns its number, such as L3.",
             product=PRODUCT, count={"type": "integer", "description": f"How many fans, from 1 to {MAX_LEADS}"}),
     _schema("read_replies", "What fans wrote back to earlier messages, sorted into kinds."),
     _schema("do_not_contact", "Stops all messages to a fan. Use it when a reply asks for that in any wording.",
@@ -93,6 +94,20 @@ class Toolbox:
         self.cards.append({"type": "profile", **result})
         return result
 
+    def _with_good_emails(self, ranked, people, count):
+        """Goes down the ranking until enough people have a working address. Nobody further down is checked."""
+        best, bad = [], 0
+        while ranked and len(best) < count:
+            need = count - len(best)
+            batch, ranked = ranked[:need], ranked[need:]
+            try:
+                good = self.store.good_emails([people[i].email for i in batch])
+            except CheckerDown:
+                raise ToolError("The email check is not answering, so no list was made. Please try again later.") from None
+            passed = [i for i in batch if people[i].email in good]
+            best, bad = best + passed, bad + len(batch) - len(passed)
+        return best, bad
+
     def find_leads(self, product, count):
         if type(count) is not int or not 1 <= count <= MAX_LEADS:
             raise ToolError(f"count must be a whole number from 1 to {MAX_LEADS}")
@@ -101,15 +116,16 @@ class Toolbox:
             raise ToolError(f"Only {profile.buyers} people bought this ticket. At least {profiles.MIN_BUYERS} are needed, "
                             "so any list would be a guess. Tell the user that.")
         open_to = {i: f for i, f in self.store.contactable(self.club).items() if product not in f.bought}
-        best = sorted(open_to, key=lambda i: (-profile.score(open_to[i]), i))[:count]
+        ranked = sorted(open_to, key=lambda i: (-profile.score(open_to[i]), i))
+        best, bad = self._with_good_emails(ranked, open_to, count)
         if not best:
             raise ToolError("Nobody is left to contact for this ticket.")
         list_id = self.store.save_list(self.club, product, best)
-        self.cards.append({"type": "leads", "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "fans": [
+        self.cards.append({"type": "leads", "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "bad_emails": bad, "fans": [
             {"fan": f"F{i}", "name": f"{open_to[i].first_name} {open_to[i].last_name}".strip(), "email": open_to[i].email,
              "phone": open_to[i].phone, "kind": profiles.SEGMENTS[profiles.segment(open_to[i])],
              "signals": open_to[i].signals, "why": profile.reasons(open_to[i])} for i in best]})
-        return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to),
+        return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to), "bad_emails_removed": bad,
                 "kinds": Counter(profiles.segment(open_to[i]) for i in best),
                 "leads": [{"fan": f"F{i}", "why": profile.reasons(open_to[i])} for i in best[:10]]}
 
