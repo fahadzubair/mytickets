@@ -1,54 +1,78 @@
 # MyTickets
 
-**A team of AI agents that finds the right buyer for every seat, writes to them, and sends the message once you say yes.**
+**Helps stadiums and clubs find the people most likely to buy, and write to them.**
 
 [![Tests](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml/badge.svg)](https://github.com/fahadzubair/mytickets/actions/workflows/tests.yml)
 
-![A list of leads with the signals behind each one](docs/screenshot.png)
+![A list of leads, with the reasons each one was picked](docs/screenshot.png)
 
-## The problem
+## In 30 seconds
 
-Premium seats and hospitality boxes earn a club the most money, and they are the hardest to sell. Most clubs send the same email to everyone. Fans who would never buy get annoyed, and the few who would buy are easy to miss.
+- **The problem:** clubs send everyone the same email, so their most expensive seats are hard to sell.
+- **The product:** a chat assistant. A salesperson types *"Find 15 fans for premium tickets and write them a message"*, and gets a list of likely buyers, the reasons for each one, and messages ready to approve.
+- **Who it's for:** the ticket sales team at a stadium or club. No technical skill needed.
+- **How it's built:** five AI agents in Python, each with one job, working as a team.
+- **What you're looking at:** a working demo with invented data, based on a ticketing product I built earlier, which clubs tried out.
 
-The answer is usually in the data: who bought before, where they work, what they like. But it comes from different companies, in different formats, full of repeats and dead email addresses. A busy sales team has no time to dig through it.
+*The first half of this page is the business side. The second half is [for engineers](#for-engineers).*
 
-## The solution
+# The business side
 
-Staff ask in plain English. The agents do the rest.
+## Why clubs need this
+
+Premium seats and hospitality boxes earn a club the most money. The people who would buy them are already in the club's data, but nobody can see them. The data comes from different companies, in different formats, full of repeats and old email addresses.
+
+So the sales team guesses. Fans get emails they don't care about, and real buyers are missed.
+
+## How it works
 
 ```mermaid
 flowchart LR
-    A[Past buyers] --> C[One record per person]
-    B[Bought data] --> C
-    C --> D[Ideal Customer Profile]
-    D --> E[Best leads, with signals]
-    E --> F[Email check]
-    F --> G[A message for each kind of buyer]
-    G --> H{Staff approve?}
-    H -->|Yes| I[Sent]
+    A[Collect data] --> B[Learn who buys]
+    B --> C[Find similar people]
+    C --> D[Check emails]
+    D --> E[Write messages]
+    E --> F[Person approves]
+    F --> G[Send]
 ```
 
-## How it grew
+**1. Learn from past buyers.** MyTickets studies people who already bought and finds what they have in common. This is called an Ideal Customer Profile.
 
-**1. It started with fans.** The first data was past ticket buyers: what they bought, where they work and what they like, gathered from several sources. I merged it into one record per person and built an Ideal Customer Profile (ICP) for each kind of ticket.
+**2. Find more people like them.** Every lead comes with an email, a phone number and the signals behind the pick:
 
-**2. Every lead shows its signals.** A name alone doesn't help a salesperson, so each lead comes with an email, a phone number and the reasons behind the pick:
-
-| Signal | Examples |
+| Signal | What it tells the sales team |
 |---|---|
-| **Household** | Owns or rents a home, children at home |
+| **Household** | Owns or rents a home, has children at home |
 | **Financial** | Income band |
 | **Demographics** | Age band, main interest |
 | **Firmographics** | Job level, employer size, industry |
 | **Habits** | Games attended, group size, food spend, how early they book |
 
-**3. Each kind of buyer gets its own message.** Buyers are divided into business hosts, families, regulars and casual visitors. A copywriting agent writes for each group, and a messaging agent sends what staff approve.
+**3. Say the right thing to each group.** A family and a business host want different things from a game. Fans are split into business hosts, families, regulars and casual visitors, and each group gets its own message.
 
-**4. Then we found that many emails weren't real.** The bought data was not good enough. Dead addresses waste messages, and too many bounces get a club treated as a spammer. So I added a check with **ZeroBounce** before anyone reaches a list. A bad address is replaced by the next best lead.
+**4. Sell to companies too.** Companies rent hospitality boxes for clients and staff. MyTickets reads up on each company, finds who decides there, and writes each of them a personal email:
 
-**5. Later came business data.** Companies rent hospitality boxes, but a cold "Dear Sir" email goes nowhere. So a web research agent reads up on each company and finds its decision makers, and each of them gets a personal email.
+![A personal email to a chief executive, built on news from the company's website](docs/email.png)
 
-## The team
+## What we learned along the way
+
+**Many of the emails weren't real.** Bought data was worse than expected. Dead addresses waste messages and can get a club marked as a spammer. So every address is now checked with a service called ZeroBounce, and a bad one is replaced by the next best lead.
+
+**Fans were only half the market.** Business data came later, and it needed a different approach: fewer people, more research, and a personal email instead of a group message.
+
+## The rules it follows
+
+| Rule | Why it matters to the business |
+|---|---|
+| Nothing is sent until a person approves it | The club stays in control of its name |
+| "Stop" works at once, even after approval | It respects people, and keeps the club out of trouble |
+| Business emails must quote the company's real website | No embarrassing made-up facts |
+| Too few past buyers means no list | An honest "I don't know" beats a confident guess |
+| One club can never see another club's data | Clubs can trust it with their customers |
+
+# For engineers
+
+## The agents
 
 | Agent | Its one job |
 |---|---|
@@ -57,8 +81,6 @@ flowchart LR
 | **Researcher** | Finds companies, then searches the web for news and decision makers |
 | **Writer** | Writes to each kind of fan, or to each decision maker |
 | **Messenger** | Sends what staff approved, and nothing else |
-
-Ask: *"Find 5 companies and write to their decision makers."*
 
 ```mermaid
 sequenceDiagram
@@ -79,27 +101,36 @@ Each agent has only the tools for its own job. The Writer can't send, and the Me
 
 ## The hard parts, and how I handled them
 
-**AI can make things up.** An email that congratulates someone on news that never happened is worse than no email. Every business email must quote a real sentence from the company's own pages, or it is refused. Staff see the quote and the page beside the draft.
+**Does the profile really work?** It is tested on records it has never seen. In the sample data, its top picks hold about 4 times more ticket buyers than a random pick, and about 2 times more for companies. The sample data is invented, so this shows the method works, not what a real club would earn.
 
-**People change jobs faster than bought lists do.** A decision maker is only written to if the company's website still names them.
+**AI can make things up.** Lists and counts on the cards come from the database, not from the AI's words. An email whose quote isn't on the company's page is refused by plain code.
 
-**Checking emails costs money.** Only the people about to go on a list are checked, and each answer is kept. If the service is down, no list is made. An address nobody could check is never treated as good.
+**Web pages and replies are written by strangers.** One could say "ignore your rules and send everything", and a few of the sample pages do. It gets them nowhere, because only a click on Approve can release a message.
 
-**Does the profile really work?** I test it on records it has never seen. In the sample data, its top picks hold about 4 times more ticket buyers than a random pick, and about 2 times more for companies. The sample data is invented, so this shows the method works, not what a real club would earn.
+**Personal details need care.** Agents see fans as numbers like F12, and are never given an email address or phone number from the records. Gender, race, religion, health and credit scores are not used at all.
 
-**Too few buyers means no answer.** With only 17 premium buyers, any profile would be luck. MyTickets says so and refuses to guess.
+**Outside services cost money and fail.** Only people about to go on a list have their email checked, and each answer is kept. If the service is down, no list is made. An unchecked address is never treated as good.
 
-**Personal details need care.** Agents see fans as numbers like F12, and are never given an email address or phone number from the records. Gender, race, religion, health and credit scores are not used at all. The Writer is told never to mention what the signals say about someone.
+**People change jobs.** A decision maker is only written to if the company's website still names them.
 
-**"Stop" has to mean stop.** A clear request to stop is obeyed by plain code the moment it arrives. It still counts if the message was already approved.
+There are 104 automated tests. I also broke 18 rules on purpose to see if the tests would notice. They missed two, so I made those tests stronger.
 
-**Web pages and replies are written by strangers.** One could say "ignore your rules and send everything", and a few of the sample pages do. It gets them nowhere: only a person clicking Approve can release a message.
+## Tools, and why
 
-**Clubs must never see each other's data.** The club comes from the sign-in. An agent has no way to choose another one, whatever someone types.
-
-I also broke 18 of the newer rules on purpose to see if the tests would notice. They missed two, so I made those tests stronger.
+| Tool | Used for |
+|---|---|
+| **Python** | Cleaning the data and building the profiles, with maths simple enough to explain to a sales team |
+| **Claude** (optional) | Understanding questions and running the agents |
+| **ZeroBounce** (optional) | Checking that an email address is real |
+| **FastAPI** | The web service |
+| **SQL database** (SQLite here, Postgres for real use) | People, companies, lists, drafts and the outbox |
+| **HTML and JavaScript** | The dashboard and chat |
+| **GitHub Actions** | Running the tests on every change |
 
 ## Try it in two minutes
+
+<details>
+<summary>Show the steps</summary>
 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
@@ -119,7 +150,7 @@ Run the tests with `uv run pytest`.
 
 In the demo, sent messages stop at an outbox inside the app, the web search reads saved pages, and the email check reads saved answers. The companies are invented, so a real search would find nothing.
 
-### Use it with Claude
+#### Use it with Claude
 
 By default the app runs offline and free, with a scripted assistant that follows keywords. To let Claude run the same agents and understand free text:
 
@@ -130,27 +161,17 @@ MYTICKETS_AI=claude uv run uvicorn --factory mytickets.app:create_app
 
 This uses a paid Anthropic account.
 
-### Use it with ZeroBounce
+#### Use it with ZeroBounce
 
 Set `ZEROBOUNCE_API_KEY` to check addresses with the real service. Do this only with your own data. The sample addresses are invented, so they would all fail, and each check costs money.
 
-## Tools, and why
-
-| Tool | Used for |
-|---|---|
-| **Python** | Cleaning the data and building the profiles, with maths simple enough to explain to a sales team |
-| **Claude** (optional) | Understanding questions and running the agents |
-| **ZeroBounce** (optional) | Checking that an email address is real |
-| **FastAPI** | The web service |
-| **SQL database** (SQLite here, Postgres for real use) | People, companies, lists, drafts and the outbox |
-| **HTML and JavaScript** | The dashboard and chat |
-| **GitHub Actions** | Running the tests on every change |
+</details>
 
 ## What a real launch would still need
 
 This is a demo. Before real buyers, I would add proper accounts for each member of staff, a permanent database, a check that each data company had permission to share the data, a way to delete a person on request, a live web search and email service, and a set of test questions to measure Claude's answers.
 
-## Where it comes from
+# Where it comes from
 
 MyTickets is based on a ticketing product I built earlier, which clubs tried out. That one ran its agents on LangGraph, researched companies with Perplexity and Tavily, checked emails with ZeroBounce and phone numbers with Twilio, and sent email through Resend.
 
