@@ -34,6 +34,14 @@ def reply_kind(message):
     return next((kind for kind, pattern in KINDS if pattern.search(message)), "other")
 
 
+ANSWERS = {  # A starting point for staff to edit. It promises nothing.
+    "interested": "Great to hear from you. When is a good time for a short call? I will bring the options that suit you.",
+    "price": "Thank you for being open about the price. Tell me how many of you are coming and I will look for something smaller that fits.",
+    "question": "Thank you for asking. I am checking this for you and will come back with a clear answer.",
+    "other": "Thank you for your message. Is there anything I can help you with before the next game?",
+}
+
+
 def _schema(name, description, **fields):
     return {"name": name, "description": description, "strict": True,
             "input_schema": {"type": "object", "properties": fields, "required": list(fields), "additionalProperties": False}}
@@ -78,7 +86,11 @@ def _ref(value, letter):
     return int(value[1:])
 
 
-def _check_words(subject, body):
+def offer_warning(subject, body):
+    return "It mentions a price or an offer. Check it is real." if OFFER.search(subject + body) else ""
+
+
+def check_words(subject, body):
     if not 1 <= len(subject.strip()) <= 80 or "\n" in subject:
         raise ToolError("The subject must be one line of 1 to 80 characters.")
     if not 1 <= len(body.strip()) <= 900:
@@ -154,10 +166,7 @@ class Toolbox:
         if not best:
             raise ToolError("Nobody is left to contact for this ticket.")
         list_id = self.store.save_list(self.club, product, best)
-        self.cards.append({"type": "leads", "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "bad_emails": bad, "fans": [
-            {"fan": f"F{i}", "name": f"{open_to[i].first_name} {open_to[i].last_name}".strip(), "email": open_to[i].email,
-             "phone": open_to[i].phone, "kind": profiles.SEGMENTS[profiles.segment(open_to[i])],
-             "signals": open_to[i].signals, "why": profile.reasons(open_to[i])} for i in best]})
+        self.cards.append({**self.show_list(list_id), "bad_emails": bad})
         return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to), "bad_emails_removed": bad,
                 "kinds": Counter(profiles.segment(open_to[i]) for i in best),
                 "leads": [{"fan": f"F{i}", "why": profile.reasons(open_to[i])} for i in best[:10]]}
@@ -201,12 +210,12 @@ class Toolbox:
         fans = self.store.fans(self.club)
         if kind != "everyone" and not any(profiles.segment(fans[i]) == kind for i in chosen):
             raise ToolError(f"Nobody on list {list} is of the kind '{kind}'. Use read_list to see who is.")
-        _check_words(subject, body)
+        check_words(subject, body)
         return self._drafted(self.store.save_draft(self.club, list_id, kind, subject.strip(), body.strip()))
 
     def _drafted(self, draft_id):
         draft = self.store.draft(self.club, draft_id)
-        warning = "It mentions a price or an offer. Check it is real." if OFFER.search(draft["subject"] + draft["body"]) else ""
+        warning = offer_warning(draft["subject"], draft["body"])
         self.cards.append({"type": "draft", **draft, "warning": warning})
         return {"draft": f"D{draft_id}", "status": "waiting for staff to approve", "recipients": draft["recipients"], "warning": warning}
 
@@ -232,8 +241,7 @@ class Toolbox:
         open_to = {i: c for i, c in self.store.companies(self.club).items() if not c.bought}
         best = sorted(open_to, key=lambda i: (-profile.score(open_to[i]), i))[:count]
         list_id = self.store.save_list(self.club, profiles.COMPANY_PRODUCT, best)
-        self.cards.append({"type": "companies", "list": f"L{list_id}", "companies": [
-            {"name": open_to[i].name, "site": open_to[i].email, "signals": open_to[i].signals, "why": profile.reasons(open_to[i])} for i in best]})
+        self.cards.append(self.show_list(list_id))
         return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to),
                 "companies": [{"name": open_to[i].name, "why": profile.reasons(open_to[i])} for i in best]}
 
@@ -261,12 +269,15 @@ class Toolbox:
             except CheckerDown:
                 raise ToolError("The email check is not answering, so the research was stopped. Please try again later.") from None
             self.store.save_research(self.club, i, pages)
-            yes, no = self._reachable(i, pages)
-            card.append({"name": companies[i].name, "pages": [{"title": p["title"], "url": p["url"]} for p in pages],
-                         "people": [{k: p[k] for k in ("name", "title", "email", "phone")} for p in yes.values()], "left_out": no})
+            card.append({"name": companies[i].name, **self._found(i, pages)})
         self.cards.append({"type": "research", "companies": card})
         return {"list": list, "researched": len(card), "decision_makers": sum(len(c["people"]) for c in card),
                 "left_out": sum(len(c["left_out"]) for c in card)}
+
+    def _found(self, company_id, pages):
+        yes, no = self._reachable(company_id, pages)
+        return {"pages": [{"title": p["title"], "url": p["url"]} for p in pages],
+                "people": [{k: p[k] for k in ("name", "title", "email", "phone")} for p in yes.values()], "left_out": no}
 
     def read_research(self, list):
         _, _, chosen = self._list(list, companies=True)
@@ -289,5 +300,42 @@ class Toolbox:
         url = business.quoted(quote, pages)
         if not url:
             raise ToolError("Those words are not on the company's pages. Copy a sentence exactly as it is written there.")
-        _check_words(subject, body)
+        check_words(subject, body)
         return self._drafted(self.store.save_company_draft(self.club, contact_id, quote.strip(), url, subject.strip(), body.strip()))
+
+    # Below here is for the screens only. Agents can't call these, because they show names and email addresses.
+
+    def show_list(self, list_id):
+        product, chosen = self.store.get_list(self.club, list_id)
+        everyone, profile = self._profile(product)
+        card = {"list": f"L{list_id}", "ticket": profiles.NAMES[product]}
+        if product == profiles.COMPANY_PRODUCT:
+            return {"type": "companies", **card, "companies": [
+                {"name": everyone[i].name, "site": everyone[i].email, "signals": everyone[i].signals, "why": profile.reasons(everyone[i]),
+                 **({} if (pages := self.store.research(self.club, i)) is None else self._found(i, pages))} for i in chosen]}
+        return {"type": "leads", **card, "fans": [
+            {"fan": f"F{i}", "name": f"{everyone[i].first_name} {everyone[i].last_name}".strip(), "email": everyone[i].email,
+             "phone": everyone[i].phone, "kind": profiles.SEGMENTS[profiles.segment(everyone[i])],
+             "signals": profiles.signals(everyone[i]), "why": profile.reasons(everyone[i])} for i in chosen]}
+
+    def show_replies(self):
+        fans, open_to = self.store.fans(self.club), self.store.contactable(self.club)
+        return [{"id": n, "name": f"{fans[i].first_name} {fans[i].last_name}".strip(), "fan_kind": profiles.SEGMENTS[profiles.segment(fans[i])],
+                 "kind": reply_kind(m), "message": m, "can_answer": i in open_to} for n, i, m in self.store.inbox(self.club)]
+
+    def answer_reply(self, reply_id):
+        """Drafts an answer to one fan. Like every draft, it waits for a person."""
+        found = next(((i, m) for n, i, m in self.store.inbox(self.club) if n == reply_id), None)
+        if not found:
+            raise ToolError("There is no such reply")
+        fan = self.store.contactable(self.club).get(found[0])
+        if not fan or reply_kind(found[1]) == "stop":
+            raise ToolError("This fan has not agreed to be contacted, or asked us to stop.")
+        try:
+            good = self.store.good_emails([fan.email])
+        except CheckerDown:
+            raise ToolError("The email check is not answering. Please try again later.") from None
+        if not good:
+            raise ToolError("This fan's email address failed the check, so an answer would not arrive.")
+        body = f"Hi {{first_name}},\n\n{ANSWERS[reply_kind(found[1])]}"
+        return self.store.save_answer(self.club, found[0], found[1], "Thank you for your message", body)

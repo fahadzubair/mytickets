@@ -13,7 +13,7 @@ from starlette.middleware.sessions import SessionMiddleware
 
 from . import agents, brains, profiles
 from .store import Store
-from .tools import Toolbox
+from .tools import Toolbox, ToolError, check_words, offer_warning
 
 STATIC = Path(__file__).parent / "static"
 DEMO_PASSWORD = "demo-only"  # Made-up data only. See "What a real launch would still need" in the README.
@@ -33,6 +33,11 @@ class Question(BaseModel):
 
 class Decision(BaseModel):
     decision: Literal["approved", "rejected"]
+
+
+class Words(BaseModel):
+    subject: str = Field(max_length=200)
+    body: str = Field(max_length=2000)
 
 
 def create_app(store=None, brain=None):
@@ -104,7 +109,46 @@ def create_app(store=None, brain=None):
             raise HTTPException(404, "No such draft")
         if not store.decide(club, draft_id, body.decision):
             raise HTTPException(409, "This draft was already decided")
-        return store.draft(club, draft_id)
+        return show(club, draft_id)
+
+    def show(club, draft_id):
+        draft = store.draft(club, draft_id)
+        return {**draft, "warning": offer_warning(draft["subject"], draft["body"])}
+
+    @app.get("/api/work")
+    def work(club: Club):
+        """Everything the Approvals, Leads and Replies screens show."""
+        box = Toolbox(store, club)
+        return {"drafts": [show(club, d["id"]) for d in store.drafts(club)], "lists": [box.show_list(i) for i in store.lists(club)],
+                "replies": box.show_replies()}
+
+    @app.put("/api/drafts/{draft_id}")
+    def edit(draft_id: int, words: Words, club: Club):
+        if not store.draft(club, draft_id):
+            raise HTTPException(404, "No such draft")
+        try:
+            check_words(words.subject, words.body)
+        except ToolError as e:
+            raise HTTPException(422, str(e)) from None
+        if not store.edit_draft(club, draft_id, words.subject.strip(), words.body.strip()):
+            raise HTTPException(409, "Only a draft that is still waiting can be changed")
+        return show(club, draft_id)
+
+    @app.post("/api/drafts/{draft_id}/send")
+    def send(draft_id: int, club: Club):
+        if not store.draft(club, draft_id):
+            raise HTTPException(404, "No such draft")
+        sent = store.send(club, draft_id)
+        if sent is None:
+            raise HTTPException(409, "Only an approved draft can be sent, and only once")
+        return {**show(club, draft_id), "sent": sent}
+
+    @app.post("/api/replies/{reply_id}/answer")
+    def answer_reply(reply_id: int, club: Club):
+        try:
+            return show(club, Toolbox(store, club).answer_reply(reply_id))
+        except ToolError as e:
+            raise HTTPException(409, str(e)) from None
 
     @app.get("/")
     def home():

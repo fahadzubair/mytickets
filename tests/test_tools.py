@@ -132,3 +132,16 @@ def test_each_kind_gets_its_own_message(store, box):
     missing = next(k for k in kinds if k not in box.read_list(empty)["kinds"])
     with pytest.raises(ToolError, match="Nobody on list"):
         box.draft_message(empty, missing, "Hello", "Hi")
+
+
+def test_agents_cannot_use_the_screen_functions(store, box):
+    list_id = int(box.find_leads("premium", 3)["list"][1:])
+    for name, given in [("show_list", {"list_id": list_id}), ("show_replies", {}), ("answer_reply", {"reply_id": 1})]:
+        with pytest.raises(ToolError):
+            box.run(name, given)
+    reply = next(r for r in box.show_replies() if r["can_answer"] and r["kind"] != "stop")
+    try:
+        box.answer_reply(reply["id"])
+    except ToolError:
+        pass
+    assert reply["name"] not in json.dumps(box.list_drafts())
