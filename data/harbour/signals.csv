@@ -1,0 +1,1277 @@
+email,phone,household_income,home,children_at_home,age_band,job_level,employer_size,employer_industry,top_interest
+quinn.marsh439@example.com,(602) 555-0148,Over $150k,Own,Y,55 or over,Not working,,,Travel
+greta.quill1427@example.com,(415) 555-0187,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Family days out
+pavel.thorne609@example.com,(415) 555-0161,Over $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Finance,Family days out
+orla.quill902@example.com,(602) 555-0104,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Family days out
+wren.oakes888@example.com,(415) 555-0160,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Family days out
+kira.penrose1256@example.com,(415) 555-0121,Under $75k,Own,Y,55 or over,Manager,Over 500 people,Health,Sport
+hugo.dunmore543@example.com,(602) 555-0160,Over $150k,Rent,N,18 to 34,Not working,,,Music
+jonas.lorne496@example.com,(602) 555-0126,$75k to $150k,Rent,N,35 to 54,Not working,,,Music
+hugo.marsh392@example.com,(602) 555-0161,Over $150k,Rent,N,35 to 54,Staff,50 to 500 people,Technology,Music
+ines.norwood1381@example.com,(602) 555-0149,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Technology,Dining out
+viktor.dunmore515@example.com,(312) 555-0197,$75k to $150k,Own,Y,55 or over,Manager,Under 50 people,Finance,Family days out
+tess.kestle247@example.com,(415) 555-0180,$75k to $150k,Rent,N,18 to 34,Not working,,,Family days out
+pavel.lorne362@example.com,(415) 555-0152,Under $75k,Rent,N,18 to 34,Owner or director,50 to 500 people,Health,Dining out
+mina.lorne548@example.com,(312) 555-0183,Over $150k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Sport
+orla.thorne1114@example.com,(415) 555-0179,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Technology,Family days out
+uma.calder239@example.com,(602) 555-0185,$75k to $150k,Rent,Y,35 to 54,Not working,,,Family days out
+uma.penrose88@example.com,(312) 555-0162,$75k to $150k,Own,N,35 to 54,Not working,,,Dining out
+pavel.oakes141@example.com,(312) 555-0106,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Technology,Family days out
+elif.oakes943@example.com,(602) 555-0189,Under $75k,Rent,N,55 or over,Staff,Over 500 people,Technology,Sport
+finn.vance293@example.com,(312) 555-0126,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Finance,Dining out
+jonas.ellwood904@example.com,(312) 555-0199,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Finance,Family days out
+mina.rook1282@example.com,(415) 555-0193,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Finance,Dining out
+viktor.jarrow230@example.com,(312) 555-0177,$75k to $150k,Own,N,55 or over,Manager,Under 50 people,Health,Sport
+zane.lorne754@example.com,(602) 555-0129,Under $75k,Rent,Y,35 to 54,Staff,Over 500 people,Retail,Sport
+quinn.rook396@example.com,(602) 555-0158,$75k to $150k,Rent,Y,18 to 34,Manager,50 to 500 people,Health,Family days out
+quinn.ellwood511@example.com,(602) 555-0177,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Health,Family days out
+tess.penrose298@example.com,(602) 555-0153,Over $150k,Rent,Y,18 to 34,Manager,Under 50 people,Retail,Family days out
+dario.usher58@example.com,(602) 555-0172,$75k to $150k,Own,Y,55 or over,Staff,50 to 500 people,Retail,Family days out
+pavel.usher1274@example.com,(415) 555-0166,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Health,Travel
+kira.kestle608@example.com,(415) 555-0171,$75k to $150k,Rent,N,55 or over,Manager,50 to 500 people,Technology,Travel
+elif.calder787@example.com,(415) 555-0176,Under $75k,Rent,N,18 to 34,Owner or director,Over 500 people,Retail,Travel
+ben.wilder179@example.com,(415) 555-0180,$75k to $150k,Rent,Y,18 to 34,Not working,,,Travel
+viktor.lorne203@example.com,(415) 555-0116,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Retail,Sport
+greta.penrose112@example.com,(312) 555-0159,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Construction,Family days out
+finn.yardley629@example.com,(312) 555-0174,Under $75k,Own,Y,18 to 34,Manager,50 to 500 people,Health,Family days out
+greta.vance1471@example.com,(312) 555-0142,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Finance,Family days out
+hugo.lorne730@example.com,(602) 555-0116,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+quinn.yardley849@example.com,(312) 555-0159,Under $75k,Rent,N,35 to 54,Staff,Under 50 people,Health,Sport
+jonas.lorne1445@example.com,(415) 555-0139,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Sport
+pavel.rook996@example.com,(602) 555-0158,Over $150k,Own,N,55 or over,Manager,50 to 500 people,Technology,Dining out
+wren.kestle1131@example.com,(602) 555-0181,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Retail,Music
+ines.penrose482@example.com,(312) 555-0116,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Family days out
+orla.garside1172@example.com,(415) 555-0169,$75k to $150k,Own,Y,18 to 34,Manager,50 to 500 people,Retail,Family days out
+pavel.ingram19@example.com,(415) 555-0123,$75k to $150k,Own,N,55 or over,Owner or director,Over 500 people,Health,Sport
+ines.rook485@example.com,(602) 555-0126,Under $75k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+cleo.ingram1364@example.com,(415) 555-0192,Under $75k,Own,Y,55 or over,Manager,Over 500 people,Health,Music
+jonas.ingram1006@example.com,(602) 555-0122,$75k to $150k,Own,Y,35 to 54,Owner or director,Under 50 people,Retail,Family days out
+orla.jarrow735@example.com,(312) 555-0170,$75k to $150k,Own,N,55 or over,Manager,Over 500 people,Construction,Music
+leo.wilder927@example.com,(602) 555-0174,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Sport
+rosa.birch377@example.com,(312) 555-0147,Under $75k,Rent,N,35 to 54,Not working,,,Music
+cleo.ellwood291@example.com,(602) 555-0185,Under $75k,Own,N,55 or over,Not working,,,Travel
+ines.lorne761@example.com,(312) 555-0123,Over $150k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+finn.oakes647@example.com,(312) 555-0193,Over $150k,Own,N,35 to 54,Owner or director,Under 50 people,Construction,Travel
+ben.abbot992@example.com,(415) 555-0163,Under $75k,Rent,N,35 to 54,Manager,Over 500 people,Construction,Sport
+kira.farrow1373@example.com,(415) 555-0151,Under $75k,Rent,Y,35 to 54,Staff,50 to 500 people,Technology,Family days out
+mina.farrow53@example.com,(415) 555-0138,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Dining out
+finn.wilder722@example.com,(415) 555-0108,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Technology,Family days out
+hugo.farrow710@example.com,(602) 555-0156,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Sport
+nico.oakes889@example.com,(415) 555-0182,$75k to $150k,Own,N,18 to 34,Manager,50 to 500 people,Finance,Dining out
+cleo.jarrow310@example.com,(415) 555-0111,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Finance,Music
+ben.ingram1206@example.com,(602) 555-0135,Under $75k,Own,N,18 to 34,Not working,,,Music
+dario.jarrow1059@example.com,(312) 555-0167,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Technology,Family days out
+kira.birch69@example.com,(312) 555-0142,$75k to $150k,Rent,N,35 to 54,Manager,Under 50 people,Construction,Dining out
+hugo.thorne343@example.com,(602) 555-0128,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Sport
+uma.oakes329@example.com,(602) 555-0169,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Retail,Dining out
+ben.ellwood1162@example.com,(602) 555-0197,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Finance,Sport
+hugo.quill911@example.com,(312) 555-0142,Over $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Family days out
+greta.garside602@example.com,(602) 555-0168,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Sport
+yara.birch582@example.com,(602) 555-0120,Over $150k,Rent,N,55 or over,Staff,50 to 500 people,Finance,Travel
+yara.birch1134@example.com,(312) 555-0114,Under $75k,Own,N,18 to 34,Not working,,,Travel
+pavel.ellwood425@example.com,(312) 555-0103,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Finance,Sport
+orla.farrow1341@example.com,(415) 555-0138,Under $75k,Own,N,18 to 34,Not working,,,Music
+ines.garside307@example.com,(312) 555-0183,Under $75k,Rent,Y,55 or over,Not working,,,Dining out
+ada.vance871@example.com,(312) 555-0159,Under $75k,Rent,N,55 or over,Manager,Over 500 people,Technology,Sport
+jonas.usher497@example.com,(602) 555-0191,Under $75k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Music
+nico.vance1152@example.com,(415) 555-0137,Under $75k,Rent,Y,35 to 54,Manager,50 to 500 people,Construction,Dining out
+kira.yardley973@example.com,(312) 555-0147,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Health,Family days out
+pavel.norwood451@example.com,(312) 555-0198,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Music
+elif.dunmore71@example.com,(312) 555-0145,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+orla.ingram997@example.com,(312) 555-0123,Over $150k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+sami.birch136@example.com,(415) 555-0160,$75k to $150k,Rent,Y,55 or over,Manager,50 to 500 people,Health,Sport
+uma.calder411@example.com,(312) 555-0117,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Travel
+elif.wilder490@example.com,(312) 555-0154,Over $150k,Own,N,55 or over,Not working,,,Music
+nico.calder61@example.com,(602) 555-0176,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Family days out
+greta.lorne1346@example.com,(415) 555-0177,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Finance,Travel
+kira.jarrow248@example.com,(312) 555-0197,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Retail,Travel
+sami.garside336@example.com,(415) 555-0124,$75k to $150k,Rent,N,35 to 54,Owner or director,Over 500 people,Finance,Sport
+ada.oakes732@example.com,(415) 555-0136,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Health,Sport
+tess.jarrow1426@example.com,(415) 555-0181,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Health,Travel
+viktor.penrose207@example.com,(415) 555-0112,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+sami.garside514@example.com,(415) 555-0170,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Music
+viktor.farrow143@example.com,(602) 555-0151,Over $150k,Rent,N,35 to 54,Staff,Under 50 people,Finance,Music
+elif.wilder1212@example.com,(312) 555-0111,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Health,Music
+zane.ingram1442@example.com,(415) 555-0173,Under $75k,Rent,Y,35 to 54,Staff,Over 500 people,Retail,Travel
+orla.norwood795@example.com,(415) 555-0115,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Construction,Sport
+cleo.kestle292@example.com,(312) 555-0140,Over $150k,Own,N,35 to 54,Staff,Under 50 people,Finance,Sport
+finn.yardley85@example.com,(602) 555-0132,$75k to $150k,Rent,Y,55 or over,Manager,Over 500 people,Technology,Sport
+cleo.rook350@example.com,(312) 555-0138,Under $75k,Own,Y,55 or over,Staff,Under 50 people,Retail,Travel
+rosa.oakes674@example.com,(312) 555-0170,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+finn.ingram427@example.com,(415) 555-0105,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Dining out
+tess.lorne528@example.com,(312) 555-0173,Under $75k,Own,Y,18 to 34,Not working,,,Music
+finn.kestle302@example.com,(415) 555-0140,$75k to $150k,Own,N,35 to 54,Not working,,,Family days out
+yara.vance678@example.com,(312) 555-0186,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+nico.lorne817@example.com,(312) 555-0125,Under $75k,Rent,N,55 or over,Staff,Over 500 people,Finance,Sport
+quinn.vance86@example.com,(415) 555-0147,Over $150k,Own,N,18 to 34,Staff,Over 500 people,Technology,Travel
+sami.calder842@example.com,(415) 555-0187,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Sport
+ada.garside840@example.com,(312) 555-0135,Over $150k,Own,Y,35 to 54,Owner or director,50 to 500 people,Finance,Family days out
+leo.vance45@example.com,(602) 555-0162,Over $150k,Rent,N,18 to 34,Not working,,,Dining out
+tess.selby1453@example.com,(602) 555-0156,Under $75k,Rent,N,18 to 34,Owner or director,Under 50 people,Technology,Travel
+leo.rook1061@example.com,(312) 555-0104,Under $75k,Rent,Y,18 to 34,Manager,50 to 500 people,Retail,Travel
+ada.penrose1225@example.com,(312) 555-0137,Over $150k,Own,N,55 or over,Staff,50 to 500 people,Health,Sport
+tess.holt213@example.com,(312) 555-0145,Under $75k,Own,N,35 to 54,Owner or director,Under 50 people,Retail,Sport
+zane.garside1070@example.com,(415) 555-0106,Under $75k,Rent,N,35 to 54,Not working,,,Dining out
+pavel.quill860@example.com,(602) 555-0182,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Technology,Family days out
+mina.lorne562@example.com,(312) 555-0117,Under $75k,Own,N,35 to 54,Not working,,,Sport
+quinn.kestle1100@example.com,(312) 555-0109,$75k to $150k,Own,Y,18 to 34,Not working,,,Travel
+elif.ellwood397@example.com,(415) 555-0189,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Dining out
+leo.rook733@example.com,(415) 555-0165,Under $75k,Rent,Y,18 to 34,Not working,,,Dining out
+orla.farrow634@example.com,(602) 555-0125,Over $150k,Own,N,18 to 34,Owner or director,Under 50 people,Construction,Dining out
+hugo.ingram666@example.com,(312) 555-0115,Over $150k,Own,Y,18 to 34,Manager,50 to 500 people,Health,Family days out
+mina.wilder1003@example.com,(415) 555-0163,$75k to $150k,Rent,Y,35 to 54,Manager,Under 50 people,Retail,Sport
+wren.rook282@example.com,(602) 555-0112,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Retail,Family days out
+mina.wilder1386@example.com,(415) 555-0134,Under $75k,Rent,Y,18 to 34,Owner or director,Over 500 people,Technology,Music
+uma.farrow1286@example.com,(415) 555-0141,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+greta.vance35@example.com,(415) 555-0158,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Travel
+pavel.marsh683@example.com,(602) 555-0182,Under $75k,Rent,N,35 to 54,Owner or director,Under 50 people,Finance,Family days out
+elif.garside675@example.com,(602) 555-0194,Over $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Finance,Music
+ada.holt1053@example.com,(312) 555-0169,$75k to $150k,Own,N,18 to 34,Manager,Over 500 people,Retail,Sport
+jonas.garside1076@example.com,(415) 555-0191,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Retail,Family days out
+ada.selby945@example.com,(312) 555-0195,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Retail,Dining out
+pavel.kestle712@example.com,(312) 555-0103,Over $150k,Own,N,35 to 54,Staff,Under 50 people,Construction,Family days out
+pavel.thorne1177@example.com,(312) 555-0151,$75k to $150k,Own,Y,18 to 34,Not working,,,Travel
+quinn.penrose355@example.com,(312) 555-0145,Under $75k,Rent,Y,35 to 54,Staff,50 to 500 people,Construction,Family days out
+rosa.abbot1123@example.com,(602) 555-0153,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Family days out
+kira.norwood1456@example.com,(602) 555-0125,$75k to $150k,Own,Y,55 or over,Staff,50 to 500 people,Retail,Dining out
+mina.abbot1099@example.com,(312) 555-0182,Under $75k,Own,Y,18 to 34,Not working,,,Music
+greta.farrow1116@example.com,(312) 555-0195,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Technology,Music
+zane.garside1450@example.com,(415) 555-0162,$75k to $150k,Rent,N,55 or over,Not working,,,Travel
+ada.ellwood1493@example.com,(415) 555-0166,$75k to $150k,Own,Y,18 to 34,Owner or director,Under 50 people,Construction,Dining out
+leo.abbot139@example.com,(415) 555-0148,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+finn.calder1261@example.com,(415) 555-0107,Over $150k,Rent,N,35 to 54,Owner or director,50 to 500 people,Technology,Dining out
+zane.wilder749@example.com,(602) 555-0177,Over $150k,Rent,Y,18 to 34,Not working,,,Travel
+hugo.oakes929@example.com,(312) 555-0172,Under $75k,Own,Y,55 or over,Staff,Under 50 people,Retail,Family days out
+zane.ellwood347@example.com,(602) 555-0196,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Technology,Family days out
+cleo.lorne1196@example.com,(602) 555-0125,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Retail,Sport
+nico.ingram1384@example.com,(602) 555-0110,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Retail,Family days out
+orla.ingram1136@example.com,(602) 555-0119,Over $150k,Rent,Y,55 or over,Owner or director,Under 50 people,Finance,Family days out
+ada.holt667@example.com,(602) 555-0146,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Health,Sport
+mina.kestle1111@example.com,(312) 555-0103,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Travel
+leo.lorne915@example.com,(312) 555-0121,Under $75k,Rent,N,35 to 54,Manager,Under 50 people,Health,Music
+elif.marsh140@example.com,(602) 555-0106,$75k to $150k,Own,N,35 to 54,Manager,Under 50 people,Finance,Sport
+zane.holt673@example.com,(602) 555-0129,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Travel
+yara.penrose1220@example.com,(415) 555-0122,$75k to $150k,Own,N,18 to 34,Manager,Over 500 people,Finance,Sport
+ines.ellwood75@example.com,(602) 555-0141,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Sport
+hugo.jarrow738@example.com,(602) 555-0190,Over $150k,Rent,N,18 to 34,Not working,,,Family days out
+wren.holt1115@example.com,(312) 555-0179,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Health,Family days out
+mina.yardley1496@example.com,(415) 555-0114,Over $150k,Rent,Y,55 or over,Staff,Under 50 people,Finance,Travel
+pavel.farrow5@example.com,(312) 555-0122,Under $75k,Rent,N,18 to 34,Owner or director,Under 50 people,Construction,Travel
+orla.yardley701@example.com,(602) 555-0154,Over $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Retail,Dining out
+mina.calder1457@example.com,(312) 555-0131,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Travel
+rosa.lorne1273@example.com,(415) 555-0175,Over $150k,Rent,Y,55 or over,Staff,50 to 500 people,Health,Sport
+tess.penrose978@example.com,(312) 555-0177,$75k to $150k,Own,Y,35 to 54,Owner or director,50 to 500 people,Retail,Travel
+tess.thorne1393@example.com,(415) 555-0186,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Construction,Family days out
+ada.calder642@example.com,(602) 555-0157,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Finance,Family days out
+dario.rook959@example.com,(415) 555-0157,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Health,Dining out
+greta.selby166@example.com,(312) 555-0172,Over $150k,Own,Y,18 to 34,Owner or director,Under 50 people,Finance,Music
+rosa.norwood450@example.com,(312) 555-0131,$75k to $150k,Own,Y,55 or over,Staff,50 to 500 people,Retail,Sport
+rosa.ingram1233@example.com,(602) 555-0156,$75k to $150k,Rent,Y,18 to 34,Manager,Under 50 people,Retail,Family days out
+quinn.wilder640@example.com,(602) 555-0171,Under $75k,Own,Y,18 to 34,Manager,Over 500 people,Retail,Music
+cleo.quill570@example.com,(602) 555-0195,$75k to $150k,Rent,N,35 to 54,Manager,Over 500 people,Retail,Dining out
+orla.wilder109@example.com,(415) 555-0158,$75k to $150k,Rent,N,35 to 54,Not working,,,Music
+kira.kestle49@example.com,(602) 555-0178,Under $75k,Own,Y,18 to 34,Staff,Over 500 people,Technology,Music
+ben.ellwood93@example.com,(415) 555-0125,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Travel
+ben.ingram441@example.com,(312) 555-0184,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Family days out
+orla.holt469@example.com,(415) 555-0137,$75k to $150k,Rent,N,55 or over,Manager,Over 500 people,Retail,Dining out
+finn.usher932@example.com,(415) 555-0181,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Family days out
+orla.usher1470@example.com,(312) 555-0195,$75k to $150k,Rent,Y,35 to 54,Manager,Over 500 people,Technology,Family days out
+ben.lorne433@example.com,(312) 555-0155,$75k to $150k,Own,N,18 to 34,Owner or director,50 to 500 people,Technology,Dining out
+tess.selby709@example.com,(602) 555-0165,Under $75k,Own,Y,35 to 54,Manager,Over 500 people,Health,Family days out
+tess.yardley324@example.com,(312) 555-0136,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Construction,Sport
+ines.birch632@example.com,(415) 555-0155,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Music
+dario.marsh1382@example.com,(602) 555-0192,$75k to $150k,Own,Y,18 to 34,Not working,,,Sport
+hugo.selby1080@example.com,(415) 555-0152,$75k to $150k,Rent,N,18 to 34,Manager,50 to 500 people,Finance,Family days out
+zane.calder851@example.com,(602) 555-0163,Over $150k,Own,N,18 to 34,Owner or director,50 to 500 people,Construction,Dining out
+finn.penrose1122@example.com,(312) 555-0199,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Construction,Sport
+wren.marsh700@example.com,(312) 555-0156,Over $150k,Own,N,18 to 34,Owner or director,Over 500 people,Retail,Music
+dario.dunmore1229@example.com,(415) 555-0122,$75k to $150k,Own,N,35 to 54,Owner or director,Under 50 people,Health,Family days out
+ada.farrow949@example.com,(415) 555-0114,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Construction,Family days out
+rosa.thorne28@example.com,(602) 555-0109,$75k to $150k,Rent,N,18 to 34,Manager,Over 500 people,Health,Travel
+yara.farrow1262@example.com,(415) 555-0144,Under $75k,Rent,N,55 or over,Staff,Under 50 people,Retail,Dining out
+cleo.norwood550@example.com,(312) 555-0176,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Technology,Dining out
+pavel.selby923@example.com,(415) 555-0149,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Travel
+rosa.lorne366@example.com,(415) 555-0125,Under $75k,Own,N,55 or over,Manager,50 to 500 people,Health,Sport
+nico.usher312@example.com,(415) 555-0117,$75k to $150k,Rent,Y,35 to 54,Not working,,,Family days out
+mina.wilder771@example.com,(602) 555-0198,Over $150k,Own,N,18 to 34,Owner or director,Under 50 people,Construction,Travel
+rosa.thorne1106@example.com,(415) 555-0128,Over $150k,Own,Y,18 to 34,Owner or director,50 to 500 people,Finance,Travel
+cleo.dunmore967@example.com,(415) 555-0141,$75k to $150k,Rent,Y,35 to 54,Owner or director,Under 50 people,Health,Family days out
+ada.penrose204@example.com,(602) 555-0158,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Construction,Sport
+zane.selby522@example.com,(312) 555-0189,$75k to $150k,Own,Y,18 to 34,Not working,,,Travel
+pavel.ingram1304@example.com,(415) 555-0176,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Music
+kira.garside742@example.com,(415) 555-0113,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Retail,Music
+hugo.quill704@example.com,(602) 555-0163,Under $75k,Own,Y,18 to 34,Staff,Over 500 people,Retail,Dining out
+wren.holt753@example.com,(602) 555-0100,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Dining out
+zane.quill765@example.com,(312) 555-0165,Under $75k,Rent,N,18 to 34,Not working,,,Family days out
+ada.quill443@example.com,(602) 555-0155,Over $150k,Own,N,35 to 54,Staff,Over 500 people,Retail,Dining out
+hugo.calder281@example.com,(415) 555-0185,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Finance,Music
+uma.marsh33@example.com,(602) 555-0139,Under $75k,Own,N,35 to 54,Not working,,,Music
+nico.ellwood773@example.com,(602) 555-0146,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Dining out
+orla.quill1011@example.com,(415) 555-0183,Under $75k,Rent,N,18 to 34,Manager,Under 50 people,Health,Travel
+ben.abbot910@example.com,(602) 555-0164,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Dining out
+greta.jarrow315@example.com,(602) 555-0181,Under $75k,Rent,N,18 to 34,Owner or director,50 to 500 people,Retail,Travel
+finn.rook363@example.com,(415) 555-0172,Over $150k,Own,Y,55 or over,Staff,Over 500 people,Health,Family days out
+nico.farrow431@example.com,(312) 555-0159,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Retail,Music
+elif.jarrow998@example.com,(602) 555-0128,$75k to $150k,Own,N,55 or over,Manager,Under 50 people,Construction,Music
+hugo.kestle1475@example.com,(602) 555-0174,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Health,Family days out
+zane.holt798@example.com,(415) 555-0173,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Travel
+leo.wilder1446@example.com,(415) 555-0105,Under $75k,Rent,N,35 to 54,Manager,Over 500 people,Retail,Music
+pavel.dunmore225@example.com,(415) 555-0140,Under $75k,Rent,N,18 to 34,Manager,Under 50 people,Retail,Music
+nico.jarrow1101@example.com,(602) 555-0128,$75k to $150k,Rent,N,55 or over,Manager,Under 50 people,Construction,Dining out
+rosa.quill1477@example.com,(312) 555-0193,Under $75k,Rent,N,18 to 34,Owner or director,Over 500 people,Finance,Travel
+sami.dunmore25@example.com,(602) 555-0129,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Technology,Sport
+dario.quill124@example.com,(602) 555-0149,$75k to $150k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Sport
+ada.selby960@example.com,(312) 555-0137,$75k to $150k,Rent,N,35 to 54,Manager,Under 50 people,Retail,Travel
+cleo.jarrow625@example.com,(415) 555-0139,Under $75k,Own,N,35 to 54,Owner or director,Over 500 people,Retail,Music
+tess.lorne399@example.com,(415) 555-0130,Under $75k,Own,N,35 to 54,Not working,,,Dining out
+greta.ingram1124@example.com,(415) 555-0179,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Technology,Music
+greta.farrow1052@example.com,(415) 555-0144,Under $75k,Own,Y,18 to 34,Manager,Over 500 people,Finance,Sport
+wren.dunmore1112@example.com,(415) 555-0147,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Construction,Sport
+orla.wilder785@example.com,(312) 555-0189,Under $75k,Own,N,55 or over,Staff,Under 50 people,Construction,Sport
+orla.garside1200@example.com,(312) 555-0137,Under $75k,Own,Y,18 to 34,Staff,Over 500 people,Health,Travel
+tess.lorne563@example.com,(415) 555-0101,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+nico.abbot778@example.com,(602) 555-0157,Over $150k,Rent,N,18 to 34,Not working,,,Travel
+yara.garside254@example.com,(312) 555-0188,Over $150k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Family days out
+zane.penrose403@example.com,(312) 555-0106,Over $150k,Rent,N,18 to 34,Manager,Under 50 people,Construction,Travel
+tess.rook1449@example.com,(312) 555-0169,Over $150k,Rent,N,18 to 34,Owner or director,Over 500 people,Retail,Sport
+ben.selby874@example.com,(415) 555-0171,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Technology,Sport
+tess.dunmore373@example.com,(415) 555-0171,$75k to $150k,Rent,N,35 to 54,Owner or director,Under 50 people,Technology,Dining out
+yara.usher900@example.com,(312) 555-0125,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Retail,Travel
+jonas.holt1194@example.com,(312) 555-0119,$75k to $150k,Rent,Y,18 to 34,Staff,Over 500 people,Health,Family days out
+wren.abbot426@example.com,(415) 555-0134,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Dining out
+finn.quill606@example.com,(415) 555-0129,$75k to $150k,Own,N,18 to 34,Staff,Under 50 people,Health,Music
+tess.quill586@example.com,(415) 555-0106,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Music
+orla.rook0@example.com,(602) 555-0156,Over $150k,Own,Y,35 to 54,Owner or director,Under 50 people,Health,Music
+sami.dunmore273@example.com,(415) 555-0158,Over $150k,Own,N,35 to 54,Not working,,,Music
+ines.usher727@example.com,(602) 555-0187,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Retail,Family days out
+finn.yardley1320@example.com,(312) 555-0107,Over $150k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Dining out
+kira.calder437@example.com,(415) 555-0142,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Finance,Family days out
+zane.jarrow68@example.com,(312) 555-0191,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Family days out
+ines.quill1139@example.com,(415) 555-0180,Under $75k,Own,N,35 to 54,Owner or director,50 to 500 people,Construction,Dining out
+viktor.ingram271@example.com,(312) 555-0105,Under $75k,Rent,Y,18 to 34,Staff,Under 50 people,Health,Music
+mina.ellwood1148@example.com,(602) 555-0106,Over $150k,Own,N,55 or over,Owner or director,Over 500 people,Finance,Travel
+finn.yardley157@example.com,(415) 555-0128,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Health,Sport
+pavel.birch1271@example.com,(312) 555-0188,$75k to $150k,Own,N,18 to 34,Manager,Over 500 people,Health,Family days out
+orla.garside1314@example.com,(312) 555-0194,Under $75k,Own,Y,55 or over,Manager,50 to 500 people,Retail,Music
+ben.selby436@example.com,(602) 555-0190,$75k to $150k,Own,N,18 to 34,Not working,,,Travel
+jonas.ingram337@example.com,(312) 555-0154,Over $150k,Rent,N,55 or over,Staff,50 to 500 people,Retail,Travel
+greta.norwood1030@example.com,(312) 555-0132,$75k to $150k,Rent,N,18 to 34,Manager,Under 50 people,Construction,Sport
+greta.marsh150@example.com,(415) 555-0122,Under $75k,Rent,Y,18 to 34,Not working,,,Music
+yara.thorne455@example.com,(312) 555-0150,Under $75k,Rent,Y,18 to 34,Not working,,,Music
+zane.garside1392@example.com,(415) 555-0161,$75k to $150k,Own,N,35 to 54,Not working,,,Dining out
+rosa.farrow413@example.com,(415) 555-0116,Over $150k,Own,Y,18 to 34,Staff,Over 500 people,Retail,Dining out
+dario.jarrow263@example.com,(602) 555-0130,Over $150k,Own,N,55 or over,Manager,Under 50 people,Retail,Travel
+cleo.selby226@example.com,(602) 555-0129,$75k to $150k,Rent,N,18 to 34,Staff,Under 50 people,Retail,Sport
+orla.quill578@example.com,(312) 555-0197,Under $75k,Rent,Y,18 to 34,Not working,,,Music
+leo.penrose865@example.com,(312) 555-0121,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Construction,Family days out
+greta.farrow621@example.com,(602) 555-0149,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Technology,Family days out
+pavel.penrose160@example.com,(415) 555-0190,$75k to $150k,Own,N,55 or over,Staff,Over 500 people,Construction,Sport
+sami.abbot260@example.com,(415) 555-0179,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Health,Music
+hugo.lorne262@example.com,(602) 555-0194,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Construction,Sport
+rosa.wilder1234@example.com,(415) 555-0144,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+leo.norwood523@example.com,(415) 555-0110,Over $150k,Own,N,35 to 54,Owner or director,Under 50 people,Technology,Travel
+yara.birch797@example.com,(415) 555-0158,Over $150k,Own,N,18 to 34,Staff,50 to 500 people,Technology,Music
+wren.farrow1027@example.com,(312) 555-0179,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Health,Sport
+dario.holt991@example.com,(312) 555-0134,$75k to $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Construction,Travel
+tess.oakes1338@example.com,(415) 555-0158,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+sami.farrow1455@example.com,(312) 555-0187,$75k to $150k,Rent,Y,55 or over,Manager,Under 50 people,Technology,Travel
+uma.wilder348@example.com,(312) 555-0171,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Technology,Sport
+wren.selby438@example.com,(415) 555-0121,Under $75k,Rent,N,55 or over,Not working,,,Dining out
+elif.wilder1043@example.com,(312) 555-0154,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+mina.lorne446@example.com,(602) 555-0131,$75k to $150k,Own,Y,35 to 54,Owner or director,50 to 500 people,Construction,Sport
+uma.birch214@example.com,(602) 555-0113,Under $75k,Rent,Y,35 to 54,Not working,,,Sport
+ada.dunmore885@example.com,(415) 555-0176,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Construction,Sport
+pavel.thorne1407@example.com,(602) 555-0141,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Music
+tess.birch42@example.com,(312) 555-0170,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+elif.penrose498@example.com,(415) 555-0119,Under $75k,Own,Y,18 to 34,Owner or director,Over 500 people,Health,Sport
+sami.holt537@example.com,(602) 555-0101,$75k to $150k,Own,N,18 to 34,Manager,Over 500 people,Retail,Family days out
+wren.vance529@example.com,(312) 555-0146,Over $150k,Own,N,35 to 54,Owner or director,Over 500 people,Construction,Dining out
+greta.lorne394@example.com,(312) 555-0191,$75k to $150k,Own,N,35 to 54,Not working,,,Travel
+greta.marsh545@example.com,(312) 555-0143,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Retail,Dining out
+greta.marsh893@example.com,(415) 555-0153,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Retail,Travel
+yara.quill46@example.com,(415) 555-0140,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Health,Travel
+jonas.selby886@example.com,(602) 555-0187,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Construction,Family days out
+ben.yardley856@example.com,(312) 555-0191,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Health,Dining out
+mina.norwood641@example.com,(602) 555-0110,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Travel
+cleo.dunmore1015@example.com,(415) 555-0178,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Construction,Sport
+dario.holt186@example.com,(602) 555-0138,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+pavel.dunmore920@example.com,(312) 555-0188,$75k to $150k,Rent,Y,35 to 54,Manager,Under 50 people,Retail,Family days out
+elif.vance1332@example.com,(415) 555-0197,Under $75k,Rent,Y,18 to 34,Staff,50 to 500 people,Finance,Dining out
+finn.yardley791@example.com,(415) 555-0182,Under $75k,Own,N,35 to 54,Not working,,,Family days out
+uma.calder972@example.com,(602) 555-0162,Over $150k,Rent,N,35 to 54,Staff,50 to 500 people,Finance,Music
+jonas.thorne1119@example.com,(312) 555-0104,Under $75k,Own,N,18 to 34,Not working,,,Sport
+ben.marsh799@example.com,(415) 555-0177,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Travel
+elif.oakes316@example.com,(602) 555-0111,$75k to $150k,Own,Y,55 or over,Owner or director,Under 50 people,Health,Sport
+yara.dunmore430@example.com,(312) 555-0167,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Finance,Music
+pavel.calder623@example.com,(602) 555-0158,$75k to $150k,Own,N,55 or over,Owner or director,Under 50 people,Technology,Travel
+ines.wilder719@example.com,(312) 555-0143,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+greta.yardley106@example.com,(602) 555-0168,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Sport
+elif.penrose23@example.com,(415) 555-0189,$75k to $150k,Own,Y,55 or over,Not working,,,Sport
+viktor.jarrow361@example.com,(312) 555-0145,Under $75k,Own,Y,55 or over,Staff,50 to 500 people,Technology,Family days out
+pavel.usher965@example.com,(312) 555-0188,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Retail,Sport
+ben.usher1067@example.com,(415) 555-0191,Over $150k,Rent,N,18 to 34,Not working,,,Music
+elif.lorne113@example.com,(415) 555-0138,$75k to $150k,Rent,N,55 or over,Manager,Over 500 people,Construction,Dining out
+viktor.ellwood384@example.com,(312) 555-0142,Under $75k,Own,N,55 or over,Manager,Under 50 people,Health,Family days out
+leo.farrow1092@example.com,(415) 555-0139,Over $150k,Own,N,55 or over,Staff,Over 500 people,Retail,Sport
+sami.selby156@example.com,(602) 555-0107,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Finance,Dining out
+cleo.birch705@example.com,(602) 555-0143,Under $75k,Own,N,55 or over,Not working,,,Music
+yara.rook1090@example.com,(602) 555-0132,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Retail,Family days out
+cleo.thorne388@example.com,(312) 555-0101,$75k to $150k,Rent,N,18 to 34,Staff,Under 50 people,Health,Music
+ada.quill1000@example.com,(415) 555-0120,$75k to $150k,Rent,N,55 or over,Manager,50 to 500 people,Finance,Music
+ada.lorne183@example.com,(312) 555-0102,Over $150k,Rent,N,35 to 54,Not working,,,Sport
+tess.rook182@example.com,(602) 555-0170,Over $150k,Rent,N,55 or over,Staff,Under 50 people,Retail,Travel
+hugo.penrose167@example.com,(602) 555-0188,Over $150k,Rent,N,18 to 34,Staff,Over 500 people,Technology,Sport
+wren.kestle1146@example.com,(312) 555-0167,Over $150k,Rent,N,35 to 54,Manager,50 to 500 people,Construction,Travel
+leo.ellwood1242@example.com,(312) 555-0152,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Retail,Dining out
+ben.wilder681@example.com,(312) 555-0139,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Travel
+greta.abbot708@example.com,(602) 555-0179,Under $75k,Own,Y,55 or over,Staff,Over 500 people,Finance,Family days out
+ben.marsh1121@example.com,(602) 555-0194,Under $75k,Own,N,18 to 34,Owner or director,Under 50 people,Finance,Travel
+ben.yardley364@example.com,(602) 555-0149,$75k to $150k,Own,Y,18 to 34,Owner or director,50 to 500 people,Finance,Dining out
+leo.holt1084@example.com,(312) 555-0115,Under $75k,Rent,Y,18 to 34,Manager,Under 50 people,Finance,Music
+zane.holt39@example.com,(602) 555-0164,Over $150k,Own,N,55 or over,Owner or director,Over 500 people,Finance,Travel
+quinn.selby1091@example.com,(312) 555-0176,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+dario.garside592@example.com,(312) 555-0155,Under $75k,Rent,Y,35 to 54,Not working,,,Music
+dario.thorne1495@example.com,(602) 555-0196,Over $150k,Rent,N,18 to 34,Staff,Under 50 people,Finance,Music
+rosa.marsh832@example.com,(312) 555-0118,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+ben.thorne418@example.com,(602) 555-0196,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+jonas.penrose1037@example.com,(415) 555-0172,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Dining out
+finn.usher1369@example.com,(415) 555-0115,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Health,Travel
+tess.penrose9@example.com,(415) 555-0114,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Retail,Sport
+mina.ellwood1478@example.com,(602) 555-0109,Under $75k,Own,Y,18 to 34,Manager,Under 50 people,Construction,Sport
+ben.wilder794@example.com,(312) 555-0105,Over $150k,Own,N,55 or over,Staff,50 to 500 people,Finance,Sport
+sami.birch110@example.com,(602) 555-0161,Over $150k,Rent,N,18 to 34,Not working,,,Dining out
+ada.ingram933@example.com,(602) 555-0131,$75k to $150k,Rent,Y,55 or over,Staff,Under 50 people,Health,Family days out
+tess.marsh530@example.com,(602) 555-0189,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Family days out
+yara.abbot201@example.com,(602) 555-0110,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Retail,Sport
+quinn.vance1340@example.com,(602) 555-0193,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Family days out
+rosa.selby1066@example.com,(312) 555-0113,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Family days out
+uma.norwood531@example.com,(312) 555-0102,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Travel
+yara.ellwood1411@example.com,(312) 555-0108,Over $150k,Rent,Y,55 or over,Owner or director,50 to 500 people,Technology,Dining out
+cleo.quill662@example.com,(602) 555-0121,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Finance,Family days out
+orla.wilder575@example.com,(415) 555-0120,Under $75k,Own,N,18 to 34,Owner or director,Under 50 people,Retail,Music
+ada.ingram101@example.com,(312) 555-0162,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Retail,Music
+cleo.farrow1042@example.com,(602) 555-0133,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Finance,Dining out
+viktor.marsh1310@example.com,(602) 555-0155,$75k to $150k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Sport
+sami.marsh747@example.com,(415) 555-0158,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Construction,Sport
+yara.birch717@example.com,(602) 555-0194,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+sami.usher4@example.com,(312) 555-0135,$75k to $150k,Own,Y,55 or over,Manager,Under 50 people,Technology,Dining out
+kira.marsh59@example.com,(415) 555-0104,Under $75k,Rent,Y,35 to 54,Staff,50 to 500 people,Technology,Dining out
+mina.calder50@example.com,(415) 555-0111,Over $150k,Rent,N,55 or over,Manager,Over 500 people,Retail,Family days out
+sami.kestle1423@example.com,(415) 555-0111,Under $75k,Own,N,55 or over,Staff,Over 500 people,Retail,Sport
+nico.marsh1488@example.com,(602) 555-0117,Under $75k,Rent,N,35 to 54,Not working,,,Music
+kira.yardley1402@example.com,(602) 555-0175,Over $150k,Rent,N,55 or over,Staff,50 to 500 people,Construction,Dining out
+elif.selby381@example.com,(415) 555-0141,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Health,Family days out
+kira.yardley87@example.com,(415) 555-0130,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+dario.usher527@example.com,(602) 555-0145,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Health,Family days out
+ben.garside957@example.com,(415) 555-0199,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Finance,Sport
+sami.marsh1259@example.com,(312) 555-0142,Under $75k,Own,N,35 to 54,Not working,,,Music
+elif.jarrow617@example.com,(312) 555-0169,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+ada.penrose197@example.com,(312) 555-0186,$75k to $150k,Rent,Y,55 or over,Manager,50 to 500 people,Finance,Family days out
+yara.ingram372@example.com,(415) 555-0139,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Technology,Family days out
+hugo.oakes876@example.com,(312) 555-0155,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Finance,Sport
+rosa.norwood1073@example.com,(602) 555-0164,Under $75k,Own,N,18 to 34,Owner or director,Under 50 people,Retail,Sport
+dario.rook199@example.com,(312) 555-0131,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Finance,Family days out
+pavel.usher1284@example.com,(312) 555-0164,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Travel
+finn.selby636@example.com,(602) 555-0138,Over $150k,Rent,N,18 to 34,Manager,Under 50 people,Finance,Travel
+finn.abbot1113@example.com,(415) 555-0175,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Finance,Sport
+jonas.oakes1133@example.com,(415) 555-0164,$75k to $150k,Rent,N,55 or over,Not working,,,Music
+elif.ingram1109@example.com,(415) 555-0174,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Travel
+sami.garside2@example.com,(312) 555-0100,Lots,Own,N,18 to 34,Staff,Under 50 people,Finance,Dining out
+uma.garside1451@example.com,(312) 555-0107,Over $150k,Own,Y,18 to 34,Not working,,,Dining out
+orla.jarrow1454@example.com,(415) 555-0171,Under $75k,Own,N,55 or over,Manager,50 to 500 people,Retail,Sport
+dario.vance137@example.com,(415) 555-0189,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Family days out
+nico.usher593@example.com,(602) 555-0187,Over $150k,Own,Y,18 to 34,Not working,,,Family days out
+tess.usher930@example.com,(602) 555-0169,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+nico.quill294@example.com,(602) 555-0136,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Technology,Music
+ines.dunmore393@example.com,(312) 555-0128,Over $150k,Rent,Y,18 to 34,Not working,,,Family days out
+rosa.marsh1365@example.com,(312) 555-0122,$75k to $150k,Own,Y,35 to 54,Owner or director,Over 500 people,Health,Sport
+kira.birch353@example.com,(312) 555-0126,Under $75k,Own,Y,35 to 54,Not working,,,Family days out
+tess.abbot857@example.com,(602) 555-0117,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Health,Family days out
+yara.penrose266@example.com,(602) 555-0199,Under $75k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Travel
+hugo.jarrow520@example.com,(312) 555-0139,Under $75k,Rent,N,18 to 34,Owner or director,Under 50 people,Health,Family days out
+uma.norwood421@example.com,(312) 555-0180,$75k to $150k,Own,N,55 or over,Staff,50 to 500 people,Retail,Sport
+yara.yardley953@example.com,(312) 555-0172,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Dining out
+hugo.selby274@example.com,(415) 555-0175,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Health,Travel
+elif.selby772@example.com,(415) 555-0142,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Technology,Music
+orla.vance711@example.com,(312) 555-0148,$75k to $150k,Own,N,18 to 34,Staff,Under 50 people,Health,Sport
+zane.jarrow549@example.com,(602) 555-0126,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Retail,Family days out
+greta.birch370@example.com,(312) 555-0146,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Health,Music
+elif.quill906@example.com,(312) 555-0146,Under $75k,Rent,N,55 or over,Not working,,,Music
+ada.vance922@example.com,(312) 555-0161,Over $150k,Own,N,55 or over,Owner or director,50 to 500 people,Construction,Music
+ada.farrow1236@example.com,(312) 555-0195,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+yara.dunmore587@example.com,(415) 555-0151,Under $75k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Family days out
+finn.quill1185@example.com,(312) 555-0139,Under $75k,Rent,N,18 to 34,Manager,50 to 500 people,Construction,Sport
+tess.marsh914@example.com,(602) 555-0108,$75k to $150k,Own,N,18 to 34,Owner or director,50 to 500 people,Construction,Dining out
+orla.wilder276@example.com,(415) 555-0152,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Sport
+elif.oakes566@example.com,(602) 555-0114,$75k to $150k,Rent,N,18 to 34,Owner or director,50 to 500 people,Retail,Music
+yara.penrose815@example.com,(602) 555-0174,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Finance,Family days out
+cleo.quill1127@example.com,(415) 555-0165,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Retail,Family days out
+elif.dunmore71@example.com,(312) 555-0145,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+hugo.selby724@example.com,(312) 555-0111,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Finance,Music
+ben.calder170@example.com,(415) 555-0106,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Sport
+leo.birch181@example.com,(312) 555-0195,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Technology,Sport
+hugo.farrow610@example.com,(602) 555-0146,$75k to $150k,Rent,N,35 to 54,Owner or director,Over 500 people,Health,Travel
+finn.farrow1144@example.com,(602) 555-0186,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Dining out
+sami.birch731@example.com,(312) 555-0169,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Finance,Travel
+tess.vance41@example.com,(602) 555-0199,$75k to $150k,Rent,N,55 or over,Not working,,,Music
+jonas.kestle624@example.com,(312) 555-0115,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Finance,Dining out
+pavel.oakes1110@example.com,(415) 555-0127,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Finance,Sport
+elif.birch245@example.com,(415) 555-0116,$75k to $150k,Own,Y,55 or over,Not working,,,Travel
+greta.usher974@example.com,(415) 555-0143,Over $150k,Rent,N,55 or over,Manager,Over 500 people,Technology,Travel
+uma.thorne1093@example.com,(602) 555-0113,Under $75k,Own,Y,55 or over,Owner or director,Over 500 people,Retail,Family days out
+ines.penrose1380@example.com,(602) 555-0113,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+yara.rook1074@example.com,(602) 555-0175,Under $75k,Rent,Y,35 to 54,Staff,Over 500 people,Construction,Family days out
+hugo.ellwood238@example.com,(312) 555-0195,Under $75k,Own,N,55 or over,Owner or director,50 to 500 people,Construction,Sport
+kira.usher1325@example.com,(602) 555-0116,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Health,Sport
+leo.thorne1374@example.com,(312) 555-0137,Under $75k,Rent,N,18 to 34,Not working,,,Music
+cleo.marsh824@example.com,(415) 555-0191,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Health,Family days out
+uma.dunmore171@example.com,(602) 555-0190,Under $75k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Travel
+pavel.ellwood877@example.com,(602) 555-0102,Over $150k,Rent,N,35 to 54,Manager,50 to 500 people,Technology,Travel
+orla.marsh577@example.com,(415) 555-0105,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Construction,Family days out
+hugo.usher1433@example.com,(602) 555-0121,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Retail,Music
+finn.farrow1307@example.com,(312) 555-0120,Over $150k,Rent,Y,35 to 54,Staff,Under 50 people,Retail,Travel
+sami.abbot445@example.com,(415) 555-0125,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Construction,Dining out
+zane.norwood174@example.com,(312) 555-0149,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Dining out
+elif.kestle417@example.com,(602) 555-0150,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Technology,Dining out
+ada.kestle483@example.com,(415) 555-0144,$75k to $150k,Rent,N,18 to 34,Manager,50 to 500 people,Retail,Travel
+sami.jarrow1204@example.com,(415) 555-0104,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Health,Dining out
+dario.oakes1048@example.com,(312) 555-0147,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+pavel.garside1251@example.com,(602) 555-0189,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+tess.farrow314@example.com,(312) 555-0145,$75k to $150k,Rent,Y,35 to 54,Staff,Over 500 people,Retail,Sport
+jonas.holt924@example.com,(312) 555-0123,Under $75k,Rent,N,55 or over,Owner or director,50 to 500 people,Retail,Family days out
+kira.lorne958@example.com,(415) 555-0131,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Construction,Sport
+rosa.lorne1197@example.com,(415) 555-0138,Under $75k,Rent,Y,18 to 34,Staff,50 to 500 people,Retail,Music
+elif.oakes1297@example.com,(602) 555-0141,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Finance,Dining out
+yara.jarrow755@example.com,(602) 555-0140,$75k to $150k,Rent,Y,35 to 54,Not working,,,Music
+uma.yardley261@example.com,(602) 555-0175,Over $150k,Own,N,18 to 34,Manager,Over 500 people,Health,Dining out
+ada.selby163@example.com,(602) 555-0159,$75k to $150k,Own,Y,55 or over,Staff,Under 50 people,Retail,Music
+sami.calder1159@example.com,(312) 555-0140,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+greta.lorne486@example.com,(415) 555-0154,Under $75k,Own,N,35 to 54,Owner or director,50 to 500 people,Retail,Music
+elif.usher360@example.com,(312) 555-0181,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Sport
+sami.garside121@example.com,(602) 555-0182,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Travel
+dario.farrow1240@example.com,(312) 555-0184,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Technology,Dining out
+leo.quill235@example.com,(312) 555-0118,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Music
+zane.thorne1227@example.com,(312) 555-0112,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Family days out
+cleo.dunmore1465@example.com,(602) 555-0123,$75k to $150k,Rent,Y,55 or over,Not working,,,Music
+wren.calder1079@example.com,(415) 555-0134,Over $150k,Own,Y,55 or over,Owner or director,50 to 500 people,Construction,Sport
+nico.holt789@example.com,(312) 555-0109,$75k to $150k,Rent,N,18 to 34,Not working,,,Travel
+tess.yardley404@example.com,(602) 555-0179,Under $75k,Rent,Y,55 or over,Owner or director,Over 500 people,Construction,Sport
+viktor.usher1107@example.com,(312) 555-0140,$75k to $150k,Rent,N,35 to 54,Not working,,,Travel
+elif.birch223@example.com,(312) 555-0199,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Family days out
+finn.quill299@example.com,(602) 555-0199,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Finance,Sport
+yara.garside757@example.com,(602) 555-0185,Under $75k,Own,N,55 or over,Manager,Under 50 people,Retail,Music
+wren.ellwood827@example.com,(602) 555-0139,Under $75k,Rent,N,55 or over,Manager,50 to 500 people,Health,Sport
+cleo.norwood1020@example.com,(415) 555-0120,Over $150k,Own,N,18 to 34,Staff,50 to 500 people,Health,Sport
+finn.oakes1285@example.com,(602) 555-0136,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Travel
+uma.holt736@example.com,(415) 555-0117,$75k to $150k,Rent,N,55 or over,Not working,,,Sport
+wren.kestle737@example.com,(312) 555-0109,Over $150k,Rent,N,55 or over,Staff,50 to 500 people,Retail,Music
+rosa.rook251@example.com,(415) 555-0164,$75k to $150k,Own,Y,35 to 54,Owner or director,50 to 500 people,Finance,Travel
+zane.jarrow1275@example.com,(602) 555-0156,Under $75k,Rent,Y,35 to 54,Manager,Over 500 people,Construction,Travel
+ines.abbot580@example.com,(415) 555-0165,Under $75k,Own,N,18 to 34,Not working,,,Travel
+ada.penrose220@example.com,(415) 555-0180,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Construction,Dining out
+jonas.marsh714@example.com,(415) 555-0156,Under $75k,Own,Y,55 or over,Manager,Over 500 people,Retail,Music
+finn.selby999@example.com,(312) 555-0135,Under $75k,Own,N,18 to 34,Not working,,,Music
+tess.vance98@example.com,(602) 555-0158,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Travel
+rosa.marsh94@example.com,(312) 555-0106,Under $75k,Own,N,35 to 54,Owner or director,Over 500 people,Technology,Travel
+zane.marsh802@example.com,(415) 555-0124,Under $75k,Rent,Y,55 or over,Staff,50 to 500 people,Finance,Music
+cleo.ingram48@example.com,(312) 555-0110,Under $75k,Rent,N,55 or over,Not working,,,Family days out
+tess.vance1472@example.com,(602) 555-0105,Under $75k,Own,Y,18 to 34,Manager,50 to 500 people,Health,Family days out
+orla.lorne1323@example.com,(602) 555-0171,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Health,Family days out
+rosa.rook1154@example.com,(312) 555-0106,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Retail,Sport
+ben.farrow368@example.com,(415) 555-0134,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+rosa.jarrow63@example.com,(312) 555-0127,$75k to $150k,Own,Y,35 to 54,Owner or director,Under 50 people,Health,Travel
+pavel.birch131@example.com,(415) 555-0196,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Family days out
+uma.farrow614@example.com,(415) 555-0190,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Travel
+ada.birch1081@example.com,(312) 555-0127,$75k to $150k,Own,N,55 or over,Not working,,,Family days out
+cleo.vance1383@example.com,(312) 555-0132,$75k to $150k,Own,Y,35 to 54,Owner or director,Under 50 people,Retail,Family days out
+tess.holt8@example.com,(415) 555-0161,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Retail,Dining out
+wren.penrose1083@example.com,(312) 555-0119,Under $75k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Music
+kira.ingram952@example.com,(415) 555-0141,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Health,Family days out
+ines.marsh1022@example.com,(312) 555-0114,$75k to $150k,Own,Y,55 or over,Manager,50 to 500 people,Technology,Family days out
+uma.marsh892@example.com,(602) 555-0137,Under $75k,Rent,N,35 to 54,Not working,,,Travel
+leo.abbot92@example.com,(312) 555-0199,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Technology,Music
+greta.calder119@example.com,(312) 555-0143,Under $75k,Rent,Y,35 to 54,Not working,,,Music
+ines.oakes357@example.com,(602) 555-0177,$75k to $150k,Rent,Y,35 to 54,Not working,,,Family days out
+ines.norwood1387@example.com,(602) 555-0119,Under $75k,Own,N,35 to 54,Manager,Over 500 people,Construction,Sport
+rosa.ingram1490@example.com,(312) 555-0116,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+rosa.penrose720@example.com,(602) 555-0128,Over $150k,Rent,N,35 to 54,Manager,Under 50 people,Finance,Dining out
+hugo.farrow567@example.com,(312) 555-0105,$75k to $150k,Rent,Y,35 to 54,Not working,,,Music
+cleo.calder1272@example.com,(415) 555-0153,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Health,Travel
+wren.holt848@example.com,(312) 555-0147,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Sport
+cleo.oakes605@example.com,(602) 555-0185,Under $75k,Own,Y,55 or over,Not working,,,Music
+kira.usher768@example.com,(602) 555-0114,Under $75k,Own,Y,55 or over,Owner or director,50 to 500 people,Finance,Sport
+ada.vance1117@example.com,(415) 555-0163,Under $75k,Rent,N,35 to 54,Manager,50 to 500 people,Finance,Sport
+elif.ingram67@example.com,(415) 555-0121,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+elif.yardley29@example.com,(312) 555-0102,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Finance,Dining out
+leo.wilder1270@example.com,(415) 555-0117,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Travel
+finn.yardley1269@example.com,(415) 555-0136,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Construction,Dining out
+greta.calder104@example.com,(415) 555-0182,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Family days out
+rosa.thorne1394@example.com,(415) 555-0188,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Construction,Travel
+zane.yardley981@example.com,(312) 555-0145,$75k to $150k,Own,Y,18 to 34,Not working,,,Sport
+wren.yardley354@example.com,(312) 555-0153,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Technology,Dining out
+yara.ingram653@example.com,(415) 555-0111,Under $75k,Rent,Y,18 to 34,Manager,50 to 500 people,Technology,Sport
+dario.wilder1243@example.com,(312) 555-0158,$75k to $150k,Own,N,35 to 54,Manager,50 to 500 people,Finance,Dining out
+greta.selby1065@example.com,(602) 555-0153,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Construction,Travel
+dario.marsh1396@example.com,(312) 555-0198,Under $75k,Own,N,18 to 34,Not working,,,Travel
+elif.oakes1372@example.com,(602) 555-0102,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Technology,Dining out
+zane.farrow633@example.com,(312) 555-0188,Over $150k,Rent,Y,18 to 34,Manager,50 to 500 people,Retail,Sport
+dario.usher1430@example.com,(312) 555-0166,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Technology,Music
+viktor.wilder721@example.com,(415) 555-0126,$75k to $150k,Own,N,18 to 34,Not working,,,Travel
+wren.wilder1432@example.com,(602) 555-0199,Under $75k,Own,N,55 or over,Staff,Under 50 people,Construction,Music
+zane.norwood744@example.com,(312) 555-0128,Over $150k,Own,Y,18 to 34,Staff,Over 500 people,Health,Family days out
+viktor.yardley341@example.com,(312) 555-0120,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Health,Sport
+finn.abbot1186@example.com,(415) 555-0106,$75k to $150k,Own,N,18 to 34,Not working,,,Music
+uma.quill1292@example.com,(312) 555-0171,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Finance,Dining out
+sami.wilder803@example.com,(415) 555-0152,Over $150k,Own,Y,18 to 34,Staff,Over 500 people,Health,Family days out
+ines.vance452@example.com,(415) 555-0173,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Health,Dining out
+ines.selby176@example.com,(602) 555-0141,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+ada.holt905@example.com,(312) 555-0182,$75k to $150k,Rent,N,18 to 34,Manager,Under 50 people,Retail,Sport
+rosa.oakes1183@example.com,(312) 555-0145,Under $75k,Own,Y,35 to 54,Not working,,,Family days out
+ben.lorne816@example.com,(415) 555-0162,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Construction,Travel
+orla.ingram1237@example.com,(415) 555-0112,$75k to $150k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+finn.birch948@example.com,(312) 555-0172,Over $150k,Rent,N,35 to 54,Owner or director,50 to 500 people,Finance,Dining out
+quinn.lorne600@example.com,(602) 555-0120,Under $75k,Own,N,35 to 54,Manager,Over 500 people,Health,Travel
+rosa.calder144@example.com,(415) 555-0130,Over $150k,Own,N,55 or over,Manager,Under 50 people,Construction,Sport
+uma.garside858@example.com,(415) 555-0142,Under $75k,Own,N,55 or over,Owner or director,Over 500 people,Technology,Travel
+ada.marsh334@example.com,(312) 555-0128,$75k to $150k,Rent,N,18 to 34,Staff,Under 50 people,Finance,Sport
+leo.kestle475@example.com,(602) 555-0132,$75k to $150k,Rent,N,35 to 54,Manager,50 to 500 people,Retail,Dining out
+ben.jarrow1438@example.com,(312) 555-0163,Over $150k,Own,N,35 to 54,Owner or director,Over 500 people,Finance,Travel
+elif.holt604@example.com,(312) 555-0172,Under $75k,Rent,N,35 to 54,Manager,50 to 500 people,Retail,Dining out
+quinn.norwood380@example.com,(602) 555-0183,$75k to $150k,Own,N,35 to 54,Owner or director,Under 50 people,Technology,Music
+elif.birch751@example.com,(312) 555-0117,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Sport
+hugo.calder462@example.com,(312) 555-0182,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Travel
+ben.birch10@example.com,(415) 555-0102,$75k to $150k,Own,N,55 or over,Manager,Under 50 people,Technology,Dining out
+quinn.oakes643@example.com,(312) 555-0136,$75k to $150k,Rent,N,18 to 34,Manager,Over 500 people,Retail,Sport
+ines.quill153@example.com,(415) 555-0104,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Family days out
+finn.holt615@example.com,(602) 555-0154,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Finance,Travel
+rosa.oakes1002@example.com,(415) 555-0176,Under $75k,Rent,Y,55 or over,Not working,,,Music
+tess.farrow491@example.com,(415) 555-0161,$75k to $150k,Own,N,55 or over,Staff,Under 50 people,Health,Sport
+greta.selby1290@example.com,(415) 555-0119,Over $150k,Rent,Y,55 or over,Manager,Over 500 people,Health,Family days out
+ada.abbot821@example.com,(312) 555-0117,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Health,Sport
+yara.abbot680@example.com,(415) 555-0134,$75k to $150k,Rent,Y,35 to 54,Staff,Under 50 people,Construction,Family days out
+cleo.penrose1350@example.com,(415) 555-0182,Under $75k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Travel
+mina.yardley873@example.com,(312) 555-0149,Under $75k,Rent,Y,18 to 34,Manager,Under 50 people,Retail,Family days out
+zane.vance616@example.com,(602) 555-0133,Under $75k,Rent,Y,18 to 34,Owner or director,50 to 500 people,Technology,Family days out
+rosa.calder652@example.com,(312) 555-0186,$75k to $150k,Own,Y,55 or over,Manager,50 to 500 people,Technology,Travel
+quinn.garside759@example.com,(312) 555-0166,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Sport
+jonas.rook296@example.com,(602) 555-0152,Under $75k,Rent,N,18 to 34,Owner or director,50 to 500 people,Retail,Music
+uma.yardley1069@example.com,(312) 555-0187,Under $75k,Own,N,18 to 34,Not working,,,Sport
+ben.abbot82@example.com,(602) 555-0185,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Dining out
+uma.vance589@example.com,(415) 555-0171,$75k to $150k,Own,N,55 or over,Manager,Over 500 people,Technology,Dining out
+kira.ingram936@example.com,(415) 555-0155,Under $75k,Own,N,18 to 34,Staff,50 to 500 people,Construction,Sport
+cleo.abbot102@example.com,(312) 555-0183,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Health,Sport
+ben.ingram1248@example.com,(312) 555-0168,$75k to $150k,Own,N,18 to 34,Manager,Over 500 people,Technology,Sport
+ines.selby801@example.com,(602) 555-0122,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Health,Family days out
+ada.quill420@example.com,(312) 555-0101,Under $75k,Rent,N,55 or over,Not working,,,Dining out
+cleo.calder456@example.com,(602) 555-0105,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Construction,Sport
+greta.norwood1017@example.com,(312) 555-0132,Under $75k,Rent,N,35 to 54,Owner or director,Over 500 people,Construction,Sport
+viktor.birch903@example.com,(415) 555-0137,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Retail,Music
+yara.holt80@example.com,(602) 555-0165,Over $150k,Rent,N,55 or over,Staff,Over 500 people,Finance,Travel
+leo.oakes917@example.com,(415) 555-0102,Under $75k,Rent,N,18 to 34,Not working,,,Dining out
+dario.calder808@example.com,(602) 555-0160,$75k to $150k,Rent,N,18 to 34,Staff,Under 50 people,Technology,Music
+greta.lorne526@example.com,(312) 555-0140,$75k to $150k,Rent,Y,55 or over,Manager,Over 500 people,Construction,Travel
+ben.oakes1215@example.com,(312) 555-0131,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Sport
+quinn.quill429@example.com,(312) 555-0170,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Retail,Music
+dario.calder311@example.com,(602) 555-0174,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Technology,Sport
+wren.lorne809@example.com,(312) 555-0180,$75k to $150k,Own,N,35 to 54,Not working,,,Sport
+zane.rook507@example.com,(415) 555-0124,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Retail,Family days out
+elif.yardley1356@example.com,(602) 555-0122,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Technology,Music
+tess.dunmore591@example.com,(415) 555-0138,Under $75k,Own,N,18 to 34,Not working,,,Music
+leo.penrose1062@example.com,(602) 555-0161,Over $150k,Own,Y,55 or over,Owner or director,50 to 500 people,Construction,Dining out
+viktor.marsh1461@example.com,(602) 555-0168,Under $75k,Own,N,18 to 34,Not working,,,Sport
+mina.quill54@example.com,(602) 555-0129,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Health,Dining out
+mina.oakes18@example.com,(312) 555-0148,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Family days out
+quinn.usher78@example.com,(602) 555-0102,Under $75k,Rent,N,18 to 34,Not working,,,Dining out
+elif.oakes208@example.com,(312) 555-0117,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Health,Sport
+mina.oakes290@example.com,(415) 555-0196,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Finance,Family days out
+ben.yardley1044@example.com,(312) 555-0119,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Travel
+viktor.penrose1279@example.com,(415) 555-0112,Over $150k,Own,N,35 to 54,Staff,Under 50 people,Construction,Dining out
+leo.holt1094@example.com,(415) 555-0131,Under $75k,Rent,Y,18 to 34,Staff,Over 500 people,Finance,Dining out
+quinn.farrow1413@example.com,(602) 555-0182,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Health,Music
+kira.lorne1198@example.com,(312) 555-0104,Under $75k,Rent,N,35 to 54,Staff,Under 50 people,Finance,Dining out
+kira.oakes283@example.com,(312) 555-0131,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Sport
+ada.calder1349@example.com,(415) 555-0121,$75k to $150k,Rent,Y,55 or over,Manager,Under 50 people,Construction,Sport
+kira.holt819@example.com,(415) 555-0101,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Retail,Travel
+mina.kestle224@example.com,(415) 555-0112,Under $75k,Rent,N,35 to 54,Manager,50 to 500 people,Construction,Sport
+yara.lorne1483@example.com,(312) 555-0108,Under $75k,Own,N,35 to 54,Owner or director,Under 50 people,Finance,Travel
+elif.rook478@example.com,(312) 555-0106,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Technology,Sport
+leo.oakes861@example.com,(415) 555-0167,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Finance,Travel
+finn.garside196@example.com,(312) 555-0134,Under $75k,Own,Y,18 to 34,Not working,,,Music
+nico.penrose191@example.com,(415) 555-0176,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Technology,Music
+mina.ellwood955@example.com,(312) 555-0157,Under $75k,Own,Y,35 to 54,Manager,Under 50 people,Health,Travel
+nico.calder227@example.com,(602) 555-0190,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Sport
+mina.oakes830@example.com,(415) 555-0149,$75k to $150k,Own,Y,18 to 34,Manager,Over 500 people,Retail,Family days out
+elif.thorne221@example.com,(312) 555-0168,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Construction,Travel
+yara.garside828@example.com,(602) 555-0184,Over $150k,Own,Y,18 to 34,Not working,,,Dining out
+finn.abbot267@example.com,(602) 555-0165,Under $75k,Own,N,18 to 34,Not working,,,Sport
+quinn.calder864@example.com,(602) 555-0191,Over $150k,Own,N,18 to 34,Staff,Over 500 people,Health,Dining out
+ben.norwood572@example.com,(602) 555-0175,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Family days out
+pavel.lorne1064@example.com,(312) 555-0122,$75k to $150k,Rent,N,35 to 54,Manager,Under 50 people,Retail,Sport
+viktor.penrose158@example.com,(415) 555-0189,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Health,Sport
+kira.wilder836@example.com,(602) 555-0189,$75k to $150k,Own,N,18 to 34,Staff,Under 50 people,Technology,Music
+zane.oakes1295@example.com,(415) 555-0185,Under $75k,Own,Y,18 to 34,Manager,50 to 500 people,Finance,Travel
+hugo.quill474@example.com,(415) 555-0140,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+finn.dunmore988@example.com,(415) 555-0143,Under $75k,Rent,N,18 to 34,Not working,,,Music
+finn.oakes1189@example.com,(415) 555-0116,Under $75k,Own,N,55 or over,Staff,Over 500 people,Finance,Music
+finn.quill206@example.com,(602) 555-0150,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Health,Sport
+nico.holt444@example.com,(415) 555-0159,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Retail,Family days out
+ines.abbot272@example.com,(415) 555-0174,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Music
+leo.dunmore956@example.com,(602) 555-0126,Under $75k,Rent,Y,55 or over,Owner or director,Over 500 people,Finance,Sport
+pavel.selby1010@example.com,(312) 555-0131,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Technology,Music
+zane.dunmore884@example.com,(602) 555-0168,Under $75k,Own,N,55 or over,Owner or director,Over 500 people,Finance,Family days out
+dario.norwood1476@example.com,(602) 555-0124,$75k to $150k,Rent,N,18 to 34,Not working,,,Sport
+sami.ingram1040@example.com,(312) 555-0180,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Dining out
+ada.norwood1308@example.com,(312) 555-0190,Over $150k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Sport
+tess.abbot823@example.com,(602) 555-0110,Under $75k,Rent,N,35 to 54,Not working,,,Travel
+wren.abbot375@example.com,(312) 555-0108,Over $150k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Dining out
+elif.marsh896@example.com,(312) 555-0104,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+nico.ellwood1255@example.com,(602) 555-0196,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+pavel.oakes1009@example.com,(602) 555-0193,Under $75k,Own,N,55 or over,Not working,,,Family days out
+elif.birch489@example.com,(415) 555-0172,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Construction,Dining out
+zane.jarrow503@example.com,(312) 555-0198,Under $75k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Dining out
+greta.ellwood16@example.com,(312) 555-0112,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Sport
+leo.yardley670@example.com,(312) 555-0148,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Technology,Dining out
+hugo.quill1367@example.com,(312) 555-0110,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+cleo.dunmore833@example.com,(602) 555-0159,Under $75k,Own,N,55 or over,Staff,Under 50 people,Retail,Music
+uma.kestle210@example.com,(602) 555-0173,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+wren.rook1163@example.com,(602) 555-0123,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Family days out
+cleo.rook715@example.com,(312) 555-0191,$75k to $150k,Own,Y,55 or over,Owner or director,Over 500 people,Retail,Family days out
+elif.jarrow344@example.com,(415) 555-0176,$75k to $150k,Rent,N,18 to 34,Not working,,,Sport
+leo.dunmore1203@example.com,(602) 555-0188,Under $75k,Own,Y,18 to 34,Manager,Over 500 people,Construction,Sport
+quinn.holt333@example.com,(602) 555-0115,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Finance,Dining out
+ben.rook169@example.com,(602) 555-0119,$75k to $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Construction,Music
+greta.abbot1355@example.com,(415) 555-0189,Under $75k,Rent,Y,18 to 34,Staff,Under 50 people,Technology,Dining out
+mina.oakes256@example.com,(602) 555-0137,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Retail,Family days out
+quinn.kestle1294@example.com,(415) 555-0170,$75k to $150k,Rent,N,35 to 54,Owner or director,Over 500 people,Retail,Travel
+cleo.ingram558@example.com,(602) 555-0191,Under $75k,Own,Y,18 to 34,Manager,Under 50 people,Finance,Family days out
+elif.oakes316@example.com,(602) 555-0111,$75k to $150k,Own,Y,55 or over,Owner or director,Under 50 people,Health,Sport
+sami.farrow689@example.com,(415) 555-0198,Under $75k,Rent,N,35 to 54,Manager,50 to 500 people,Retail,Sport
+wren.calder585@example.com,(415) 555-0180,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Dining out
+nico.abbot390@example.com,(415) 555-0128,Over $150k,Rent,Y,18 to 34,Manager,Under 50 people,Finance,Travel
+nico.jarrow1231@example.com,(602) 555-0159,Over $150k,Rent,N,35 to 54,Owner or director,Under 50 people,Construction,Dining out
+tess.norwood637@example.com,(415) 555-0143,Under $75k,Rent,Y,35 to 54,Staff,Under 50 people,Technology,Sport
+uma.kestle1494@example.com,(602) 555-0186,Under $75k,Rent,Y,55 or over,Manager,Under 50 people,Health,Sport
+jonas.abbot648@example.com,(602) 555-0118,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Music
+kira.oakes568@example.com,(415) 555-0136,$75k to $150k,Rent,N,35 to 54,Manager,Over 500 people,Retail,Sport
+ines.wilder607@example.com,(312) 555-0156,$75k to $150k,Own,Y,55 or over,Staff,Under 50 people,Retail,Travel
+wren.quill1140@example.com,(602) 555-0159,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+mina.lorne539@example.com,(602) 555-0131,Over $150k,Rent,N,35 to 54,Manager,50 to 500 people,Construction,Travel
+pavel.oakes880@example.com,(312) 555-0154,Under $75k,Rent,Y,35 to 54,Staff,50 to 500 people,Finance,Dining out
+dario.farrow323@example.com,(312) 555-0158,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Finance,Dining out
+hugo.garside1230@example.com,(312) 555-0164,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Travel
+viktor.oakes15@example.com,(312) 555-0115,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Health,Travel
+nico.farrow1180@example.com,(602) 555-0183,$75k to $150k,Rent,N,35 to 54,Manager,Under 50 people,Finance,Family days out
+ada.kestle532@example.com,(602) 555-0189,Over $150k,Own,N,35 to 54,Not working,,,Sport
+dario.selby241@example.com,(602) 555-0105,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+tess.birch762@example.com,(602) 555-0114,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Dining out
+mina.marsh596@example.com,(312) 555-0133,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Technology,Sport
+pavel.abbot484@example.com,(415) 555-0132,Over $150k,Rent,N,35 to 54,Manager,Under 50 people,Technology,Dining out
+jonas.calder117@example.com,(602) 555-0118,Under $75k,Rent,Y,18 to 34,Staff,Over 500 people,Construction,Family days out
+uma.abbot555@example.com,(602) 555-0159,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Technology,Music
+nico.abbot866@example.com,(312) 555-0106,Over $150k,Rent,N,55 or over,Owner or director,50 to 500 people,Health,Dining out
+zane.kestle1034@example.com,(312) 555-0107,Under $75k,Rent,Y,55 or over,Staff,Under 50 people,Technology,Sport
+elif.kestle934@example.com,(415) 555-0193,$75k to $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Construction,Travel
+quinn.vance1412@example.com,(415) 555-0165,$75k to $150k,Own,N,18 to 34,Not working,,,Travel
+ada.marsh1316@example.com,(415) 555-0122,Under $75k,Own,Y,35 to 54,Not working,,,Family days out
+rosa.ellwood964@example.com,(312) 555-0138,$75k to $150k,Own,Y,55 or over,Owner or director,Under 50 people,Retail,Music
+leo.rook193@example.com,(415) 555-0194,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Health,Family days out
+greta.birch622@example.com,(312) 555-0164,Under $75k,Own,N,55 or over,Not working,,,Music
+jonas.rook165@example.com,(415) 555-0185,Over $150k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Music
+greta.birch1157@example.com,(602) 555-0156,$75k to $150k,Rent,N,55 or over,Not working,,,Music
+viktor.usher148@example.com,(415) 555-0133,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Music
+elif.norwood928@example.com,(602) 555-0162,Over $150k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Family days out
+viktor.calder989@example.com,(415) 555-0168,Over $150k,Rent,Y,35 to 54,Owner or director,Over 500 people,Technology,Travel
+yara.ellwood1422@example.com,(602) 555-0127,Under $75k,Rent,Y,55 or over,Owner or director,Under 50 people,Construction,Dining out
+sami.marsh748@example.com,(415) 555-0184,Under $75k,Own,N,18 to 34,Not working,,,Sport
+jonas.abbot47@example.com,(602) 555-0129,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Sport
+kira.rook493@example.com,(312) 555-0145,Under $75k,Own,N,35 to 54,Not working,,,Sport
+leo.norwood265@example.com,(602) 555-0169,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+elif.lorne495@example.com,(312) 555-0112,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+dario.calder123@example.com,(415) 555-0140,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Construction,Music
+ada.ellwood187@example.com,(602) 555-0141,$75k to $150k,Own,Y,18 to 34,Not working,,,Music
+elif.selby126@example.com,(415) 555-0146,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Retail,Music
+dario.jarrow479@example.com,(602) 555-0140,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Health,Sport
+uma.jarrow100@example.com,(602) 555-0159,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Finance,Sport
+wren.ingram1288@example.com,(312) 555-0162,$75k to $150k,Own,Y,18 to 34,Manager,Over 500 people,Retail,Family days out
+hugo.garside825@example.com,(415) 555-0128,Under $75k,Rent,N,55 or over,Staff,Under 50 people,Construction,Travel
+hugo.rook70@example.com,(415) 555-0156,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Finance,Sport
+sami.penrose228@example.com,(415) 555-0107,Under $75k,Rent,N,18 to 34,Not working,,,Music
+cleo.abbot1072@example.com,(602) 555-0108,Over $150k,Own,N,18 to 34,Not working,,,Music
+finn.marsh937@example.com,(312) 555-0153,$75k to $150k,Own,Y,35 to 54,Owner or director,Over 500 people,Finance,Travel
+ben.garside1329@example.com,(415) 555-0130,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Construction,Travel
+dario.oakes994@example.com,(415) 555-0141,$75k to $150k,Rent,N,55 or over,Manager,Under 50 people,Technology,Sport
+kira.ingram855@example.com,(312) 555-0126,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Family days out
+leo.vance1376@example.com,(415) 555-0154,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+nico.farrow1130@example.com,(602) 555-0139,$75k to $150k,Rent,N,35 to 54,Manager,50 to 500 people,Health,Music
+greta.yardley419@example.com,(415) 555-0108,Under $75k,Rent,Y,35 to 54,Staff,Under 50 people,Retail,Sport
+finn.penrose1266@example.com,(415) 555-0173,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Music
+ines.usher435@example.com,(312) 555-0146,Under $75k,Own,Y,35 to 54,Not working,,,Travel
+quinn.penrose249@example.com,(312) 555-0134,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Sport
+finn.penrose351@example.com,(312) 555-0150,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Retail,Music
+finn.garside476@example.com,(602) 555-0198,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Retail,Travel
+nico.norwood1498@example.com,(602) 555-0145,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Finance,Sport
+leo.holt872@example.com,(602) 555-0132,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Sport
+yara.calder1444@example.com,(415) 555-0111,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+viktor.abbot477@example.com,(312) 555-0126,Over $150k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Dining out
+rosa.wilder412@example.com,(602) 555-0115,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Construction,Music
+ben.norwood200@example.com,(602) 555-0155,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Retail,Sport
+wren.birch897@example.com,(312) 555-0157,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Finance,Dining out
+sami.garside2@example.com,(602) 555-0194,Under $75k,Rent,Y,35 to 54,Owner or director,Under 50 people,Health,Music
+uma.thorne383@example.com,(602) 555-0196,Under $75k,Own,Y,35 to 54,Manager,Over 500 people,Retail,Family days out
+viktor.norwood1458@example.com,(312) 555-0188,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Construction,Sport
+finn.dunmore1267@example.com,(602) 555-0147,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Dining out
+kira.garside1047@example.com,(602) 555-0196,Over $150k,Own,Y,35 to 54,Manager,Over 500 people,Technology,Travel
+nico.oakes752@example.com,(312) 555-0106,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+finn.wilder115@example.com,(415) 555-0189,$75k to $150k,Own,N,35 to 54,Not working,,,Music
+greta.selby684@example.com,(415) 555-0168,Under $75k,Rent,Y,55 or over,Staff,Under 50 people,Construction,Sport
+nico.usher556@example.com,(312) 555-0191,Under $75k,Own,Y,18 to 34,Manager,Under 50 people,Health,Dining out
+zane.oakes1287@example.com,(602) 555-0184,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+hugo.wilder879@example.com,(415) 555-0113,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Sport
+finn.marsh34@example.com,(312) 555-0134,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Construction,Sport
+leo.yardley453@example.com,(415) 555-0186,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Music
+leo.lorne631@example.com,(415) 555-0158,Over $150k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Travel
+ines.yardley918@example.com,(312) 555-0136,$75k to $150k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Music
+zane.selby1280@example.com,(602) 555-0166,Under $75k,Own,N,55 or over,Manager,Under 50 people,Finance,Sport
+rosa.thorne977@example.com,(415) 555-0164,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Health,Travel
+hugo.calder415@example.com,(602) 555-0139,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Retail,Dining out
+leo.ellwood1497@example.com,(312) 555-0182,Under $75k,Rent,N,55 or over,Staff,Under 50 people,Finance,Family days out
+jonas.penrose154@example.com,(602) 555-0154,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Dining out
+finn.penrose502@example.com,(602) 555-0125,$75k to $150k,Own,N,55 or over,Staff,50 to 500 people,Construction,Family days out
+ben.holt887@example.com,(312) 555-0140,Over $150k,Rent,N,18 to 34,Staff,Under 50 people,Health,Sport
+uma.holt448@example.com,(312) 555-0165,Under $75k,Own,N,35 to 54,Owner or director,50 to 500 people,Technology,Sport
+leo.ellwood1434@example.com,(312) 555-0155,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Finance,Travel
+jonas.lorne280@example.com,(312) 555-0101,Under $75k,Own,Y,35 to 54,Not working,,,Sport
+nico.selby1050@example.com,(312) 555-0138,$75k to $150k,Rent,Y,18 to 34,Not working,,,Dining out
+kira.thorne534@example.com,(312) 555-0197,Over $150k,Own,N,18 to 34,Staff,50 to 500 people,Health,Sport
+ines.birch286@example.com,(312) 555-0186,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Construction,Travel
+elif.calder909@example.com,(312) 555-0137,Over $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Finance,Sport
+orla.vance1466@example.com,(415) 555-0113,Over $150k,Own,N,18 to 34,Not working,,,Music
+dario.quill459@example.com,(415) 555-0193,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Technology,Music
+ines.holt741@example.com,(602) 555-0175,$75k to $150k,Rent,N,18 to 34,Manager,Over 500 people,Finance,Travel
+cleo.calder322@example.com,(312) 555-0183,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Dining out
+jonas.farrow1421@example.com,(415) 555-0154,$75k to $150k,Rent,Y,55 or over,Manager,Over 500 people,Technology,Sport
+pavel.holt215@example.com,(415) 555-0185,Over $150k,Own,N,55 or over,Manager,Under 50 people,Finance,Sport
+dario.rook408@example.com,(602) 555-0167,Under $75k,Own,N,35 to 54,Manager,Under 50 people,Technology,Music
+uma.thorne391@example.com,(312) 555-0157,Under $75k,Own,N,35 to 54,Not working,,,Family days out
+greta.usher859@example.com,(415) 555-0142,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Construction,Dining out
+sami.marsh330@example.com,(312) 555-0127,Under $75k,Own,N,35 to 54,Manager,Under 50 people,Health,Travel
+yara.birch1462@example.com,(312) 555-0131,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Health,Sport
+greta.wilder696@example.com,(602) 555-0174,Under $75k,Own,Y,55 or over,Manager,50 to 500 people,Health,Travel
+hugo.ellwood1118@example.com,(415) 555-0123,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Finance,Music
+greta.norwood843@example.com,(312) 555-0172,$75k to $150k,Own,N,35 to 54,Owner or director,Over 500 people,Technology,Travel
+greta.quill790@example.com,(312) 555-0193,Over $150k,Own,Y,35 to 54,Manager,Over 500 people,Technology,Family days out
+orla.marsh1033@example.com,(602) 555-0173,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Travel
+elif.jarrow1039@example.com,(415) 555-0105,Over $150k,Rent,N,18 to 34,Staff,50 to 500 people,Health,Dining out
+viktor.birch1399@example.com,(415) 555-0180,Over $150k,Own,N,35 to 54,Staff,Over 500 people,Technology,Travel
+finn.holt1216@example.com,(602) 555-0147,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Sport
+pavel.yardley990@example.com,(312) 555-0184,Under $75k,Own,N,18 to 34,Not working,,,Music
+rosa.usher466@example.com,(415) 555-0164,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Retail,Sport
+rosa.oakes690@example.com,(415) 555-0170,Under $75k,Own,N,55 or over,Manager,Under 50 people,Finance,Music
+kira.farrow698@example.com,(312) 555-0165,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Construction,Music
+quinn.ingram1179@example.com,(602) 555-0176,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+orla.kestle332@example.com,(312) 555-0199,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Construction,Sport
+rosa.rook481@example.com,(312) 555-0193,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Travel
+kira.ellwood538@example.com,(602) 555-0131,Over $150k,Rent,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+tess.holt8@example.com,(415) 555-0161,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Retail,Dining out
+cleo.calder13@example.com,(312) 555-0155,$75k to $150k,Rent,N,55 or over,Owner or director,Over 500 people,Health,Sport
+nico.wilder1038@example.com,(312) 555-0171,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Health,Dining out
+elif.ellwood1333@example.com,(602) 555-0118,Over $150k,Rent,Y,55 or over,Staff,Over 500 people,Health,Music
+pavel.thorne987@example.com,(415) 555-0127,Under $75k,Own,Y,35 to 54,Not working,,,Sport
+uma.quill385@example.com,(312) 555-0144,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Technology,Family days out
+finn.lorne656@example.com,(415) 555-0154,Under $75k,Rent,Y,55 or over,Staff,50 to 500 people,Retail,Travel
+greta.farrow447@example.com,(312) 555-0156,$75k to $150k,Rent,Y,35 to 54,Manager,Under 50 people,Finance,Family days out
+leo.ellwood1362@example.com,(602) 555-0144,Over $150k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Sport
+jonas.norwood1158@example.com,(602) 555-0188,Under $75k,Rent,Y,35 to 54,Manager,50 to 500 people,Technology,Family days out
+pavel.farrow1459@example.com,(312) 555-0131,$75k to $150k,Rent,N,55 or over,Staff,Under 50 people,Finance,Sport
+nico.jarrow1192@example.com,(312) 555-0175,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Retail,Music
+jonas.abbot38@example.com,(415) 555-0119,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Travel
+orla.penrose707@example.com,(312) 555-0114,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Travel
+ben.abbot295@example.com,(312) 555-0152,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Family days out
+wren.birch79@example.com,(312) 555-0104,Over $150k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Travel
+viktor.holt599@example.com,(602) 555-0190,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Health,Family days out
+pavel.selby313@example.com,(312) 555-0102,$75k to $150k,Rent,N,18 to 34,Not working,,,Family days out
+viktor.yardley519@example.com,(602) 555-0125,$75k to $150k,Own,Y,18 to 34,Manager,Over 500 people,Retail,Family days out
+zane.dunmore122@example.com,(312) 555-0163,$75k to $150k,Rent,Y,18 to 34,Owner or director,Over 500 people,Technology,Family days out
+leo.holt1319@example.com,(312) 555-0179,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Finance,Family days out
+sami.garside1104@example.com,(602) 555-0198,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Retail,Sport
+greta.abbot155@example.com,(415) 555-0131,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Technology,Travel
+finn.selby1395@example.com,(415) 555-0125,Under $75k,Own,N,55 or over,Not working,,,Music
+kira.selby576@example.com,(415) 555-0193,$75k to $150k,Rent,N,18 to 34,Manager,Under 50 people,Finance,Travel
+tess.wilder1145@example.com,(415) 555-0114,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Health,Family days out
+elif.thorne1193@example.com,(602) 555-0132,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Health,Sport
+wren.marsh826@example.com,(602) 555-0175,Over $150k,Own,Y,35 to 54,Owner or director,50 to 500 people,Construction,Family days out
+jonas.calder480@example.com,(602) 555-0183,Over $150k,Own,N,35 to 54,Owner or director,Under 50 people,Finance,Sport
+wren.quill1479@example.com,(312) 555-0153,$75k to $150k,Rent,N,35 to 54,Manager,50 to 500 people,Construction,Music
+ada.holt728@example.com,(602) 555-0120,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Finance,Travel
+wren.oakes1028@example.com,(312) 555-0102,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+wren.yardley1351@example.com,(602) 555-0198,Over $150k,Own,Y,55 or over,Not working,,,Music
+dario.abbot349@example.com,(312) 555-0165,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Retail,Sport
+orla.ellwood651@example.com,(312) 555-0151,Over $150k,Own,Y,18 to 34,Owner or director,Under 50 people,Construction,Sport
+pavel.penrose428@example.com,(312) 555-0159,Under $75k,Own,Y,35 to 54,Owner or director,Under 50 people,Technology,Family days out
+wren.farrow264@example.com,(415) 555-0115,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Retail,Music
+uma.ingram899@example.com,(415) 555-0187,Under $75k,Own,Y,35 to 54,Not working,,,Music
+ada.oakes725@example.com,(415) 555-0189,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Retail,Sport
+greta.norwood1403@example.com,(602) 555-0192,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Technology,Sport
+quinn.usher1218@example.com,(602) 555-0197,Over $150k,Rent,Y,35 to 54,Staff,Over 500 people,Health,Family days out
+leo.birch839@example.com,(312) 555-0175,$75k to $150k,Own,N,35 to 54,Not working,,,Music
+kira.oakes287@example.com,(415) 555-0155,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Retail,Sport
+yara.jarrow517@example.com,(312) 555-0174,Under $75k,Own,Y,55 or over,Manager,Over 500 people,Construction,Dining out
+cleo.quill878@example.com,(312) 555-0196,Over $150k,Own,N,18 to 34,Manager,Under 50 people,Retail,Dining out
+kira.ingram1437@example.com,(312) 555-0106,Under $75k,Own,N,35 to 54,Not working,,,Travel
+ines.thorne56@example.com,(312) 555-0136,Under $75k,Rent,N,18 to 34,Manager,Over 500 people,Retail,Music
+uma.farrow706@example.com,(312) 555-0154,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+pavel.oakes1187@example.com,(415) 555-0199,Over $150k,Rent,N,18 to 34,Manager,Over 500 people,Technology,Music
+greta.quill805@example.com,(602) 555-0188,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Construction,Travel
+ada.ingram6@example.com,(312) 555-0191,Over $150k,Rent,N,18 to 34,Not working,,,Dining out
+elif.thorne233@example.com,(415) 555-0104,$75k to $150k,Rent,Y,35 to 54,Not working,,,Music
+ben.kestle1209@example.com,(312) 555-0196,$75k to $150k,Rent,Y,35 to 54,Manager,Under 50 people,Finance,Music
+greta.wilder1415@example.com,(602) 555-0108,$75k to $150k,Rent,N,55 or over,Not working,,,Travel
+rosa.selby1008@example.com,(312) 555-0118,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Travel
+wren.jarrow1142@example.com,(312) 555-0190,Under $75k,Rent,Y,35 to 54,Not working,,,Dining out
+elif.rook829@example.com,(415) 555-0170,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Technology,Music
+sami.dunmore1082@example.com,(602) 555-0111,Over $150k,Own,N,18 to 34,Owner or director,Under 50 people,Construction,Sport
+dario.holt638@example.com,(602) 555-0171,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Retail,Travel
+sami.marsh983@example.com,(415) 555-0153,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Construction,Music
+elif.yardley1379@example.com,(602) 555-0105,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Construction,Music
+dario.selby1221@example.com,(602) 555-0168,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Retail,Music
+yara.rook1302@example.com,(602) 555-0181,$75k to $150k,Own,Y,18 to 34,Owner or director,50 to 500 people,Retail,Family days out
+pavel.yardley1036@example.com,(312) 555-0120,$75k to $150k,Rent,Y,55 or over,Staff,50 to 500 people,Construction,Sport
+mina.garside1313@example.com,(312) 555-0144,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Music
+leo.ellwood1306@example.com,(602) 555-0101,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Finance,Dining out
+yara.yardley442@example.com,(415) 555-0147,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Construction,Music
+cleo.rook194@example.com,(312) 555-0160,Over $150k,Rent,N,18 to 34,Manager,50 to 500 people,Technology,Dining out
+uma.selby1283@example.com,(312) 555-0108,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+kira.wilder1035@example.com,(602) 555-0151,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Sport
+leo.penrose1001@example.com,(602) 555-0101,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Health,Family days out
+elif.calder151@example.com,(602) 555-0148,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Health,Sport
+uma.birch198@example.com,(415) 555-0165,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Retail,Sport
+rosa.thorne1334@example.com,(312) 555-0178,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Retail,Travel
+zane.jarrow378@example.com,(312) 555-0159,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+sami.lorne1485@example.com,(602) 555-0118,Under $75k,Own,Y,35 to 54,Owner or director,50 to 500 people,Health,Family days out
+dario.ellwood671@example.com,(312) 555-0188,Under $75k,Rent,N,55 or over,Staff,Under 50 people,Construction,Family days out
+jonas.kestle1482@example.com,(415) 555-0125,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Travel
+jonas.lorne177@example.com,(602) 555-0185,Under $75k,Own,Y,35 to 54,Manager,Over 500 people,Health,Family days out
+zane.ingram1418@example.com,(602) 555-0193,Under $75k,Rent,N,18 to 34,Not working,,,Dining out
+elif.dunmore898@example.com,(602) 555-0184,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Music
+dario.garside1447@example.com,(602) 555-0193,Over $150k,Own,N,35 to 54,Owner or director,50 to 500 people,Construction,Sport
+hugo.ellwood470@example.com,(602) 555-0101,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Music
+hugo.abbot1026@example.com,(602) 555-0159,Under $75k,Own,N,18 to 34,Manager,Under 50 people,Construction,Travel
+quinn.farrow229@example.com,(415) 555-0159,Over $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Music
+ben.thorne1060@example.com,(312) 555-0133,Under $75k,Rent,Y,18 to 34,Manager,50 to 500 people,Retail,Music
+zane.calder811@example.com,(602) 555-0120,Over $150k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Dining out
+yara.yardley979@example.com,(602) 555-0165,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Construction,Family days out
+rosa.holt327@example.com,(602) 555-0108,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Finance,Travel
+quinn.oakes1184@example.com,(415) 555-0193,Over $150k,Own,N,55 or over,Owner or director,Under 50 people,Retail,Music
+orla.ingram164@example.com,(415) 555-0107,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Technology,Music
+hugo.marsh628@example.com,(415) 555-0161,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Retail,Dining out
+finn.ellwood1404@example.com,(602) 555-0123,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+finn.vance1408@example.com,(602) 555-0152,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Health,Music
+tess.ellwood168@example.com,(602) 555-0126,Over $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Sport
+kira.penrose1311@example.com,(602) 555-0106,$75k to $150k,Rent,Y,35 to 54,Staff,Over 500 people,Retail,Sport
+elif.holt64@example.com,(312) 555-0112,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Health,Family days out
+viktor.selby810@example.com,(415) 555-0118,$75k to $150k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Family days out
+ines.kestle1321@example.com,(312) 555-0179,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Finance,Sport
+leo.lorne951@example.com,(602) 555-0198,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Technology,Music
+ada.holt1126@example.com,(312) 555-0120,Over $150k,Own,Y,18 to 34,Manager,Under 50 people,Retail,Travel
+finn.abbot942@example.com,(312) 555-0185,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Family days out
+mina.abbot36@example.com,(415) 555-0149,Over $150k,Own,Y,55 or over,Owner or director,Over 500 people,Retail,Dining out
+wren.farrow1171@example.com,(602) 555-0137,Under $75k,Own,Y,55 or over,Staff,50 to 500 people,Retail,Music
+leo.calder1361@example.com,(415) 555-0166,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Finance,Family days out
+zane.thorne776@example.com,(602) 555-0174,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Finance,Dining out
+uma.ellwood1276@example.com,(415) 555-0178,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Health,Family days out
+mina.vance1016@example.com,(312) 555-0188,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Construction,Sport
+leo.rook1063@example.com,(415) 555-0187,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Health,Travel
+uma.yardley1045@example.com,(602) 555-0117,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Health,Family days out
+greta.farrow1155@example.com,(602) 555-0142,Over $150k,Own,Y,18 to 34,Staff,Under 50 people,Construction,Family days out
+cleo.ellwood847@example.com,(415) 555-0157,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+greta.kestle734@example.com,(602) 555-0116,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Music
+leo.vance133@example.com,(602) 555-0166,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Construction,Music
+quinn.jarrow726@example.com,(602) 555-0186,Under $75k,Own,N,18 to 34,Owner or director,Over 500 people,Construction,Sport
+viktor.vance818@example.com,(312) 555-0153,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Travel
+rosa.ellwood613@example.com,(602) 555-0193,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Music
+elif.lorne339@example.com,(415) 555-0126,Over $150k,Own,N,35 to 54,Manager,Under 50 people,Technology,Travel
+wren.jarrow458@example.com,(602) 555-0158,Under $75k,Own,N,55 or over,Not working,,,Dining out
+viktor.farrow1473@example.com,(602) 555-0181,Over $150k,Own,N,35 to 54,Manager,Under 50 people,Finance,Family days out
+kira.lorne1439@example.com,(312) 555-0131,$75k to $150k,Own,Y,55 or over,Staff,Under 50 people,Health,Family days out
+pavel.thorne1005@example.com,(415) 555-0197,$75k to $150k,Rent,N,35 to 54,Not working,,,Sport
+wren.marsh432@example.com,(312) 555-0166,$75k to $150k,Own,Y,35 to 54,Not working,,,Music
+kira.jarrow692@example.com,(312) 555-0172,Over $150k,Rent,N,18 to 34,Staff,Over 500 people,Health,Sport
+ben.kestle389@example.com,(602) 555-0138,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Sport
+wren.usher1@example.com,(312) 555-0155,Over $150k,Own,N,35 to 54,Staff,Over 500 people,Technology,Sport
+leo.ellwood512@example.com,(415) 555-0194,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Finance,Sport
+nico.garside1296@example.com,(415) 555-0172,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+leo.calder781@example.com,(602) 555-0166,$75k to $150k,Rent,N,55 or over,Manager,Under 50 people,Retail,Music
+dario.norwood1137@example.com,(602) 555-0135,$75k to $150k,Rent,Y,35 to 54,Not working,,,Travel
+rosa.holt767@example.com,(415) 555-0125,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Travel
+yara.oakes1378@example.com,(415) 555-0153,$75k to $150k,Own,Y,55 or over,Manager,Under 50 people,Health,Family days out
+yara.rook1088@example.com,(312) 555-0131,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Finance,Dining out
+sami.usher783@example.com,(602) 555-0105,Over $150k,Own,Y,35 to 54,Owner or director,Over 500 people,Technology,Family days out
+finn.penrose84@example.com,(602) 555-0110,$75k to $150k,Own,Y,18 to 34,Manager,50 to 500 people,Retail,Sport
+yara.abbot1120@example.com,(602) 555-0143,Under $75k,Rent,N,35 to 54,Not working,,,Sport
+ben.yardley950@example.com,(602) 555-0194,$75k to $150k,Own,Y,18 to 34,Owner or director,Under 50 people,Finance,Dining out
+jonas.dunmore74@example.com,(602) 555-0103,Over $150k,Own,Y,18 to 34,Manager,50 to 500 people,Health,Music
+wren.thorne146@example.com,(415) 555-0180,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Health,Family days out
+hugo.vance62@example.com,(312) 555-0153,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Retail,Dining out
+cleo.penrose1420@example.com,(602) 555-0114,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Finance,Music
+wren.quill422@example.com,(602) 555-0179,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Retail,Music
+rosa.wilder279@example.com,(415) 555-0107,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Technology,Sport
+mina.marsh837@example.com,(602) 555-0125,Over $150k,Own,Y,55 or over,Manager,Over 500 people,Technology,Dining out
+viktor.ellwood305@example.com,(415) 555-0140,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Retail,Sport
+finn.holt546@example.com,(415) 555-0175,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+kira.yardley1317@example.com,(415) 555-0104,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Technology,Sport
+kira.vance132@example.com,(415) 555-0131,$75k to $150k,Own,N,18 to 34,Owner or director,50 to 500 people,Finance,Music
+ines.garside189@example.com,(602) 555-0152,Under $75k,Own,N,55 or over,Staff,Over 500 people,Retail,Music
+tess.birch540@example.com,(602) 555-0128,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Technology,Music
+ben.garside406@example.com,(602) 555-0158,Under $75k,Rent,N,18 to 34,Not working,,,Music
+uma.garside1322@example.com,(602) 555-0108,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Music
+jonas.jarrow574@example.com,(312) 555-0146,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Finance,Family days out
+finn.jarrow1424@example.com,(312) 555-0192,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Family days out
+leo.holt180@example.com,(415) 555-0182,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Travel
+sami.garside703@example.com,(312) 555-0141,Under $75k,Rent,N,55 or over,Not working,,,Sport
+tess.garside83@example.com,(312) 555-0115,Over $150k,Own,Y,55 or over,Manager,50 to 500 people,Technology,Travel
+jonas.kestle1055@example.com,(415) 555-0181,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Finance,Sport
+finn.usher135@example.com,(415) 555-0193,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Travel
+leo.norwood277@example.com,(602) 555-0168,Over $150k,Own,N,55 or over,Manager,Over 500 people,Construction,Music
+ines.ingram345@example.com,(415) 555-0152,Over $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Retail,Music
+pavel.jarrow371@example.com,(602) 555-0173,$75k to $150k,Rent,Y,35 to 54,Owner or director,50 to 500 people,Finance,Dining out
+dario.calder505@example.com,(312) 555-0170,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Health,Music
+rosa.ellwood939@example.com,(312) 555-0171,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Finance,Music
+nico.abbot594@example.com,(602) 555-0152,$75k to $150k,Rent,N,55 or over,Manager,Under 50 people,Technology,Sport
+yara.selby853@example.com,(415) 555-0184,$75k to $150k,Own,N,18 to 34,Manager,Under 50 people,Construction,Family days out
+ines.dunmore695@example.com,(415) 555-0186,Over $150k,Own,N,18 to 34,Manager,Over 500 people,Technology,Music
+wren.garside1012@example.com,(415) 555-0102,Over $150k,Own,N,35 to 54,Staff,Under 50 people,Finance,Dining out
+ada.marsh21@example.com,(312) 555-0151,$75k to $150k,Rent,N,18 to 34,Staff,50 to 500 people,Construction,Travel
+rosa.jarrow677@example.com,(602) 555-0141,Over $150k,Own,N,18 to 34,Manager,Under 50 people,Health,Music
+quinn.rook1208@example.com,(415) 555-0146,Over $150k,Rent,Y,35 to 54,Owner or director,Under 50 people,Technology,Family days out
+rosa.selby844@example.com,(602) 555-0177,Under $75k,Rent,Y,18 to 34,Manager,50 to 500 people,Health,Music
+hugo.holt1303@example.com,(312) 555-0115,Under $75k,Own,N,18 to 34,Owner or director,Over 500 people,Retail,Sport
+ada.garside1480@example.com,(312) 555-0123,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Retail,Travel
+hugo.garside657@example.com,(415) 555-0123,$75k to $150k,Own,Y,55 or over,Staff,Under 50 people,Health,Family days out
+ada.birch1375@example.com,(602) 555-0196,Over $150k,Rent,Y,35 to 54,Owner or director,Under 50 people,Retail,Family days out
+sami.jarrow590@example.com,(415) 555-0110,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Health,Travel
+nico.farrow55@example.com,(415) 555-0165,Over $150k,Rent,N,18 to 34,Owner or director,50 to 500 people,Retail,Sport
+jonas.kestle284@example.com,(415) 555-0147,Under $75k,Own,Y,55 or over,Staff,Over 500 people,Construction,Sport
+finn.ingram108@example.com,(602) 555-0117,Over $150k,Rent,N,35 to 54,Manager,Over 500 people,Health,Travel
+ben.garside571@example.com,(312) 555-0104,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+viktor.birch968@example.com,(415) 555-0128,Over $150k,Rent,N,18 to 34,Not working,,,Sport
+ada.selby579@example.com,(312) 555-0156,Under $75k,Own,Y,55 or over,Staff,Under 50 people,Retail,Family days out
+tess.farrow1105@example.com,(415) 555-0121,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Construction,Family days out
+quinn.yardley128@example.com,(312) 555-0102,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Retail,Sport
+yara.oakes1041@example.com,(415) 555-0112,Under $75k,Rent,Y,35 to 54,Owner or director,Under 50 people,Finance,Music
+nico.birch211@example.com,(602) 555-0161,Under $75k,Rent,N,35 to 54,Not working,,,Sport
+viktor.jarrow583@example.com,(415) 555-0172,Under $75k,Rent,Y,35 to 54,Manager,Under 50 people,Construction,Family days out
+kira.lorne12@example.com,(312) 555-0176,Over $150k,Own,N,55 or over,Manager,50 to 500 people,Technology,Travel
+quinn.garside184@example.com,(602) 555-0193,$75k to $150k,Rent,N,35 to 54,Staff,Under 50 people,Technology,Sport
+ines.usher402@example.com,(312) 555-0156,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+cleo.dunmore96@example.com,(312) 555-0134,$75k to $150k,Rent,N,55 or over,Not working,,,Sport
+quinn.holt1205@example.com,(312) 555-0169,Over $150k,Own,Y,35 to 54,Owner or director,Under 50 people,Technology,Dining out
+wren.penrose1224@example.com,(415) 555-0198,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Music
+cleo.quill492@example.com,(602) 555-0181,Under $75k,Own,Y,55 or over,Staff,Over 500 people,Finance,Dining out
+zane.usher1358@example.com,(602) 555-0121,Under $75k,Own,N,18 to 34,Staff,50 to 500 people,Technology,Sport
+mina.vance969@example.com,(312) 555-0111,$75k to $150k,Rent,N,35 to 54,Owner or director,Under 50 people,Finance,Sport
+greta.norwood250@example.com,(312) 555-0143,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Sport
+zane.penrose763@example.com,(312) 555-0139,$75k to $150k,Rent,N,35 to 54,Owner or director,50 to 500 people,Construction,Music
+kira.jarrow289@example.com,(312) 555-0133,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Health,Family days out
+dario.abbot584@example.com,(312) 555-0173,Over $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Dining out
+ada.calder995@example.com,(602) 555-0150,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Construction,Sport
+ben.yardley521@example.com,(312) 555-0109,Under $75k,Rent,N,35 to 54,Staff,Over 500 people,Retail,Dining out
+yara.holt774@example.com,(312) 555-0122,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Sport
+elif.marsh1168@example.com,(415) 555-0138,Under $75k,Own,Y,18 to 34,Owner or director,50 to 500 people,Retail,Dining out
+ben.thorne77@example.com,(415) 555-0101,$75k to $150k,Own,Y,18 to 34,Not working,,,Family days out
+hugo.farrow1202@example.com,(415) 555-0117,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Family days out
+tess.garside259@example.com,(312) 555-0180,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Finance,Travel
+viktor.birch1371@example.com,(602) 555-0106,Under $75k,Rent,Y,35 to 54,Owner or director,50 to 500 people,Retail,Music
+yara.oakes1245@example.com,(415) 555-0113,Under $75k,Rent,Y,18 to 34,Manager,Under 50 people,Health,Music
+wren.usher499@example.com,(312) 555-0141,Over $150k,Rent,Y,55 or over,Staff,50 to 500 people,Technology,Travel
+elif.ingram1342@example.com,(602) 555-0118,Under $75k,Own,N,18 to 34,Staff,Under 50 people,Technology,Music
+tess.norwood1098@example.com,(415) 555-0111,$75k to $150k,Own,N,35 to 54,Manager,Over 500 people,Retail,Sport
+jonas.selby1096@example.com,(415) 555-0131,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Sport
+uma.penrose581@example.com,(312) 555-0133,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Sport
+hugo.rook516@example.com,(415) 555-0183,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+kira.penrose1004@example.com,(312) 555-0101,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Health,Sport
+wren.thorne17@example.com,(415) 555-0191,Over $150k,Rent,Y,35 to 54,Staff,Under 50 people,Retail,Travel
+pavel.rook306@example.com,(602) 555-0131,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Health,Travel
+tess.selby129@example.com,(312) 555-0126,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Dining out
+yara.thorne938@example.com,(602) 555-0166,$75k to $150k,Own,N,35 to 54,Not working,,,Family days out
+sami.quill365@example.com,(415) 555-0111,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Dining out
+dario.marsh1138@example.com,(602) 555-0132,Under $75k,Rent,Y,18 to 34,Staff,50 to 500 people,Health,Sport
+ben.usher252@example.com,(415) 555-0163,Over $150k,Rent,Y,18 to 34,Manager,50 to 500 people,Health,Dining out
+dario.holt111@example.com,(602) 555-0151,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Technology,Sport
+tess.garside24@example.com,(312) 555-0161,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Retail,Family days out
+hugo.birch1499@example.com,(602) 555-0171,$75k to $150k,Own,N,35 to 54,Not working,,,Music
+quinn.farrow1057@example.com,(415) 555-0170,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Sport
+quinn.holt664@example.com,(312) 555-0120,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Music
+cleo.rook963@example.com,(602) 555-0152,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Health,Sport
+ben.penrose1007@example.com,(602) 555-0148,Under $75k,Own,N,18 to 34,Not working,,,Travel
+ines.selby649@example.com,(415) 555-0163,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Health,Sport
+ines.vance867@example.com,(415) 555-0144,Under $75k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Dining out
+sami.calder494@example.com,(312) 555-0142,Under $75k,Rent,N,35 to 54,Not working,,,Family days out
+wren.birch760@example.com,(415) 555-0119,Over $150k,Own,N,55 or over,Not working,,,Travel
+orla.usher367@example.com,(415) 555-0163,$75k to $150k,Rent,N,35 to 54,Owner or director,50 to 500 people,Retail,Music
+uma.vance192@example.com,(312) 555-0160,$75k to $150k,Rent,Y,35 to 54,Not working,,,Sport
+cleo.jarrow1414@example.com,(312) 555-0181,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Health,Family days out
+uma.calder217@example.com,(602) 555-0175,Over $150k,Rent,N,55 or over,Staff,Under 50 people,Construction,Family days out
+kira.penrose524@example.com,(312) 555-0160,Under $75k,Own,Y,55 or over,Manager,Over 500 people,Health,Sport
+rosa.vance699@example.com,(602) 555-0176,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Travel
+yara.vance506@example.com,(415) 555-0186,$75k to $150k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Travel
+tess.holt510@example.com,(312) 555-0128,Under $75k,Rent,Y,55 or over,Not working,,,Music
+yara.jarrow1253@example.com,(415) 555-0147,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Construction,Family days out
+yara.usher231@example.com,(312) 555-0123,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+mina.calder868@example.com,(602) 555-0121,Under $75k,Own,N,55 or over,Not working,,,Family days out
+ada.selby645@example.com,(602) 555-0162,Over $150k,Own,N,18 to 34,Manager,50 to 500 people,Technology,Family days out
+viktor.thorne1305@example.com,(312) 555-0180,Under $75k,Rent,Y,35 to 54,Manager,Over 500 people,Finance,Family days out
+kira.rook107@example.com,(602) 555-0191,$75k to $150k,Rent,N,35 to 54,Not working,,,Music
+ines.jarrow854@example.com,(415) 555-0113,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+greta.wilder508@example.com,(602) 555-0182,Under $75k,Own,N,18 to 34,Not working,,,Sport
+mina.abbot954@example.com,(602) 555-0197,$75k to $150k,Own,Y,55 or over,Owner or director,50 to 500 people,Retail,Dining out
+kira.rook1491@example.com,(602) 555-0130,Under $75k,Rent,N,35 to 54,Manager,Over 500 people,Construction,Travel
+mina.wilder1377@example.com,(415) 555-0142,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+uma.penrose1486@example.com,(415) 555-0109,Under $75k,Rent,Y,18 to 34,Staff,50 to 500 people,Retail,Travel
+quinn.birch127@example.com,(602) 555-0120,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Health,Sport
+ines.kestle750@example.com,(312) 555-0174,Under $75k,Rent,N,55 or over,Manager,Under 50 people,Retail,Travel
+pavel.quill26@example.com,(415) 555-0122,$75k to $150k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Family days out
+viktor.rook304@example.com,(602) 555-0136,$75k to $150k,Rent,N,55 or over,Manager,Under 50 people,Retail,Travel
+dario.ellwood746@example.com,(312) 555-0135,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Sport
+greta.oakes1443@example.com,(602) 555-0160,$75k to $150k,Own,Y,55 or over,Not working,,,Sport
+wren.selby438@example.com,(415) 555-0121,Under $75k,Rent,N,55 or over,Not working,,,Dining out
+greta.ellwood541@example.com,(415) 555-0163,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Finance,Music
+orla.abbot1409@example.com,(312) 555-0113,Under $75k,Own,Y,35 to 54,Manager,50 to 500 people,Construction,Travel
+leo.yardley301@example.com,(415) 555-0135,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Music
+finn.thorne770@example.com,(415) 555-0177,Over $150k,Own,Y,55 or over,Not working,,,Family days out
+zane.kestle30@example.com,(312) 555-0141,Over $150k,Own,Y,18 to 34,Manager,Over 500 people,Health,Travel
+sami.thorne846@example.com,(312) 555-0166,Under $75k,Own,N,18 to 34,Not working,,,Family days out
+leo.oakes1249@example.com,(312) 555-0156,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Travel
+nico.ellwood1077@example.com,(415) 555-0171,Under $75k,Rent,N,55 or over,Staff,Over 500 people,Finance,Music
+greta.yardley1023@example.com,(602) 555-0161,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Dining out
+orla.jarrow618@example.com,(602) 555-0198,Over $150k,Own,N,55 or over,Staff,Over 500 people,Health,Travel
+elif.kestle1164@example.com,(415) 555-0189,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Retail,Dining out
+kira.calder320@example.com,(602) 555-0128,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Retail,Travel
+jonas.norwood646@example.com,(312) 555-0157,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Sport
+dario.wilder926@example.com,(415) 555-0130,Over $150k,Own,N,35 to 54,Manager,Under 50 people,Retail,Music
+zane.wilder1417@example.com,(415) 555-0164,Under $75k,Rent,Y,35 to 54,Staff,Under 50 people,Health,Sport
+rosa.rook65@example.com,(312) 555-0175,$75k to $150k,Rent,Y,18 to 34,Not working,,,Music
+mina.calder993@example.com,(312) 555-0126,Under $75k,Rent,Y,18 to 34,Owner or director,50 to 500 people,Retail,Sport
+leo.oakes800@example.com,(312) 555-0147,Under $75k,Rent,Y,55 or over,Owner or director,Under 50 people,Retail,Travel
+greta.thorne32@example.com,(602) 555-0102,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Dining out
+tess.rook216@example.com,(312) 555-0175,$75k to $150k,Own,Y,55 or over,Manager,50 to 500 people,Technology,Family days out
+greta.farrow916@example.com,(602) 555-0166,Over $150k,Rent,Y,55 or over,Staff,50 to 500 people,Technology,Dining out
+elif.vance919@example.com,(602) 555-0108,$75k to $150k,Rent,N,18 to 34,Manager,50 to 500 people,Retail,Family days out
+kira.garside172@example.com,(602) 555-0114,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Sport
+sami.vance793@example.com,(602) 555-0176,Over $150k,Own,Y,55 or over,Manager,Over 500 people,Technology,Family days out
+sami.birch1359@example.com,(312) 555-0114,$75k to $150k,Rent,Y,35 to 54,Staff,Under 50 people,Retail,Sport
+wren.birch716@example.com,(312) 555-0119,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Finance,Travel
+zane.thorne1156@example.com,(415) 555-0105,Under $75k,Rent,N,55 or over,Not working,,,Travel
+zane.norwood174@example.com,(312) 555-0149,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Dining out
+uma.quill947@example.com,(415) 555-0112,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Music
+tess.thorne1054@example.com,(312) 555-0134,Under $75k,Rent,N,18 to 34,Owner or director,Under 50 people,Construction,Family days out
+orla.calder219@example.com,(415) 555-0175,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+cleo.birch1354@example.com,(312) 555-0108,Over $150k,Own,N,55 or over,Staff,Under 50 people,Construction,Family days out
+quinn.ingram838@example.com,(415) 555-0131,$75k to $150k,Rent,Y,18 to 34,Manager,Under 50 people,Finance,Family days out
+quinn.ingram387@example.com,(312) 555-0184,Under $75k,Rent,Y,18 to 34,Not working,,,Dining out
+nico.lorne1153@example.com,(602) 555-0106,Over $150k,Own,N,35 to 54,Owner or director,Over 500 people,Finance,Dining out
+ines.farrow195@example.com,(415) 555-0199,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Technology,Music
+elif.lorne804@example.com,(602) 555-0116,Under $75k,Own,Y,18 to 34,Not working,,,Music
+sami.marsh1213@example.com,(312) 555-0133,Under $75k,Own,N,55 or over,Staff,Under 50 people,Health,Travel
+dario.usher300@example.com,(312) 555-0109,$75k to $150k,Own,N,55 or over,Manager,50 to 500 people,Health,Family days out
+sami.rook863@example.com,(602) 555-0109,Under $75k,Own,N,35 to 54,Staff,Under 50 people,Health,Sport
+kira.garside1343@example.com,(415) 555-0183,$75k to $150k,Rent,N,55 or over,Not working,,,Music
+hugo.vance1326@example.com,(312) 555-0196,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Dining out
+sami.lorne535@example.com,(415) 555-0112,Under $75k,Rent,Y,55 or over,Not working,,,Sport
+uma.kestle946@example.com,(602) 555-0178,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Technology,Travel
+cleo.rook870@example.com,(602) 555-0115,$75k to $150k,Rent,Y,18 to 34,Not working,,,Sport
+finn.thorne1046@example.com,(312) 555-0158,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Sport
+tess.dunmore663@example.com,(415) 555-0173,Over $150k,Own,Y,55 or over,Staff,Over 500 people,Health,Music
+jonas.ellwood1258@example.com,(312) 555-0151,$75k to $150k,Rent,N,55 or over,Manager,Over 500 people,Construction,Travel
+greta.usher487@example.com,(415) 555-0171,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Family days out
+greta.dunmore935@example.com,(602) 555-0179,Under $75k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Music
+rosa.farrow542@example.com,(602) 555-0146,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Sport
+elif.oakes975@example.com,(312) 555-0124,$75k to $150k,Rent,N,55 or over,Staff,Over 500 people,Health,Dining out
+finn.abbot471@example.com,(312) 555-0141,$75k to $150k,Rent,N,35 to 54,Staff,50 to 500 people,Technology,Sport
+ada.vance1167@example.com,(312) 555-0132,Over $150k,Own,N,55 or over,Owner or director,Under 50 people,Construction,Sport
+leo.holt1075@example.com,(602) 555-0153,$75k to $150k,Own,N,35 to 54,Manager,50 to 500 people,Construction,Sport
+quinn.selby691@example.com,(602) 555-0162,Under $75k,Rent,Y,18 to 34,Not working,,,Sport
+orla.garside890@example.com,(312) 555-0157,Under $75k,Own,N,55 or over,Owner or director,50 to 500 people,Technology,Family days out
+mina.dunmore3@example.com,(415) 555-0139,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Construction,Dining out
+mina.penrose1217@example.com,(602) 555-0188,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+uma.penrose1170@example.com,(312) 555-0124,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Dining out
+cleo.dunmore43@example.com,(415) 555-0199,Under $75k,Own,Y,18 to 34,Staff,Under 50 people,Construction,Dining out
+ines.vance1469@example.com,(602) 555-0194,$75k to $150k,Own,N,55 or over,Staff,Under 50 people,Retail,Music
+jonas.birch1339@example.com,(312) 555-0126,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Technology,Sport
+orla.dunmore386@example.com,(415) 555-0114,Under $75k,Rent,N,18 to 34,Manager,50 to 500 people,Construction,Music
+kira.calder1328@example.com,(602) 555-0121,$75k to $150k,Rent,Y,35 to 54,Not working,,,Family days out
+dario.lorne745@example.com,(415) 555-0109,Under $75k,Rent,N,35 to 54,Manager,Under 50 people,Health,Sport
+uma.lorne130@example.com,(312) 555-0121,Under $75k,Rent,Y,55 or over,Staff,Over 500 people,Health,Family days out
+mina.abbot970@example.com,(415) 555-0112,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Retail,Sport
+zane.kestle175@example.com,(602) 555-0140,Over $150k,Own,N,18 to 34,Owner or director,50 to 500 people,Health,Music
+finn.holt1032@example.com,(415) 555-0125,Under $75k,Own,N,18 to 34,Not working,,,Sport
+sami.wilder1429@example.com,(602) 555-0131,Over $150k,Own,Y,55 or over,Owner or director,50 to 500 people,Health,Dining out
+ines.rook1013@example.com,(602) 555-0196,Under $75k,Rent,N,18 to 34,Manager,Over 500 people,Retail,Sport
+leo.usher460@example.com,(602) 555-0190,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Technology,Music
+viktor.rook244@example.com,(312) 555-0166,Under $75k,Rent,Y,18 to 34,Staff,Under 50 people,Health,Music
+nico.selby1150@example.com,(312) 555-0110,$75k to $150k,Own,Y,35 to 54,Manager,Over 500 people,Finance,Music
+sami.farrow561@example.com,(415) 555-0198,Over $150k,Rent,N,35 to 54,Manager,Under 50 people,Finance,Sport
+uma.selby205@example.com,(312) 555-0180,Under $75k,Rent,Y,35 to 54,Staff,Over 500 people,Technology,Sport
+pavel.thorne14@example.com,(415) 555-0185,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Technology,Music
+quinn.thorne20@example.com,(312) 555-0180,$75k to $150k,Rent,N,55 or over,Manager,Over 500 people,Technology,Music
+uma.thorne326@example.com,(602) 555-0108,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Travel
+greta.quill598@example.com,(602) 555-0167,Under $75k,Rent,N,55 or over,Manager,50 to 500 people,Finance,Music
+kira.vance784@example.com,(602) 555-0123,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Construction,Music
+orla.usher713@example.com,(312) 555-0114,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Travel
+rosa.holt1327@example.com,(312) 555-0181,Over $150k,Rent,Y,18 to 34,Manager,50 to 500 people,Construction,Sport
+ines.kestle467@example.com,(602) 555-0124,$75k to $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Retail,Travel
+quinn.marsh619@example.com,(602) 555-0109,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Sport
+elif.selby1056@example.com,(312) 555-0181,Under $75k,Own,Y,35 to 54,Staff,50 to 500 people,Retail,Family days out
+uma.thorne434@example.com,(415) 555-0138,$75k to $150k,Own,N,18 to 34,Owner or director,Under 50 people,Retail,Dining out
+uma.birch883@example.com,(312) 555-0146,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Health,Family days out
+mina.oakes1474@example.com,(415) 555-0163,$75k to $150k,Own,N,35 to 54,Manager,50 to 500 people,Health,Dining out
+pavel.dunmore1401@example.com,(602) 555-0112,Under $75k,Own,Y,18 to 34,Owner or director,Under 50 people,Finance,Sport
+nico.birch820@example.com,(602) 555-0168,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Health,Music
+kira.rook1293@example.com,(312) 555-0196,Under $75k,Rent,N,18 to 34,Manager,Over 500 people,Finance,Music
+greta.penrose1071@example.com,(312) 555-0115,Over $150k,Rent,N,55 or over,Staff,Over 500 people,Health,Sport
+pavel.oakes1191@example.com,(602) 555-0137,Under $75k,Own,N,18 to 34,Not working,,,Family days out
+zane.ingram1268@example.com,(312) 555-0131,Over $150k,Rent,Y,18 to 34,Staff,50 to 500 people,Health,Family days out
+nico.abbot1348@example.com,(415) 555-0158,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Family days out
+orla.farrow635@example.com,(415) 555-0135,Over $150k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Music
+elif.farrow1291@example.com,(415) 555-0137,Over $150k,Rent,Y,35 to 54,Owner or director,Under 50 people,Technology,Dining out
+ines.jarrow335@example.com,(415) 555-0123,Over $150k,Own,N,35 to 54,Staff,Over 500 people,Retail,Travel
+pavel.ellwood31@example.com,(312) 555-0125,$75k to $150k,Own,N,18 to 34,Manager,50 to 500 people,Finance,Sport
+ada.usher941@example.com,(602) 555-0193,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Health,Music
+uma.quill358@example.com,(312) 555-0154,$75k to $150k,Own,N,55 or over,Not working,,,Dining out
+tess.lorne138@example.com,(415) 555-0126,Over $150k,Own,N,55 or over,Not working,,,Sport
+sami.vance1238@example.com,(602) 555-0113,$75k to $150k,Own,N,18 to 34,Staff,Under 50 people,Retail,Music
+hugo.norwood921@example.com,(602) 555-0169,Under $75k,Own,N,55 or over,Staff,Under 50 people,Technology,Music
+leo.marsh178@example.com,(602) 555-0126,Under $75k,Rent,N,35 to 54,Not working,,,Travel
+kira.selby1481@example.com,(415) 555-0125,$75k to $150k,Rent,N,18 to 34,Not working,,,Music
+tess.kestle597@example.com,(602) 555-0103,$75k to $150k,Rent,N,18 to 34,Manager,Over 500 people,Construction,Family days out
+ines.ingram557@example.com,(602) 555-0173,Under $75k,Rent,N,18 to 34,Staff,Over 500 people,Retail,Travel
+orla.jarrow1370@example.com,(415) 555-0170,Under $75k,Rent,N,18 to 34,Not working,,,Travel
+ines.calder91@example.com,(602) 555-0141,Under $75k,Own,N,55 or over,Owner or director,Over 500 people,Finance,Sport
+finn.marsh37@example.com,(415) 555-0112,$75k to $150k,Rent,N,35 to 54,Staff,Under 50 people,Retail,Family days out
+dario.wilder779@example.com,(415) 555-0193,Over $150k,Own,Y,35 to 54,Staff,50 to 500 people,Technology,Family days out
+zane.garside901@example.com,(602) 555-0131,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Health,Sport
+tess.norwood1390@example.com,(415) 555-0127,Under $75k,Rent,Y,55 or over,Staff,Under 50 people,Finance,Sport
+wren.usher1299@example.com,(602) 555-0146,$75k to $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Health,Family days out
+sami.kestle665@example.com,(602) 555-0165,Over $150k,Rent,N,35 to 54,Staff,Over 500 people,Technology,Music
+leo.dunmore1428@example.com,(602) 555-0163,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Retail,Travel
+sami.oakes1254@example.com,(415) 555-0114,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Finance,Dining out
+ines.kestle780@example.com,(312) 555-0186,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Health,Dining out
+quinn.oakes1416@example.com,(312) 555-0121,$75k to $150k,Rent,N,18 to 34,Staff,Under 50 people,Health,Dining out
+ben.holt588@example.com,(312) 555-0173,Over $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Construction,Family days out
+nico.ingram913@example.com,(312) 555-0150,Over $150k,Own,Y,18 to 34,Staff,Under 50 people,Technology,Family days out
+jonas.rook650@example.com,(415) 555-0156,Over $150k,Rent,N,18 to 34,Owner or director,Over 500 people,Finance,Travel
+yara.lorne1405@example.com,(312) 555-0133,Over $150k,Rent,Y,55 or over,Staff,50 to 500 people,Technology,Family days out
+quinn.lorne807@example.com,(415) 555-0144,Over $150k,Rent,Y,18 to 34,Staff,Over 500 people,Retail,Music
+greta.wilder966@example.com,(312) 555-0106,Over $150k,Own,Y,35 to 54,Not working,,,Family days out
+dario.birch346@example.com,(312) 555-0115,$75k to $150k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Travel
+dario.norwood1135@example.com,(415) 555-0111,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Retail,Music
+yara.calder209@example.com,(602) 555-0199,$75k to $150k,Own,N,55 or over,Not working,,,Travel
+sami.calder1176@example.com,(602) 555-0146,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Retail,Family days out
+quinn.lorne718@example.com,(415) 555-0191,Over $150k,Rent,Y,55 or over,Owner or director,50 to 500 people,Technology,Dining out
+cleo.farrow76@example.com,(312) 555-0185,$75k to $150k,Rent,Y,35 to 54,Staff,50 to 500 people,Technology,Family days out
+sami.lorne147@example.com,(415) 555-0193,$75k to $150k,Own,Y,35 to 54,Staff,Under 50 people,Retail,Family days out
+ines.farrow1178@example.com,(312) 555-0115,Under $75k,Rent,N,55 or over,Not working,,,Travel
+orla.thorne1441@example.com,(415) 555-0100,Over $150k,Rent,N,35 to 54,Staff,Under 50 people,Construction,Family days out
+ines.jarrow255@example.com,(602) 555-0120,Under $75k,Own,N,18 to 34,Manager,Over 500 people,Technology,Dining out
+hugo.selby159@example.com,(602) 555-0156,Under $75k,Rent,N,18 to 34,Staff,Under 50 people,Technology,Music
+ada.vance985@example.com,(602) 555-0105,$75k to $150k,Own,Y,55 or over,Manager,Under 50 people,Technology,Dining out
+dario.calder342@example.com,(602) 555-0137,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Travel
+viktor.quill1241@example.com,(312) 555-0102,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Finance,Sport
+tess.thorne841@example.com,(312) 555-0135,Under $75k,Rent,N,18 to 34,Staff,50 to 500 people,Construction,Music
+finn.selby940@example.com,(312) 555-0171,Under $75k,Own,N,35 to 54,Staff,Over 500 people,Technology,Sport
+finn.penrose756@example.com,(312) 555-0163,Under $75k,Own,Y,18 to 34,Staff,Over 500 people,Construction,Music
+greta.yardley234@example.com,(312) 555-0129,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Technology,Dining out
+sami.norwood1129@example.com,(312) 555-0168,Over $150k,Rent,Y,18 to 34,Owner or director,Over 500 people,Health,Sport
+elif.norwood1300@example.com,(312) 555-0116,Over $150k,Rent,Y,55 or over,Staff,Under 50 people,Health,Family days out
+ben.usher185@example.com,(312) 555-0123,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Technology,Sport
+yara.farrow190@example.com,(312) 555-0128,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Dining out
+greta.ingram1431@example.com,(312) 555-0177,$75k to $150k,Own,N,35 to 54,Staff,50 to 500 people,Construction,Music
+greta.ellwood116@example.com,(312) 555-0182,Over $150k,Own,N,35 to 54,Manager,50 to 500 people,Finance,Family days out
+ben.vance1019@example.com,(602) 555-0153,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Finance,Dining out
+dario.kestle352@example.com,(312) 555-0165,$75k to $150k,Rent,N,18 to 34,Manager,Under 50 people,Health,Travel
+greta.farrow1201@example.com,(312) 555-0162,$75k to $150k,Rent,N,18 to 34,Manager,Under 50 people,Technology,Sport
+wren.vance1265@example.com,(415) 555-0197,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Construction,Music
+nico.abbot778@example.com,(602) 555-0157,Over $150k,Rent,N,18 to 34,Not working,,,Travel
+yara.holt729@example.com,(415) 555-0144,Over $150k,Rent,N,18 to 34,Not working,,,Music
+dario.ellwood60@example.com,(602) 555-0132,Over $150k,Rent,Y,55 or over,Staff,50 to 500 people,Retail,Family days out
+viktor.holt161@example.com,(312) 555-0113,Over $150k,Own,Y,35 to 54,Not working,,,Music
+greta.yardley984@example.com,(415) 555-0157,Over $150k,Rent,Y,55 or over,Manager,50 to 500 people,Health,Music
+orla.farrow268@example.com,(415) 555-0182,Under $75k,Own,Y,35 to 54,Not working,,,Sport
+jonas.penrose595@example.com,(415) 555-0166,Under $75k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Music
+hugo.penrose1312@example.com,(415) 555-0127,$75k to $150k,Rent,Y,18 to 34,Staff,Under 50 people,Retail,Sport
+orla.farrow565@example.com,(415) 555-0190,Under $75k,Rent,Y,35 to 54,Owner or director,50 to 500 people,Construction,Travel
+greta.rook468@example.com,(415) 555-0138,$75k to $150k,Rent,Y,55 or over,Staff,Over 500 people,Health,Family days out
+sami.lorne812@example.com,(602) 555-0160,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+mina.calder7@example.com,(415) 555-0140,Over $150k,Own,Y,35 to 54,Owner or director,Over 500 people,Technology,Dining out
+pavel.lorne845@example.com,(312) 555-0184,Over $150k,Own,N,55 or over,Staff,Over 500 people,Health,Sport
+quinn.norwood814@example.com,(312) 555-0135,Under $75k,Rent,Y,18 to 34,Staff,Under 50 people,Finance,Music
+viktor.garside1410@example.com,(415) 555-0166,$75k to $150k,Rent,N,35 to 54,Staff,Under 50 people,Construction,Family days out
+wren.kestle1125@example.com,(312) 555-0158,$75k to $150k,Rent,N,18 to 34,Staff,Over 500 people,Technology,Family days out
+elif.yardley1169@example.com,(415) 555-0165,$75k to $150k,Own,N,18 to 34,Staff,Over 500 people,Retail,Family days out
+cleo.marsh1388@example.com,(312) 555-0186,$75k to $150k,Own,N,35 to 54,Staff,Over 500 people,Finance,Family days out
+elif.vance1309@example.com,(602) 555-0103,$75k to $150k,Own,N,55 or over,Staff,Over 500 people,Technology,Family days out
+yara.norwood472@example.com,(312) 555-0115,$75k to $150k,Rent,Y,35 to 54,Staff,Over 500 people,Finance,Family days out
+ada.kestle1182@example.com,(602) 555-0145,Over $150k,Rent,Y,35 to 54,Staff,Over 500 people,Retail,Family days out
+nico.quill258@example.com,(602) 555-0189,Over $150k,Rent,Y,18 to 34,Staff,Over 500 people,Health,Sport
+nico.vance782@example.com,(415) 555-0194,$75k to $150k,Own,Y,35 to 54,Staff,50 to 500 people,Health,Travel
+quinn.wilder1103@example.com,(602) 555-0139,$75k to $150k,Rent,N,35 to 54,Staff,Over 500 people,Finance,Music
+leo.thorne1143@example.com,(312) 555-0105,Under $75k,Rent,N,35 to 54,Not working,,,Dining out
+viktor.wilder1436@example.com,(602) 555-0183,Under $75k,Own,Y,35 to 54,Staff,Over 500 people,Construction,Family days out
+pavel.selby822@example.com,(602) 555-0133,Under $75k,Own,N,35 to 54,Not working,,,Travel
+pavel.quill440@example.com,(602) 555-0128,$75k to $150k,Rent,N,18 to 34,Not working,,,Travel
+rosa.marsh1344@example.com,(602) 555-0185,$75k to $150k,Own,N,55 or over,Not working,,,Sport
+dario.vance1173@example.com,(602) 555-0132,Under $75k,Rent,N,35 to 54,Staff,50 to 500 people,Retail,Music
+kira.ingram855@example.com,(312) 555-0126,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Technology,Family days out
+uma.holt544@example.com,(312) 555-0113,Under $75k,Own,N,35 to 54,Not working,,,Sport
+sami.marsh723@example.com,(415) 555-0176,Over $150k,Own,N,55 or over,Owner or director,Over 500 people,Construction,Dining out
+rosa.kestle1089@example.com,(312) 555-0148,Under $75k,Rent,N,18 to 34,Not working,,,Family days out
+uma.marsh875@example.com,(312) 555-0138,Over $150k,Own,Y,35 to 54,Staff,Under 50 people,Technology,Travel
+nico.thorne775@example.com,(415) 555-0191,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Finance,Family days out
+zane.thorne1195@example.com,(312) 555-0197,$75k to $150k,Own,Y,35 to 54,Not working,,,Sport
+leo.quill1425@example.com,(312) 555-0178,Over $150k,Rent,Y,35 to 54,Not working,,,Music
+mina.penrose1211@example.com,(602) 555-0179,$75k to $150k,Own,Y,35 to 54,Not working,,,Family days out
+viktor.holt1324@example.com,(415) 555-0126,Over $150k,Own,Y,35 to 54,Not working,,,Family days out
+ada.ingram1095@example.com,(602) 555-0140,Over $150k,Own,N,55 or over,Not working,,,Sport
+mina.usher500@example.com,(312) 555-0174,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Retail,Family days out
+pavel.penrose1149@example.com,(312) 555-0149,$75k to $150k,Own,Y,18 to 34,Staff,50 to 500 people,Health,Travel
+quinn.calder232@example.com,(415) 555-0124,$75k to $150k,Own,N,55 or over,Staff,Over 500 people,Technology,Dining out
+tess.birch554@example.com,(415) 555-0119,Under $75k,Own,Y,55 or over,Staff,50 to 500 people,Health,Family days out
+ben.oakes52@example.com,(415) 555-0188,Over $150k,Rent,Y,35 to 54,Manager,50 to 500 people,Construction,Dining out
+ben.holt850@example.com,(602) 555-0176,Under $75k,Own,N,18 to 34,Not working,,,Dining out
+dario.penrose971@example.com,(602) 555-0101,Under $75k,Own,N,55 or over,Staff,Over 500 people,Finance,Sport
+ada.wilder660@example.com,(602) 555-0173,$75k to $150k,Own,Y,18 to 34,Manager,Under 50 people,Construction,Family days out
+jonas.abbot72@example.com,(415) 555-0137,$75k to $150k,Rent,Y,35 to 54,Not working,,,Music
+quinn.usher1244@example.com,(415) 555-0127,Under $75k,Own,Y,35 to 54,Owner or director,Over 500 people,Construction,Family days out
+greta.dunmore553@example.com,(602) 555-0194,$75k to $150k,Own,N,18 to 34,Not working,,,Sport
+pavel.abbot813@example.com,(602) 555-0196,$75k to $150k,Rent,Y,18 to 34,Not working,,,Music
+ben.garside862@example.com,(415) 555-0153,$75k to $150k,Own,Y,18 to 34,Staff,Over 500 people,Construction,Dining out
+mina.wilder962@example.com,(415) 555-0188,Under $75k,Rent,N,35 to 54,Owner or director,Over 500 people,Technology,Music
+viktor.farrow162@example.com,(312) 555-0160,Under $75k,Rent,N,55 or over,Owner or director,Under 50 people,Construction,Sport
+zane.oakes303@example.com,(312) 555-0172,Over $150k,Own,Y,35 to 54,Manager,Over 500 people,Construction,Family days out
+uma.yardley1235@example.com,(602) 555-0152,$75k to $150k,Rent,N,35 to 54,Not working,,,Sport
+nico.vance806@example.com,(602) 555-0142,$75k to $150k,Own,N,35 to 54,Staff,Under 50 people,Technology,Travel
+elif.birch658@example.com,(602) 555-0118,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Technology,Family days out
+uma.lorne620@example.com,(602) 555-0117,Over $150k,Own,N,35 to 54,Staff,50 to 500 people,Retail,Sport
+mina.kestle792@example.com,(312) 555-0106,Under $75k,Own,Y,18 to 34,Owner or director,Under 50 people,Construction,Family days out
+leo.wilder686@example.com,(312) 555-0107,Under $75k,Rent,Y,18 to 34,Owner or director,Under 50 people,Retail,Dining out
+rosa.calder66@example.com,(602) 555-0119,Over $150k,Own,Y,35 to 54,Manager,50 to 500 people,Retail,Dining out
+finn.ellwood1021@example.com,(312) 555-0117,Under $75k,Own,Y,18 to 34,Staff,50 to 500 people,Retail,Family days out
+jonas.oakes1228@example.com,(602) 555-0126,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Finance,Sport
+viktor.norwood1452@example.com,(602) 555-0155,Under $75k,Own,N,35 to 54,Not working,,,Family days out
+ada.wilder1031@example.com,(602) 555-0167,Over $150k,Rent,Y,18 to 34,Owner or director,50 to 500 people,Retail,Sport
+greta.dunmore407@example.com,(602) 555-0193,Over $150k,Own,Y,35 to 54,Staff,Over 500 people,Technology,Dining out
+hugo.penrose1014@example.com,(312) 555-0168,Under $75k,Rent,N,55 or over,Staff,50 to 500 people,Technology,Travel
+uma.garside788@example.com,(415) 555-0172,Over $150k,Own,N,55 or over,Owner or director,Under 50 people,Technology,Music
+uma.selby473@example.com,(415) 555-0180,Under $75k,Own,N,55 or over,Staff,50 to 500 people,Construction,Music
+ben.calder661@example.com,(602) 555-0193,$75k to $150k,Own,N,18 to 34,Staff,50 to 500 people,Retail,Dining out
+greta.thorne269@example.com,(312) 555-0113,Over $150k,Rent,N,55 or over,Staff,Under 50 people,Retail,Dining out
+zane.oakes218@example.com,(312) 555-0108,Under $75k,Own,N,35 to 54,Owner or director,Under 50 people,Retail,Music
+zane.thorne672@example.com,(312) 555-0178,Under $75k,Own,N,18 to 34,Staff,Over 500 people,Finance,Music
+yara.wilder1078@example.com,(602) 555-0118,Under $75k,Own,N,35 to 54,Manager,50 to 500 people,Retail,Travel
+dario.birch630@example.com,(312) 555-0133,Under $75k,Own,Y,35 to 54,Staff,Under 50 people,Finance,Family days out
+rosa.ingram382@example.com,(312) 555-0194,Over $150k,Rent,N,35 to 54,Manager,Under 50 people,Construction,Sport
+sami.garside1337@example.com,(602) 555-0155,Under $75k,Own,N,18 to 34,Staff,50 to 500 people,Technology,Travel
+greta.oakes309@example.com,(312) 555-0176,$75k to $150k,Own,Y,18 to 34,Staff,Under 50 people,Retail,Sport
+pavel.jarrow278@example.com,(312) 555-0192,$75k to $150k,Own,Y,35 to 54,Manager,Under 50 people,Technology,Family days out
+viktor.holt1151@example.com,(415) 555-0190,Under $75k,Own,Y,35 to 54,Owner or director,Under 50 people,Retail,Family days out
+orla.ellwood626@example.com,(602) 555-0189,Under $75k,Rent,N,55 or over,Manager,Over 500 people,Construction,Sport
+kira.kestle1260@example.com,(415) 555-0117,Under $75k,Own,N,18 to 34,Manager,50 to 500 people,Finance,Music
