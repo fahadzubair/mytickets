@@ -1,0 +1,22 @@
+[project]
+name = "standsense"
+version = "0.1.0"
+description = "Helps stadiums and clubs find the right fans for each kind of ticket"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25,<3",
+    "fastapi>=0.170",
+    "itsdangerous>=2.2",
+    "uvicorn>=0.58",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.29", "pytest>=9.2"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
