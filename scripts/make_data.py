@@ -109,6 +109,9 @@ def make_club(club, fans, seed):
     write(DATA / club / "profiles.csv", ["First", "Last", "Email Address", "food_spend_per_game", "company_invoice", "marketing_ok"], profiles)
     write(DATA / club / "signals.csv", ["email", "phone", "household_income", "home", "children_at_home", "age_band", "job_level",
                                         "employer_size", "employer_industry", "top_interest"], signals)
+    # Some addresses are dead, some are traps, and for some no service can say.
+    checks = [[e, s.choices(["valid", "invalid", "catch-all", "spamtrap", "unknown"], [86, 9, 2, 1, 2])[0]] for e in emails]
+    write(DATA / club / "email_checks.csv", ["email", "status"], checks)
     writers = r.sample(emails, len(REPLIES))
     write(DATA / club / "replies.csv", ["email", "message"], list(zip(writers, REPLIES)))
 
