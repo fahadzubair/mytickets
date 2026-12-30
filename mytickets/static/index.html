@@ -2,51 +2,68 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>MyTickets</title>
   <link rel="icon" href="/static/favicon.svg">
+  <link rel="preload" href="/static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
 </head>
 <body>
-  <header>
-    <strong class="brand">MyTickets</strong>
-    <span id="club"></span>
-    <button id="logout" class="plain" hidden>Sign out</button>
-  </header>
-
   <main id="login" hidden>
-    <form id="login-form" class="panel">
-      <h1>Find the right fan for every seat</h1>
-      <label>Club
-        <select name="club">
-          <option value="harbour">Harbour City FC</option>
-          <option value="kestrel">Kestrel Park Stadium</option>
-        </select>
-      </label>
-      <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
-      <button>Sign in</button>
-      <p class="error" role="alert"></p>
-      <p class="quiet">Demo password: demo-only. Every club and fan here is made up.</p>
+    <form id="login-form">
+      <span class="orb big" aria-hidden="true"></span>
+      <h1>Find the right buyer for every seat</h1>
+      <p class="quiet">Sign in to MyTickets</p>
+      <label for="club-choice">Club</label>
+      <select id="club-choice" name="club">
+        <option value="harbour">Harbour City FC</option>
+        <option value="kestrel">Kestrel Park Stadium</option>
+      </select>
+      <label for="password">Password</label>
+      <div class="field">
+        <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="login-error login-help" required>
+        <button type="button" id="peek" class="icon" aria-label="Show password" aria-pressed="false"></button>
+      </div>
+      <p id="login-error" class="error" role="alert"></p>
+      <button class="primary wide">Sign in</button>
+      <p id="login-help" class="quiet">Demo password: demo-only. Every club and person here is made up.</p>
     </form>
   </main>
 
-  <main id="app" hidden>
-    <section class="side" aria-label="Your buyers">
-      <div id="numbers" class="numbers"></div>
-      <h2>Who buys what</h2>
-      <div id="profiles"></div>
-      <details id="files"><summary></summary><ul></ul></details>
-    </section>
-    <section class="chat panel" aria-label="Assistant">
-      <div id="talk" aria-live="polite"></div>
-      <div id="ideas"></div>
-      <form id="ask">
-        <input name="message" aria-label="Your question" placeholder="Ask about your fans or companies" maxlength="500" autocomplete="off" required>
-        <button>Ask</button>
-      </form>
-      <p id="brain" class="quiet"></p>
-    </section>
-  </main>
-  <script src="/static/app.js"></script>
+  <div id="app" hidden>
+    <a class="skip" href="#view">Skip to content</a>
+    <aside>
+      <div class="brand"><span class="orb" aria-hidden="true"></span><div><strong>MyTickets</strong><span id="club"></span></div></div>
+      <nav aria-label="Main"></nav>
+      <button id="logout" class="ghost"></button>
+    </aside>
+    <main id="view" tabindex="-1">
+      <section id="assistant" aria-label="Assistant">
+        <header class="agent">
+          <span class="orb big" id="orb" aria-hidden="true"></span>
+          <div class="pill"><h1>MyTickets</h1><span id="status" role="status"></span></div>
+        </header>
+        <div id="talk"><div class="column" id="thread" aria-live="polite"></div></div>
+        <footer>
+          <div class="column">
+            <div id="ideas" class="chips"></div>
+            <form id="ask">
+              <input name="message" aria-label="Message MyTickets" placeholder="Message MyTickets" maxlength="500" autocomplete="off" required>
+              <button class="icon" aria-label="Send question"></button>
+            </form>
+            <p class="quiet center"><span id="brain"></span> Nothing goes out until you approve it.</p>
+          </div>
+        </footer>
+      </section>
+      <section id="approvals" class="page" aria-labelledby="h-approvals" hidden></section>
+      <section id="leads" class="page" aria-labelledby="h-leads" hidden></section>
+      <section id="replies" class="page" aria-labelledby="h-replies" hidden></section>
+      <section id="insights" class="page" aria-labelledby="h-insights" hidden></section>
+    </main>
+  </div>
+
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

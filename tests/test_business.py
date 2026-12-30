@@ -49,6 +49,14 @@ def test_a_new_question_about_fans_is_not_mistaken_for_companies(box):
     assert agents.answer(ScriptedBrain(), box, "Who buys season tickets?", history)[0].startswith("Season ticket")
 
 
+def test_a_named_list_beats_the_last_topic(box):
+    fans = box.find_leads("premium", 3)["list"]
+    first, _ = agents.answer(ScriptedBrain(), box, "Find 3 companies", [])
+    history = [{"role": "user", "content": "Find 3 companies"}, {"role": "assistant", "content": first}]
+    text, trail = agents.answer(ScriptedBrain(), box, f"Write a message for list {fans}", history)
+    assert f"fans on list {fans}" in text and trail[-1]["did"] == "draft_message"
+
+
 def test_company_picks_beat_random():
     companies, _, _ = business.load(feeds.DATA / "harbour")
     assert profiles.check(companies, "hospitality") > 1.5

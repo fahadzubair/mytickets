@@ -69,7 +69,8 @@ class ScriptedBrain:
         leads = _wants(asked, "find", "lead", "who should", "list of", "top", "best fans")
         earlier = [m["content"] for m in messages[:start] if isinstance(m["content"], str)]
         lists = re.findall(r"\bL\d+\b", question) or ([] if leads else re.findall(r"\bL\d+\b", " ".join(earlier)))
-        about_them = message and not leads and lists and earlier and _wants(earlier[-1], *COMPANIES)  # "Now write to them"
+        named = re.search(r"\bL\d+\b", asked)  # A list named in the question beats anything said earlier
+        about_them = message and not leads and lists and not named and earlier and _wants(earlier[-1], *COMPANIES)  # "Now write to them"
         if _wants(question, *COMPANIES) or about_them:
             product = "hospitality"
         return getattr(self, agent)(asked, results, product, message, leads, lists[-1] if lists else None)
