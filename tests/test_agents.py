@@ -31,12 +31,13 @@ def path(trail):
     return [(t["agent"], t["did"]) for t in trail]
 
 
-def test_one_request_goes_through_all_three_agents(box):
+def test_one_request_goes_through_the_team(box):
     text, trail = agents.answer(ScriptedBrain(), box, "Find 15 fans for premium tickets and write them a message", [])
     assert path(trail) == [("analyst", "hand_off"), ("scout", "find_leads"), ("scout", "hand_off"),
-                           ("writer", "read_replies"), ("writer", "draft_message")]
+                           ("writer", "read_replies"), ("writer", "read_list")] + [("writer", "draft_message")] * 2
     assert "15 fans" in text and "Nothing has been sent" in text
-    assert [c["type"] for c in box.cards] == ["leads", "replies", "draft"]
+    assert [c["type"] for c in box.cards] == ["leads", "replies"] + ["draft"] * 2
+    assert sum(c["recipients"] for c in box.cards[2:]) == 15
 
 
 def test_a_follow_up_uses_the_earlier_list(box):
@@ -44,6 +45,21 @@ def test_a_follow_up_uses_the_earlier_list(box):
     history = [{"role": "user", "content": "Find 7 fans"}, {"role": "assistant", "content": first}]
     text, trail = agents.answer(ScriptedBrain(), box, "Now write to them", history)
     assert "7 fans" in text and ("scout", "find_leads") not in path(trail)
+
+
+def test_only_approved_drafts_are_sent_and_only_once(store, box):
+    agents.answer(ScriptedBrain(), box, "Find 15 fans for premium tickets and write them a message", [])
+    ids = [c["id"] for c in box.cards if c["type"] == "draft"]
+    text, trail = agents.answer(ScriptedBrain(), box, "Send the approved messages", [])
+    assert "no approved message" in text and store._all("SELECT * FROM outbox") == []
+    store.decide("harbour", ids[0], "approved")
+    store.decide("harbour", ids[1], "rejected")
+    text, trail = agents.answer(ScriptedBrain(), box, "Send the approved messages", [])
+    assert "I sent 1 approved" in text and path(trail)[-1] == ("messenger", "send_draft")
+    went = store._all("SELECT draft, email, body FROM outbox")
+    assert {w[0] for w in went} == {ids[0]} and not any("{" in w[2] for w in went)
+    assert "no approved message" in agents.answer(ScriptedBrain(), box, "Send the approved messages", [])[0]
+    assert store._all("SELECT count(*) FROM outbox")[0][0] == len(went)
 
 
 def test_asking_about_replies_does_not_write_a_message(box):

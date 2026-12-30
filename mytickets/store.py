@@ -15,8 +15,10 @@ CREATE TABLE fans (id INTEGER PRIMARY KEY, club TEXT, email TEXT, record TEXT, s
 CREATE TABLE email_checks (email TEXT PRIMARY KEY, status TEXT);
 CREATE TABLE replies (id INTEGER PRIMARY KEY, club TEXT, fan INTEGER REFERENCES fans, message TEXT);
 CREATE TABLE lists (id INTEGER PRIMARY KEY, club TEXT, product TEXT, fans TEXT);
-CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, subject TEXT, body TEXT,
+CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, kind TEXT, subject TEXT, body TEXT,
                      status TEXT DEFAULT 'waiting');
+CREATE TABLE outbox (id INTEGER PRIMARY KEY, club TEXT, draft INTEGER REFERENCES drafts, email TEXT, subject TEXT, body TEXT,
+                     UNIQUE (draft, email));
 """
 
 
@@ -100,23 +102,48 @@ class Store:
         rows = self._all("SELECT product, fans FROM lists WHERE club = ? AND id = ?", club, list_id)
         return (rows[0][0], json.loads(rows[0][1])) if rows else None
 
-    def save_draft(self, club, list_id, subject, body) -> int:
-        return self._write("INSERT INTO drafts (club, list, subject, body) VALUES (?, ?, ?, ?)", club, list_id, subject, body).lastrowid
+    def save_draft(self, club, list_id, kind, subject, body) -> int:
+        return self._write("INSERT INTO drafts (club, list, kind, subject, body) VALUES (?, ?, ?, ?, ?)",
+                           club, list_id, kind, subject, body).lastrowid
+
+    def _recipients(self, club, list_id, kind):
+        """Who a draft would reach right now, and how many it can no longer reach."""
+        everyone = self.fans(club)
+        chosen = [i for i in self.get_list(club, list_id)[1] if kind == "everyone" or profiles.segment(everyone[i]) == kind]
+        allowed = self.contactable(club)
+        good = self.already_good([f.email for f in allowed.values()])
+        people = [allowed[i] for i in chosen if i in allowed and allowed[i].email in good]
+        return people, len(chosen) - len(people)
 
     def draft(self, club, draft_id):
         """A draft as staff see it, with today's recipients and a sample filled in."""
-        rows = self._all("SELECT list, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
+        rows = self._all("SELECT list, kind, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
         if not rows:
             return None
-        list_id, subject, body, status = rows[0]
-        product, chosen = self.get_list(club, list_id)
-        allowed = self.contactable(club)
-        good = self.already_good([allowed[i].email for i in chosen if i in allowed])
-        people = [allowed[i] for i in chosen if i in allowed and allowed[i].email in good]
+        list_id, kind, subject, body, status = rows[0]
+        people, left_out = self._recipients(club, list_id, kind)
         name = people[0].first_name if people else "there"
-        return {"id": draft_id, "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "subject": subject,
-                "body": body.replace("{first_name}", name), "status": status,
-                "recipients": len(people), "left_out": len(chosen) - len(people)}
+        return {"id": draft_id, "list": f"L{list_id}", "ticket": profiles.PRODUCTS[self.get_list(club, list_id)[0]],
+                "kind": profiles.SEGMENTS.get(kind, "Everyone"), "subject": subject, "body": body.replace("{first_name}", name),
+                "status": status, "recipients": len(people), "left_out": left_out}
+
+    def drafts(self, club):
+        return [self.draft(club, i) for i, in self._all("SELECT id FROM drafts WHERE club = ? ORDER BY id", club)]
+
+    def send(self, club, draft_id) -> int | None:
+        """Puts an approved draft in the outbox, one message per person. Returns None if it was not approved or already went.
+
+        The recipients are worked out again here, so a stop that came in after approval still counts.
+        """
+        with self.lock, self.db:
+            if not self.db.execute("UPDATE drafts SET status = 'sent' WHERE club = ? AND id = ? AND status = 'approved'",
+                                   (club, draft_id)).rowcount:
+                return None
+            list_id, kind, subject, body = self._all("SELECT list, kind, subject, body FROM drafts WHERE id = ?", draft_id)[0]
+            people, _ = self._recipients(club, list_id, kind)
+            self.db.executemany("INSERT INTO outbox (club, draft, email, subject, body) VALUES (?, ?, ?, ?, ?)",
+                                [(club, draft_id, f.email, subject, body.replace("{first_name}", f.first_name or "there")) for f in people])
+            return len(people)
 
     def decide(self, club, draft_id, status) -> bool:
         """Only a draft that is still waiting can be decided, so two clicks can't both count."""

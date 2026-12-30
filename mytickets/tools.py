@@ -37,6 +37,7 @@ def _schema(name, description, **fields):
 
 
 PRODUCT = {"type": "string", "enum": list(profiles.PRODUCTS), "description": "The kind of ticket"}
+LIST = {"type": "string", "description": "The list number, such as L3"}
 SCHEMAS = {s["name"]: s for s in [
     _schema("club_overview", "Counts of fans, buyers, and fans who may be contacted."),
     _schema("buyer_profile", "The Ideal Customer Profile for a ticket: the signals its buyers share, and how well picks based "
@@ -47,10 +48,14 @@ SCHEMAS = {s["name"]: s for s in [
     _schema("read_replies", "What fans wrote back to earlier messages, sorted into kinds."),
     _schema("do_not_contact", "Stops all messages to a fan. Use it when a reply asks for that in any wording.",
             fan={"type": "string", "description": "The fan number, such as F12"}),
-    _schema("draft_message", "Saves a message for club staff to approve. It is not sent.",
-            list={"type": "string", "description": "The list number, such as L3"},
+    _schema("read_list", "The kinds of fans on a list, how many of each, and the signals each kind shares most.", list=LIST),
+    _schema("draft_message", "Saves a message to one kind of fan on a list, for club staff to approve. It is not sent.",
+            list=LIST, kind={"type": "string", "enum": [*profiles.SEGMENTS, "everyone"], "description": "Who on the list it is for"},
             subject={"type": "string", "description": "At most 80 characters"},
             body={"type": "string", "description": "At most 900 characters. Write {first_name} where the fan's name goes."}),
+    _schema("list_drafts", "Every draft, and whether it is waiting, approved, rejected or sent."),
+    _schema("send_draft", "Sends a draft that club staff have approved. Any other draft is refused.",
+            draft={"type": "string", "description": "The draft number, such as D3"}),
 ]}
 
 
@@ -143,18 +148,50 @@ class Toolbox:
             raise ToolError(f"There is no fan {fan}")
         return {"fan": fan, "contact": "stopped"}
 
-    def draft_message(self, list, subject, body):
-        list_id = _ref(list, "L")
-        if not self.store.get_list(self.club, list_id):
-            raise ToolError(f"There is no list {list}. Use find_leads first.")
+    def _list(self, ref):
+        list_id = _ref(ref, "L")
+        found = self.store.get_list(self.club, list_id)
+        if not found:
+            raise ToolError(f"There is no list {ref}. Use find_leads first.")
+        return list_id, *found
+
+    def read_list(self, list):
+        _, product, chosen = self._list(list)
+        fans, kinds = self.store.fans(self.club), {}
+        for i in chosen:
+            kinds.setdefault(profiles.segment(fans[i]), []).append(fans[i])
+        return {"ticket": profiles.PRODUCTS[product], "kinds": {
+            kind: {"fans": len(group), "signals": [s for s, _ in Counter(t for f in group for t in profiles.traits(f)).most_common(5)]}
+            for kind, group in kinds.items()}}
+
+    def draft_message(self, list, kind, subject, body):
+        list_id, _, chosen = self._list(list)
+        fans = self.store.fans(self.club)
+        if kind != "everyone" and not any(profiles.segment(fans[i]) == kind for i in chosen):
+            raise ToolError(f"Nobody on list {list} is of the kind '{kind}'. Use read_list to see who is.")
         if not 1 <= len(subject.strip()) <= 80 or "\n" in subject:
             raise ToolError("The subject must be one line of 1 to 80 characters.")
         if not 1 <= len(body.strip()) <= 900:
             raise ToolError("The body must be 1 to 900 characters.")
         if re.search(r"[{}]", subject + body.replace("{first_name}", "")):
             raise ToolError("Only {first_name} can be filled in, and only in the body.")
-        draft_id = self.store.save_draft(self.club, list_id, subject.strip(), body.strip())
+        draft_id = self.store.save_draft(self.club, list_id, kind, subject.strip(), body.strip())
         draft = self.store.draft(self.club, draft_id)
         warning = "It mentions a price or an offer. Check it is real." if OFFER.search(subject + body) else ""
         self.cards.append({"type": "draft", **draft, "warning": warning})
-        return {"draft": draft_id, "status": "waiting for staff to approve", "recipients": draft["recipients"], "warning": warning}
+        return {"draft": f"D{draft_id}", "status": "waiting for staff to approve", "recipients": draft["recipients"], "warning": warning}
+
+    def list_drafts(self):
+        return {"drafts": [{"draft": f"D{d['id']}", "status": d["status"], "for": d["kind"], "recipients": d["recipients"]}
+                           for d in self.store.drafts(self.club)]}
+
+    def send_draft(self, draft):
+        draft_id = _ref(draft, "D")
+        now = self.store.draft(self.club, draft_id)
+        if not now:
+            raise ToolError(f"There is no draft {draft}")
+        sent = self.store.send(self.club, draft_id)
+        if sent is None:
+            raise ToolError(f"Draft {draft} is {now['status']}. Only a draft approved on the screen can be sent, and only once.")
+        self.cards.append({"type": "sent", "draft": f"D{draft_id}", "subject": now["subject"], "sent": sent, "left_out": now["left_out"]})
+        return {"draft": draft, "sent": sent, "left_out": now["left_out"]}
