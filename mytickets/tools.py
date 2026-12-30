@@ -6,6 +6,7 @@ something an agent can choose, so no wording in a chat can reach another club.
 Agents see fan numbers such as F12, never names or email addresses.
 """
 import re
+from collections import Counter
 
 from . import profiles
 from .store import Store
@@ -37,7 +38,7 @@ def _schema(name, description, **fields):
 PRODUCT = {"type": "string", "enum": list(profiles.PRODUCTS), "description": "The kind of ticket"}
 SCHEMAS = {s["name"]: s for s in [
     _schema("club_overview", "Counts of fans, buyers, and fans who may be contacted."),
-    _schema("buyer_profile", "The Ideal Customer Profile for a ticket: the habits its buyers share, and how well picks based "
+    _schema("buyer_profile", "The Ideal Customer Profile for a ticket: the signals its buyers share, and how well picks based "
             "on it did on fans it had not seen.", product=PRODUCT),
     _schema("find_leads", "Finds the fans who best match the buyers of a ticket, have not bought it, and may be contacted. "
             "Saves them as a list and returns its number, such as L3.",
@@ -87,7 +88,7 @@ class Toolbox:
                     "why": f"Only {profile.buyers} buyers. At least {profiles.MIN_BUYERS} are needed for a fair profile."}
         result = {"ticket": profiles.PRODUCTS[product], "buyers": profile.buyers, "ready": True,
                   "better_than_random": round(profiles.check(fans.values(), product), 1),
-                  "traits": [{"habit": t.label, "buyers_percent": round(t.buyers * 100), "others_percent": round(t.others * 100),
+                  "traits": [{"signal": t.label, "buyers_percent": round(t.buyers * 100), "others_percent": round(t.others * 100),
                               "times_more_common": round(t.times, 1)} for t in profile.top_traits()]}
         self.cards.append({"type": "profile", **result})
         return result
@@ -106,8 +107,10 @@ class Toolbox:
         list_id = self.store.save_list(self.club, product, best)
         self.cards.append({"type": "leads", "list": f"L{list_id}", "ticket": profiles.PRODUCTS[product], "fans": [
             {"fan": f"F{i}", "name": f"{open_to[i].first_name} {open_to[i].last_name}".strip(), "email": open_to[i].email,
-             "why": profile.reasons(open_to[i])} for i in best]})
+             "phone": open_to[i].phone, "kind": profiles.SEGMENTS[profiles.segment(open_to[i])],
+             "signals": open_to[i].signals, "why": profile.reasons(open_to[i])} for i in best]})
         return {"list": f"L{list_id}", "found": len(best), "chosen_from": len(open_to),
+                "kinds": Counter(profiles.segment(open_to[i]) for i in best),
                 "leads": [{"fan": f"F{i}", "why": profile.reasons(open_to[i])} for i in best[:10]]}
 
     def read_replies(self):

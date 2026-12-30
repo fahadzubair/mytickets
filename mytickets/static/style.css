@@ -30,6 +30,9 @@ input, select { font: inherit; width: 100%; padding: 9px 12px; border: 1px solid
 .card td, .card th { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
 .card th { font-weight: 600; color: var(--quiet); font-size: 14px; border: 0; }
 .card td.right { text-align: right; white-space: nowrap; font-weight: 600; }
+.signals { font-size: 14px; }
+.signals b { display: inline-block; min-width: 92px; color: var(--quiet); font-weight: 600; }
+.tag { padding: 1px 8px; border-radius: 99px; background: var(--pale); font-size: 13px; white-space: nowrap; }
 .note { margin-top: 10px; padding: 7px 10px; border-radius: 8px; background: var(--pale); font-size: 14px; }
 .note.warn { background: var(--gold); }
 details summary { cursor: pointer; }
@@ -40,7 +43,7 @@ details ul { padding-left: 20px; font-size: 14px; }
 .reply { margin: 6px 0 12px; max-width: 70ch; white-space: pre-wrap; overflow-wrap: anywhere; }
 .trail { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0; list-style: none; font-size: 14px; }
 .trail li { padding: 2px 10px; border-radius: 99px; background: var(--pale); }
-.scroll { max-height: 250px; overflow: auto; }
+.scroll { max-height: 330px; overflow: auto; }
 .letter { margin-top: 8px; padding: 10px 14px; border-left: 3px solid var(--green); white-space: pre-wrap; overflow-wrap: anywhere; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 #ideas { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }

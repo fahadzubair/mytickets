@@ -60,8 +60,8 @@ class ScriptedBrain:
     def analyst(self, asked, results, product, message, leads, found):
         if results and "traits" in results[0]:
             r = results[0]
-            habits = "; ".join(f"{t['habit'].lower()} ({t['times_more_common']}x more common)" for t in r["traits"][:3])
-            return Step(f"{r['ticket']} buyers stand out in these ways: {habits}. Tested on fans it had not seen, this profile "
+            shared = "; ".join(f"{t['signal']} ({t['times_more_common']}x more common)" for t in r["traits"][:3])
+            return Step(f"{r['ticket']} buyers stand out in these ways: {shared}. Tested on fans it had not seen, this profile "
                         f"found {r['better_than_random']} times more buyers than picking at random.")
         if results and "why" in results[0]:
             return Step(f"I can't give a fair profile for this ticket yet. {results[0]['why']}")
@@ -88,7 +88,7 @@ class ScriptedBrain:
         if message:
             return self._call("hand_off", to="writer", note=f"Write a message for list {r['list']}.")
         return Step(f"I picked the {r['found']} best matches from {r['chosen_from']:,} fans who may be contacted and don't have "
-                    f"this ticket yet. They are saved as list {r['list']}. Ask me to write a message for them.")
+                    f"this ticket yet. They are saved as list {r['list']}, with the signals behind each pick. Ask me to write a message for them.")
 
     def writer(self, asked, results, product, message, leads, found):
         if not results:
