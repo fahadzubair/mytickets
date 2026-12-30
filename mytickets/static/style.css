@@ -31,7 +31,7 @@ input, select { font: inherit; width: 100%; padding: 9px 12px; border: 1px solid
 .card th { font-weight: 600; color: var(--quiet); font-size: 14px; border: 0; }
 .card td.right { text-align: right; white-space: nowrap; font-weight: 600; }
 .signals { font-size: 14px; }
-.signals div { display: grid; grid-template-columns: 92px 1fr; gap: 6px; }
+.signals div { display: grid; grid-template-columns: 104px 1fr; gap: 6px; }
 .signals b { color: var(--quiet); font-weight: 600; }
 .tag { padding: 1px 8px; border-radius: 99px; background: var(--pale); font-size: 13px; white-space: nowrap; }
 .note { margin-top: 10px; padding: 7px 10px; border-radius: 8px; background: var(--pale); font-size: 14px; }
