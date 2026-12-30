@@ -20,7 +20,7 @@ CREATE TABLE research (club TEXT, company INTEGER REFERENCES companies, pages TE
 CREATE TABLE email_checks (email TEXT PRIMARY KEY, status TEXT);
 CREATE TABLE replies (id INTEGER PRIMARY KEY, club TEXT, fan INTEGER REFERENCES fans, message TEXT);
 CREATE TABLE lists (id INTEGER PRIMARY KEY, club TEXT, product TEXT, fans TEXT);
-CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, kind TEXT, contact INTEGER REFERENCES contacts,
+CREATE TABLE drafts (id INTEGER PRIMARY KEY, club TEXT, list INTEGER REFERENCES lists, kind TEXT, contact INTEGER REFERENCES contacts, fan INTEGER REFERENCES fans,
                      quote TEXT, url TEXT, subject TEXT, body TEXT,
                      status TEXT DEFAULT 'waiting');
 CREATE TABLE outbox (id INTEGER PRIMARY KEY, club TEXT, draft INTEGER REFERENCES drafts, email TEXT, subject TEXT, body TEXT,
@@ -126,6 +126,10 @@ class Store:
     def replies(self, club):
         return self._all("SELECT fan, message FROM replies WHERE club = ? ORDER BY id", club)
 
+    def inbox(self, club) -> list[tuple[int, int, str]]:
+        """Replies with their own number, newest first."""
+        return self._all("SELECT id, fan, message FROM replies WHERE club = ? ORDER BY id DESC", club)
+
     def overview(self, club):
         fans = self.fans(club).values()
         bought = Counter(p for f in fans for p in f.bought)
@@ -136,6 +140,9 @@ class Store:
 
     def save_list(self, club, product, fan_ids) -> int:
         return self._write("INSERT INTO lists (club, product, fans) VALUES (?, ?, ?)", club, product, json.dumps(fan_ids)).lastrowid
+
+    def lists(self, club) -> list[int]:
+        return [i for i, in self._all("SELECT id FROM lists WHERE club = ? ORDER BY id DESC", club)]
 
     def get_list(self, club, list_id):
         rows = self._all("SELECT product, fans FROM lists WHERE club = ? AND id = ?", club, list_id)
@@ -149,13 +156,28 @@ class Store:
         return self._write("INSERT INTO drafts (club, contact, quote, url, subject, body) VALUES (?, ?, ?, ?, ?, ?)",
                            club, contact_id, quote, url, subject, body).lastrowid
 
-    def _recipients(self, club, list_id, kind, contact_id):
+    def save_answer(self, club, fan_id, message, subject, body) -> int:
+        """A draft answering one fan. Asking twice gives the same draft, so nobody is answered twice."""
+        with self.lock:
+            found = self._all("SELECT id FROM drafts WHERE club = ? AND fan = ? AND quote = ? AND status != 'rejected'", club, fan_id, message)
+            return found[0][0] if found else self._write(
+                "INSERT INTO drafts (club, fan, quote, subject, body) VALUES (?, ?, ?, ?, ?)", club, fan_id, message, subject, body).lastrowid
+
+    def edit_draft(self, club, draft_id, subject, body) -> bool:
+        """Only a draft that is still waiting can change, so what was approved is what is sent."""
+        return self._write("UPDATE drafts SET subject = ?, body = ? WHERE club = ? AND id = ? AND status = 'waiting'",
+                           subject, body, club, draft_id).rowcount == 1
+
+    def _recipients(self, club, list_id, kind, contact_id, fan_id):
         """Who a draft would reach right now, and how many it can no longer reach."""
         if contact_id:
             person = self.contact(club, contact_id)[1]
             if person["stopped"] or not self.already_good([person["email"]]):
                 return [], 1
             return [SimpleNamespace(email=person["email"], first_name=person["name"].split()[0])], 0
+        if fan_id:
+            fan = self.contactable(club).get(fan_id)
+            return ([fan], 0) if fan and self.already_good([fan.email]) else ([], 1)
         everyone = self.fans(club)
         chosen = [i for i in self.get_list(club, list_id)[1] if kind == "everyone" or profiles.segment(everyone[i]) == kind]
         allowed = self.contactable(club)
@@ -165,18 +187,23 @@ class Store:
 
     def draft(self, club, draft_id):
         """A draft as staff see it, with today's recipients and a sample filled in."""
-        rows = self._all("SELECT list, kind, contact, quote, url, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
+        rows = self._all("SELECT list, kind, contact, fan, quote, url, subject, body, status FROM drafts WHERE club = ? AND id = ?", club, draft_id)
         if not rows:
             return None
-        list_id, kind, contact_id, quote, url, subject, body, status = rows[0]
-        people, left_out = self._recipients(club, list_id, kind, contact_id)
+        list_id, kind, contact_id, fan_id, quote, url, subject, body, status = rows[0]
+        people, left_out = self._recipients(club, list_id, kind, contact_id, fan_id)
+        who = None  # The person's name, for staff only. Agents are given "to".
         if contact_id:
             company_id, person = self.contact(club, contact_id)
             to = f"{person['name']}, {person['title']} at {self.companies(club)[company_id].name}"
+            who = person["name"]
+        elif fan_id:
+            fan = self.fans(club)[fan_id]
+            to, who = f"F{fan_id}, who wrote to us", f"{fan.first_name} {fan.last_name}".strip()
         else:
-            to = f"{len(people)} fans on list L{list_id}: {profiles.SEGMENTS.get(kind, 'Everyone').lower()}"
+            to = f"{len(people)} fan{'' if len(people) == 1 else 's'} on list L{list_id}: {profiles.SEGMENTS.get(kind, 'Everyone').lower()}"
         name = people[0].first_name if people else "there"
-        return {"id": draft_id, "to": to, "quote": quote, "url": url, "subject": subject, "body": body.replace("{first_name}", name),
+        return {"id": draft_id, "to": to, "who": who, "list": f"L{list_id}" if list_id else None, "template": body, "quote": quote, "url": url, "subject": subject, "body": body.replace("{first_name}", name),
                 "status": status, "recipients": len(people), "left_out": left_out}
 
     def drafts(self, club):
@@ -191,8 +218,8 @@ class Store:
             if not self.db.execute("UPDATE drafts SET status = 'sent' WHERE club = ? AND id = ? AND status = 'approved'",
                                    (club, draft_id)).rowcount:
                 return None
-            list_id, kind, contact_id, subject, body = self._all("SELECT list, kind, contact, subject, body FROM drafts WHERE id = ?", draft_id)[0]
-            people, _ = self._recipients(club, list_id, kind, contact_id)
+            list_id, kind, contact_id, fan_id, subject, body = self._all("SELECT list, kind, contact, fan, subject, body FROM drafts WHERE id = ?", draft_id)[0]
+            people, _ = self._recipients(club, list_id, kind, contact_id, fan_id)
             self.db.executemany("INSERT INTO outbox (club, draft, email, subject, body) VALUES (?, ?, ?, ?, ?)",
                                 [(club, draft_id, f.email, subject, body.replace("{first_name}", f.first_name or "there")) for f in people])
             return len(people)
