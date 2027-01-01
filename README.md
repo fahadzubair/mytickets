@@ -28,12 +28,17 @@ So the sales team guesses. Fans get emails they don't care about, and real buyer
 
 ```mermaid
 flowchart LR
-    A[Collect data] --> B[Learn who buys]
-    B --> C[Find similar people]
-    C --> D[Check emails]
-    D --> E[Write messages]
-    E --> F[Person approves]
-    F --> G[Send]
+    A["Learn from<br/>past buyers"] --> B["Find similar<br/>people"]
+    B --> C["Check<br/>emails"]
+    C --> D["Write<br/>messages"]
+    D --> E["A person<br/>approves"]
+    E --> F["Send"]
+    classDef work fill:#dbeafe,stroke:#2563eb,color:#0f172a
+    class A,B,C,D work
+    classDef check fill:#fef3c7,stroke:#d97706,color:#0f172a
+    class E check
+    classDef good fill:#dcfce7,stroke:#16a34a,color:#0f172a
+    class F good
 ```
 
 **1. Learn from past buyers.** MyTickets studies people who already bought and finds what they have in common. This is called an Ideal Customer Profile.
@@ -96,17 +101,19 @@ It works on a phone too.
 
 ```mermaid
 sequenceDiagram
-    actor Staff
+    autonumber
+    actor S as Staff
     participant A as Analyst
     participant R as Researcher
     participant W as Writer
     participant M as Messenger
-    Staff->>A: Find 5 companies and write to them
+    S->>A: Find 5 companies and write to them
     A->>R: Needs companies, then emails
-    R->>R: Picks the best matches, reads their web pages
+    Note over R: Picks the best matches,<br/>reads their web pages
     R->>W: Here is list L1
-    W->>Staff: One email per decision maker, ready to approve
-    Staff->>M: Approved. Send them
+    W->>S: One email per decision maker, ready to approve
+    Note over S: Reads, edits<br/>and approves
+    S->>M: Approved. Send them
 ```
 
 Each agent has only the tools for its own job. The Writer can't send, and the Messenger can't write. That keeps each one simple, and easy to check when something looks wrong.
